@@ -2,7 +2,7 @@
 
 ## Mois 1 : Welcome on board agent
 
-Le premier mois est consacré à l'onboarding et à l'investigation du problème à résoudre. Il s'agit de partager aux intrapreneurs tous les outils pour bien démarrer et se forger une conviction sur le futur produit.
+Le premier mois est consacré à l'onboarding et à l'investigation du problème à résoudre. Il s'agit de partager aux intrapreneurs tous les outils pratiques (trello, slack, drive, etc.) pour bien démarrer et se forger une conviction sur le futur produit.
 
 ...
 
