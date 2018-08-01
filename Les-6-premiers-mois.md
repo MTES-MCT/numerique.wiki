@@ -27,20 +27,19 @@ Les conclusions de ces 3 jours de travail seront retranscrites et rédigées dan
 
 **2. La formation alpha**
 
-Beta.gouv organise 3 jours de formation tous les mois pour les nouveaux intrapreneurs de Startups d'Etat. Au programme : retours d'expérience, interventions en plénière, ateliers concrets facilités par des coach sur des thèmes comme « Comment trouver son premier client » à « Écouter ses utilisateurs partout le temps » en passant par « Survivre en milieu hostile » ou « Comment faire de l’industriel en mode artisanal ».
+Beta.gouv organise régulièrement 3 jours de formation pour les nouveaux intrapreneurs de Startups d'Etat. Au programme : retours d'expérience, interventions en plénière, ateliers concrets facilités par des coach sur des thèmes comme « Comment trouver son premier client » à « Écouter ses utilisateurs partout le temps » en passant par « Survivre en milieu hostile » ou « Comment faire de l’industriel en mode artisanal ».
 
 ![Photos d'une formation alpha](https://beta.gouv.fr/img/posts/Photos%20Alpha.png)
 
 Pour se renseigner sur la prochaine formation alpha, demander sur le [slack beta.gouv](https://startups-detat.slack.com/messages) dans la chaine #incubateur-alpha.
 
-**3.Les open labs**
+**3. Les open labs**
 
+Un open lab est un atelier de travail avec les utilisateurs de votre produit. Pendant cet atelier, il s'agit de présenter le plus humblement possible l'état de votre produit. Peu importe que ce soit une version en ligne ou un simple prototype papier, l'objectif est de récolter des retours des utilisateurs et de les engager dans la démarche.
 
-T0 - Bootcamp : 
-contenu ?
-Formation alpha
+Organiser un open lab tous les mois ou tous les deux mois est un bon rythme pour rester proche de ses usagers et animer votre réseau de "[early adopters](https://fr.wikipedia.org/wiki/Primo_adoptant)".
 
-## Mois 2-3 : Let's begin serious stuff
+## Mois 2-3 : Let's build it
 
 T1 - Embauche des dev
 aspect Agile
@@ -49,6 +48,8 @@ github
 
 T2 -Pitch avec sponsors de proximité
 “nouveau”
+
+## Mois 3 : La revue de mi-parcours
 T3 - Revue de mi-parcours
 https://docs.google.com/document/d/1NJohCYx3mBUQ2zikFlBoyXgytAuimu1BDIftq3gasU4/edit#heading=h.w8p3wt86bi2q 
 
@@ -57,6 +58,8 @@ https://docs.google.com/document/d/1NJohCYx3mBUQ2zikFlBoyXgytAuimu1BDIftq3gasU4/
 
 ## Mois 3-6 : ...
 
-Board 
+
+## Fin du dernier mois : To the future and beyond
+Board >> Article sur le board
 T6 - Board
 https://docs.google.com/document/d/1iRDTSCndz9PDWOBKtDO11pmSaSkv9NSY0ni2X7Ys5iI/edit 
