@@ -59,19 +59,34 @@ Ces premiers retours d'utilisation permettent d'améliorer le produit, ses fonct
 
 ## Fin du mois 3 : Revues de mi parcours
 
+### Point d'étape avec le coach
+
+Un premier échange individuel est organisé entre l'intrapreneur et les coaches pour faire un point d'étape. L'objectif de cet échange est d'aborder les points suivants : 
+ - Le moral du moment
+ - Les avancées sur la Startup
+ - Les premiers indicateurs
+ - Les objectifs à 6 mois et les prochaines étapes
+ - Le pitch pour la revue de mi-parcours avec le SG
+ - Le fonctionnement à la Fabrique Numérique
+
 ### Avec le Secrétaire Général
-: vision, premiers résultats, objectifs à 3 mois https://docs.google.com/document/d/1NJohCYx3mBUQ2zikFlBoyXgytAuimu1BDIftq3gasU4/edit#heading=h.w8p3wt86bi2q 
 
-### Avec les sponsors de proximité
+Un point plus formel est organisé à 3 mois avec le Secrétaire générale des MTES-MCT, le sponsor de proximité, un membre de l'équipe de la fabrique numérique, l'intrapreneur, le développeur et le coach. Les objectifs de ce point sont de partager : 
+ - La vision : Quel est le problème que l'ont souhaite résoudre et comment souhaite t'on le résoudre, quels sont les gains réels pour les usagers et les politiques publiques
+ - Les premiers résultats : Qu'est ce qui a été réalisé à date et quels sont enseignements
+ - La démo produit : A quoi ressemble le produit aujourd'hui 
+ - Les objectifs à six mois : Quelle est la stratégie de déploiement et comment va évoluer le produit
+ - Les prochaines étapes : Comment va-t-on atteindre ces objectifs
 
-### Avec le coach
-https://docs.google.com/document/d/1jz8vMjCmUjU2IqzhBKltSyph9uVavWagIRdqsCOupQI/edit 
+Le format de ce point est 10 minutes de présentation suivis de 10 minutes d'échanges.
+
+Au préalable, un point est organisé avec le sponsor de proximité pour faire une première présentation du contenu de la revue de mi-parcours.
 
 
-## Mois 3-6 : ...
+## Mois 3-6 : Go, go, go
 
 
-## Fin du dernier mois : To the future and beyond
+## Fin du 6e mois : To the future and beyond
 Board >> Article sur le board
 T6 - Board
 https://docs.google.com/document/d/1iRDTSCndz9PDWOBKtDO11pmSaSkv9NSY0ni2X7Ys5iI/edit 
