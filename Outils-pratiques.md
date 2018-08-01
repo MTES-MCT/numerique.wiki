@@ -1,3 +1,5 @@
+**Enrichissez cette page si vous voyez d'autres outils incontournables 👍 ** 
+
 ## Discuter en équipes : Slack
 
 Slack est un outil de messagerie instantanée bien plus efficace que les mails. Vous pouvez discuter à plusieurs, partager vos documents de travail, créer des chaines de discussions spécifiques et faire bien d'autres choses :)
@@ -38,5 +40,3 @@ Piwik, récemment renommé Matomo est un outil d'analyse de traffic gratuit et e
 [Mailjet](https://app.mailjet.com/campaigns) est un service en ligne gratuit jusqu'à 50 000 mails qui permet d'envoyer des mails à l'ensemble d'une base de donnée et suivre les statistiques d'une campagne de emailing : taux d'ouverture, taux de clic, temps de lecture, etc.
 
 ![Screenshot Mailjet](https://image.noelshack.com/fichiers/2018/31/3/1533139275-screenshot-mailjet.png)
-
-**Enrichissez cette page si vous voyez d'autres outils incontournables.**
