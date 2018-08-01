@@ -39,4 +39,4 @@ Piwik, récemment renommé Matomo est un outil d'analyse de traffic gratuit et e
 
 ![Screenshot Mailjet](https://image.noelshack.com/fichiers/2018/31/3/1533139275-screenshot-mailjet.png)
 
-**Enrichissez cette page si vous voyez d'autres outils incontournables**
+**Enrichissez cette page si vous voyez d'autres outils incontournables.**
