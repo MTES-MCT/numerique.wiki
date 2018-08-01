@@ -1,11 +1,11 @@
 * [Mois 1 : Welcome on board agent](https://github.com/MTES-MCT/numerique/wiki/Les-6-premiers-mois#mois-1--welcome-on-board-agent)
-* [Mois 2-3 : Let's build it](https://github.com/MTES-MCT/numerique/wiki/Les-6-premiers-mois#mois-1--welcome-on-board-agent) xxx
+* [Mois 2-3 : Let's build it](https://github.com/MTES-MCT/numerique/wiki/Les-6-premiers-mois#mois-2-3--lets-build-it) xxx
 
 ## Mois 1 : Welcome on board agent
 
 Le premier mois est consacré à l'onboarding et à l'investigation du problème à résoudre. Il s'agit de partager aux intrapreneurs tous les [outils pratiques](https://github.com/MTES-MCT/numerique/wiki/Les-outils-pratiques) (trello, slack, drive, etc.) pour bien démarrer et se forger une conviction sur le futur produit.
 
-### Les rendez-vous hebdomadaires
+### Les rituels
 
 Le mardi à 10h c'est le grand rassemblement à la Fabrique Numérique. Toutes les Startups d'Etat de la Fabrique Numérique se retrouvent pour présenter en quelques minutes les avancements et les nouveautés (ce qui a été fait la semaine dernière et les objectifs pour la semaine à venir). Sont ensuite abordés les points, questions et annonces transverses qui concernent tout le monde.
 
@@ -36,26 +36,37 @@ Pour se renseigner sur la prochaine formation alpha, demander sur le [slack beta
 
 **3. Les open labs**
 
-Un open lab est un atelier de travail avec les utilisateurs de votre produit. Pendant cet atelier, il s'agit de présenter le plus humblement possible l'état de votre produit. Peu importe que ce soit une version en ligne ou un simple prototype papier, l'objectif est de récolter des retours des utilisateurs et de les engager dans la démarche.
+Un open lab est un atelier de travail avec les utilisateurs finaux. Pendant cet atelier, il s'agit de présenter le plus humblement possible l'état de votre produit. Peu importe que ce soit une version en ligne ou un simple prototype papier, l'objectif est de récolter le plus  des retours des utilisateurs et de les engager dans la démarche.
 
 Organiser un open lab tous les mois ou tous les deux mois est un bon rythme pour rester proche de ses usagers et animer votre réseau de "[early adopters](https://fr.wikipedia.org/wiki/Primo_adoptant)".
 
+
 ## Mois 2-3 : Let's build it
 
-T1 - Embauche des dev
-aspect Agile
-aspect dev
-github
+L'objectif est maintenant de lancer un service fonctionnel dès les premières semaines. Même s’il est imparfait et ne répond pas encore à tous les cas de figure, l'enjeu est de tester rapidement le produit auprès de premiers usagers dans des conditions réelles.
 
-T2 -Pitch avec sponsors de proximité
-“nouveau”
+### Le premier développeur
 
-## Mois 3 : La revue de mi-parcours
-T3 - Revue de mi-parcours
-https://docs.google.com/document/d/1NJohCYx3mBUQ2zikFlBoyXgytAuimu1BDIftq3gasU4/edit#heading=h.w8p3wt86bi2q 
+A l'issue du mois 1, arrive le premier développeur. Le développeur aura son mot à dire sur le produit et la stratégie de déploiement. Autrement dit, le développeur est un co-fondateur de la Startup d'Etat, et non un prestataire de service qui exécute.
 
-1:1 dev
-1:1 intrap : https://docs.google.com/document/d/1jz8vMjCmUjU2IqzhBKltSyph9uVavWagIRdqsCOupQI/edit 
+Le binôme intrapreneur/développeur définit en autonomie ses routines de travail et ses sprints de développement.
+
+### Les premières itérations
+
+Une fois le produit mis entre les mains des utilisateurs, il s'agit de suivre son usage. Pour savoir comment vos utilisateurs interagissent avec le produit, il est possible d'utiliser des outils d'analyse de trafic comme [Matomo](https://matomo.org/) ou réaliser des tests avec vos utilisateurs.
+
+Ces premiers retours d'utilisation permettent d'améliorer le produit, ses fonctionnalités, son contenu, son ergonomie, les process de déploiement, etc.
+
+## Fin du mois 3 : Revues de mi parcours
+
+### Avec le Secrétaire Général
+: vision, premiers résultats, objectifs à 3 mois https://docs.google.com/document/d/1NJohCYx3mBUQ2zikFlBoyXgytAuimu1BDIftq3gasU4/edit#heading=h.w8p3wt86bi2q 
+
+### Avec les sponsors de proximité
+
+### Avec le coach
+https://docs.google.com/document/d/1jz8vMjCmUjU2IqzhBKltSyph9uVavWagIRdqsCOupQI/edit 
+
 
 ## Mois 3-6 : ...
 
@@ -64,3 +75,5 @@ https://docs.google.com/document/d/1NJohCYx3mBUQ2zikFlBoyXgytAuimu1BDIftq3gasU4/
 Board >> Article sur le board
 T6 - Board
 https://docs.google.com/document/d/1iRDTSCndz9PDWOBKtDO11pmSaSkv9NSY0ni2X7Ys5iI/edit 
+
+https://beta.gouv.fr/2017/09/05/les-6-prochains-mois-dune-startup-detat.html
