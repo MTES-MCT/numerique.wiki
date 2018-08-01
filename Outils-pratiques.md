@@ -1,4 +1,4 @@
-**Enrichissez cette page si vous voyez d'autres outils incontournables 👍 ** 
+**Enrichissez cette page si vous voyez d'autres outils incontournables** 👍 
 
 ## Discuter en équipes : Slack
 
