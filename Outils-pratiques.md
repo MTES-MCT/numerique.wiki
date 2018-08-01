@@ -37,6 +37,6 @@ Piwik, récemment renommé Matomo est un outil d'analyse de traffic gratuit et e
 
 [Mailjet](https://app.mailjet.com/campaigns) est un service en ligne gratuit jusqu'à 50 000 mails qui permet d'envoyer des mails à l'ensemble d'une base de donnée et suivre les statistiques d'une campagne de emailing : taux d'ouverture, taux de clic, temps de lecture, etc.
 
-![](https://www.appvizer.fr/media/application/151/screenshot/1827/mailjet-Mailjet--Emails-responsifs--Page-de-d-sinscription--Emails-responsifs-Capture-d-e-cran-2016-01-05-a--17-54-16.jpg)
+![Screenshot Mailjet](https://www.appvizer.fr/media/application/151/screenshot/1827/mailjet-Mailjet--Emails-responsifs--Page-de-d-sinscription--Emails-responsifs-Capture-d-e-cran-2016-01-05-a--17-54-16.jpg)
 
 **Enrichissez cette page si vous voyez d'autres outils incontournables**
