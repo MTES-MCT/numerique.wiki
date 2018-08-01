@@ -1,5 +1,7 @@
 * [Mois 1 : Welcome on board agent](https://github.com/MTES-MCT/numerique/wiki/Les-6-premiers-mois#mois-1--welcome-on-board-agent)
-* [Mois 2-3 : Let's build it](https://github.com/MTES-MCT/numerique/wiki/Les-6-premiers-mois#mois-2-3--lets-build-it) xxx
+* [Mois 2-6 : Let's build it](https://github.com/MTES-MCT/numerique/wiki/Les-6-premiers-mois#mois-2-3--lets-build-it)
+* [Mois 3 : Les revues de mi-parcours](https://github.com/MTES-MCT/numerique/wiki/Les-6-premiers-mois#fin-du-mois-3--revues-de-mi-parcours)
+* [Mois 6 : Le board](https://github.com/MTES-MCT/numerique/wiki/Les-6-premiers-mois#fin-du-mois-6--le-board)
 
 ## Mois 1 : Welcome on board agent
 
