@@ -1,5 +1,8 @@
 # Les 6 premiers mois d'une Startup d'Etat à la Fabrique Numérique
 
+* [Mois 1 : Welcome on board agent](
+* Mois 2-3 : Let's build it
+
 ## Mois 1 : Welcome on board agent
 
 Le premier mois est consacré à l'onboarding et à l'investigation du problème à résoudre. Il s'agit de partager aux intrapreneurs tous les [outils pratiques](https://github.com/MTES-MCT/numerique/wiki/Les-outils-pratiques) (trello, slack, drive, etc.) pour bien démarrer et se forger une conviction sur le futur produit.
@@ -17,11 +20,11 @@ C'est enfin le moment de définir un point hebdomadaire récurrent (toutes les s
 **1. Le bootcamp**
 
 Il s'agit de 3 jours de workshop intensifs, dès la première semaine pour "dégrossir le sujet". Lors du bootcamp, il s'agit de travailler sur : 
- - Le problème à résoudre : Quel est l'irritant existant ? Pour qui ? Quand est ce que cela arrive ? Pourquoi est ce vraiment grave ?
- - Les Indicateurs d'impacts souhaités : Comment pourra t'on mesurer la réussite de la Startup d'Etat ? Quel est l'impact final attendu ?
- - Les Interviews avec des utilisateurs : Aller sur le terrain pour rencontrer nos futurs utilisateurs et comprendre le plus finement possible le problème ?
- - Une première vision du produit : Quelle est la proposition de valeur ? A quoi pourrait ressembler le produit ? Quelles en seraient les fonctionnalités majeures ?
- - Une stratégie de lancement : Comment va-t-on lancer le produit ? Par quelle population va-t-on commencer ? Quelles sont les premières hypothèses à tester ?
+ - **Le problème à résoudre :** Quel est l'irritant existant ? Pour qui ? Quand est ce que cela arrive ? Pourquoi est ce vraiment grave ?
+ - **Les indicateurs d'impact :** Comment pourra t'on mesurer la réussite de la Startup d'Etat ? Quel est l'impact final attendu ?
+ - **Les Interviews avec des utilisateurs :** Aller sur le terrain pour rencontrer nos futurs utilisateurs et comprendre le plus finement possible le problème ?
+ - **Une première vision du produit :** Quelle est la proposition de valeur ? A quoi pourrait ressembler le produit ? Quelles en seraient les fonctionnalités majeures ?
+ - **Une stratégie de lancement :** Comment va-t-on lancer le produit ? Par quelle population va-t-on commencer ? Quelles sont les premières hypothèses à tester ?
 
 Les conclusions de ces 3 jours de travail seront retranscrites et rédigées dans une fiche produit qui constituera "l'acte de naissance" de la Startup et rejoindra le [portefeuille des Startups d'Etat](https://beta.gouv.fr/startups/).
 
