@@ -1,9 +1,9 @@
-* [Mois 1 : Welcome on board agent](https://github.com/MTES-MCT/numerique/wiki/Les-6-premiers-mois#mois-1--welcome-on-board-agent)
+* [Mois 1 : Bienvenue à bord](https://github.com/MTES-MCT/numerique/wiki/Les-6-premiers-mois#mois-1--welcome-on-board-agent)
 * [Mois 2-6 : Let's build it](https://github.com/MTES-MCT/numerique/wiki/Les-6-premiers-mois#mois-2-3--lets-build-it)
 * [Mois 3 : Les revues de mi-parcours](https://github.com/MTES-MCT/numerique/wiki/Les-6-premiers-mois#fin-du-mois-3--revues-de-mi-parcours)
 * [Mois 6 : Le board](https://github.com/MTES-MCT/numerique/wiki/Les-6-premiers-mois#fin-du-mois-6--le-board)
 
-## Mois 1 : Welcome on board agent
+## Mois 1 : Bienvenue à bord
 
 Le premier mois est consacré à l'onboarding et à l'investigation du problème à résoudre. Il s'agit de partager aux intrapreneurs tous les [outils pratiques](https://github.com/MTES-MCT/numerique/wiki/Les-outils-pratiques) (trello, slack, drive, etc.) pour bien démarrer et se forger une conviction sur le futur produit.
 
@@ -43,7 +43,7 @@ Un open lab est un atelier de travail avec les utilisateurs finaux. Pendant cet 
 Organiser un open lab tous les mois ou tous les deux mois est un bon rythme pour rester proche de ses usagers et animer votre réseau de "[early adopters](https://fr.wikipedia.org/wiki/Primo_adoptant)".
 
 
-## Mois 2-6 : Let's build it
+## Mois 2-6 : La réalité du terrain
 
 L'objectif est maintenant de lancer un service fonctionnel dès les premières semaines. Même s’il est imparfait et ne répond pas encore à tous les cas de figure, l'enjeu est de tester rapidement le produit auprès de premiers usagers dans des conditions réelles.
 
