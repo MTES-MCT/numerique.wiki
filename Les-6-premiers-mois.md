@@ -16,17 +16,25 @@ C'est enfin le moment de définir un point hebdomadaire récurrent (toutes les s
 
 **1. Le bootcamp**
 
-Il s'agit de 3 jours de workshop intensifs, dès la première semaine pour "dégrossir le sujet". Au programme du bootcamp : 
+Il s'agit de 3 jours de workshop intensifs, dès la première semaine pour "dégrossir le sujet". Lors du bootcamp, il s'agit de travailler sur : 
+ - Le problème à résoudre : Quel est l'irritant existant ? Pour qui ? Quand est ce que cela arrive ? Pourquoi est ce vraiment grave ?
+ - Les Indicateurs d'impacts souhaités : Comment pourra t'on mesurer la réussite de la Startup d'Etat ? Quel est l'impact final attendu ?
+ - Les Interviews avec des utilisateurs : Aller sur le terrain pour rencontrer nos futurs utilisateurs et comprendre le plus finement possible le problème ?
+ - Une première vision du produit : Quelle est la proposition de valeur ? A quoi pourrait ressembler le produit ? Quelles en seraient les fonctionnalités majeures ?
+ - Une stratégie de lancement : Comment va-t-on lancer le produit ? Par quelle population va-t-on commencer ? Quelles sont les premières hypothèses à tester ?
+
+Les conclusions de ces 3 jours de travail seront retranscrites et rédigées dans une fiche produit qui constituera "l'acte de naissance" de la Startup et rejoindra le [portefeuille des Startups d'Etat](https://beta.gouv.fr/startups/).
 
 **2. La formation alpha**
 
-Beta.gouv organise tous les mois 2 jours de formation pour les nouveau intrapreneurs de Startups d'état. Au programme : retours d'expérience, interventions en plénière, ateliers concrets facilités par des coach sur des thèmes comme « Comment trouver son premier client » à « Écouter ses utilisateurs partout le temps » en passant par « Survivre en milieu hostile » ou « Comment faire de l’industriel en mode artisanal ».
+Beta.gouv organise 3 jours de formation tous les mois pour les nouveaux intrapreneurs de Startups d'Etat. Au programme : retours d'expérience, interventions en plénière, ateliers concrets facilités par des coach sur des thèmes comme « Comment trouver son premier client » à « Écouter ses utilisateurs partout le temps » en passant par « Survivre en milieu hostile » ou « Comment faire de l’industriel en mode artisanal ».
 
 ![Photos d'une formation alpha](https://beta.gouv.fr/img/posts/Photos%20Alpha.png)
 
 Pour se renseigner sur la prochaine formation alpha, demander sur le [slack beta.gouv](https://startups-detat.slack.com/messages) dans la chaine #incubateur-alpha.
 
 **3.Les open labs**
+
 
 T0 - Bootcamp : 
 contenu ?
