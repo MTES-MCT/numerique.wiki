@@ -41,17 +41,17 @@ Un open lab est un atelier de travail avec les utilisateurs finaux. Pendant cet 
 Organiser un open lab tous les mois ou tous les deux mois est un bon rythme pour rester proche de ses usagers et animer votre réseau de "[early adopters](https://fr.wikipedia.org/wiki/Primo_adoptant)".
 
 
-## Mois 2-3 : Let's build it
+## Mois 2-6 : Let's build it
 
 L'objectif est maintenant de lancer un service fonctionnel dès les premières semaines. Même s’il est imparfait et ne répond pas encore à tous les cas de figure, l'enjeu est de tester rapidement le produit auprès de premiers usagers dans des conditions réelles.
 
-### Le premier développeur
+### Le développeur
 
 A l'issue du mois 1, arrive le premier développeur. Le développeur aura son mot à dire sur le produit et la stratégie de déploiement. Autrement dit, le développeur est un co-fondateur de la Startup d'Etat, et non un prestataire de service qui exécute.
 
 Le binôme intrapreneur/développeur définit en autonomie ses routines de travail et ses sprints de développement.
 
-### Les premières itérations
+### Les itérations
 
 Une fois le produit mis entre les mains des utilisateurs, il s'agit de suivre son usage. Pour savoir comment vos utilisateurs interagissent avec le produit, il est possible d'utiliser des outils d'analyse de trafic comme [Matomo](https://matomo.org/) ou réaliser des tests avec vos utilisateurs.
 
@@ -72,21 +72,18 @@ Un premier échange individuel est organisé entre l'intrapreneur et les coaches
 ### Avec le Secrétaire Général
 
 Un point plus formel est organisé à 3 mois avec le Secrétaire générale des MTES-MCT, le sponsor de proximité, un membre de l'équipe de la fabrique numérique, l'intrapreneur, le développeur et le coach. Les objectifs de ce point sont de partager : 
- - La vision : Quel est le problème que l'ont souhaite résoudre et comment souhaite t'on le résoudre, quels sont les gains réels pour les usagers et les politiques publiques
- - Les premiers résultats : Qu'est ce qui a été réalisé à date et quels sont enseignements
- - La démo produit : A quoi ressemble le produit aujourd'hui 
- - Les objectifs à six mois : Quelle est la stratégie de déploiement et comment va évoluer le produit
- - Les prochaines étapes : Comment va-t-on atteindre ces objectifs
+ - **La vision :** Quel est le problème que l'ont souhaite résoudre et comment souhaite t'on le résoudre, quels sont les gains réels pour les usagers et les politiques publiques
+ - **Les premiers résultats :** Qu'est ce qui a été réalisé à date et quels sont enseignements
+ - **La démo produit :** A quoi ressemble le produit aujourd'hui 
+ - **Les objectifs à six mois :** Quelle est la stratégie de déploiement et comment va évoluer le produit
+ - **Les prochaines étapes :** Comment va-t-on atteindre ces objectifs
 
 Le format de ce point est 10 minutes de présentation suivis de 10 minutes d'échanges.
 
 Au préalable, un point est organisé avec le sponsor de proximité pour faire une première présentation du contenu de la revue de mi-parcours.
 
-
-## Mois 3-6 : Go, go, go
-
-
 ## Fin du 6e mois : To the future and beyond
+
 Board >> Article sur le board
 T6 - Board
 https://docs.google.com/document/d/1iRDTSCndz9PDWOBKtDO11pmSaSkv9NSY0ni2X7Ys5iI/edit 
