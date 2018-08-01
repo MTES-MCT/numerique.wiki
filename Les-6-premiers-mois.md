@@ -105,5 +105,5 @@ Pour bien préparer la présentation du board, deux articles de beta.gouv à lir
 ### Déroulé pour chaque startup
 - 10 minutes de présentation de l’intrapreneur
 - 10 minutes d’échanges (et les représentants d’utilisateurs qui montrent l’intérêt du service développé)
-- 5 mn : la Secrétaire générale et le Directeur métier, seuls, actent la suite
-- 5 mn : la Secrétaire générale et le Directeur métier annoncent la suite à l’intrapreneur
+- 5 minutes : la Secrétaire générale et le Directeur métier, seuls, actent la suite
+- 5 minutes : la Secrétaire générale et le Directeur métier annoncent la suite à l’intrapreneur
