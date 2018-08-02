@@ -1,5 +1,5 @@
 # Welcome aboard agent
-<center>![logo](https://image.noelshack.com/fichiers/2018/31/4/1533197674-logo-de-la-fabrique-numerique-v22.png)</center>
+![logo](https://image.noelshack.com/fichiers/2018/31/4/1533197674-logo-de-la-fabrique-numerique-v22.png)
 
 ## Bienvenue sur le wiki de la Fabrique Numérique.
 
