@@ -1,46 +1,53 @@
-* [Mois 1 : Bienvenue à bord](https://github.com/MTES-MCT/numerique/wiki/Les-6-premiers-mois#mois-1--bienvenue-%C3%A0-bord)
-* [Mois 2-6 : La réalité du terrain](https://github.com/MTES-MCT/numerique/wiki/Les-6-premiers-mois#mois-2-6--la-r%C3%A9alit%C3%A9-du-terrain)
-* [Mois 3 : Les revues de mi-parcours](https://github.com/MTES-MCT/numerique/wiki/Les-6-premiers-mois#fin-du-mois-3--revues-de-mi-parcours)
-* [Mois 6 : Le board](https://github.com/MTES-MCT/numerique/wiki/Les-6-premiers-mois#fin-du-mois-6--le-board)
+## Mois 1 : le vrai problème à résoudre
 
-## Mois 1 : Bienvenue à bord
+Chaque agent intrapreneur, aidé par son coach, consacre le premier mois à l'**investigation du vrai problème à résoudre** par leur service numérique. Chaque intrapreneur doit commencer à bâtir sa vision produit.
 
-Le premier mois est consacré à l'onboarding et à l'investigation du problème à résoudre. Il s'agit de partager aux intrapreneurs tous les [outils pratiques](https://github.com/MTES-MCT/numerique/wiki/Les-outils-pratiques) (trello, slack, drive, etc.) pour bien démarrer et se forger une conviction sur le futur produit.
+La pratique des méthodes (interview utilisateurs, *lean canvas*, entrainement à *pitcher* ...) et des [outils de travail](https://github.com/MTES-MCT/numerique/wiki/Les-outils-pratiques) (*Trello*, *Slack*, *Google drive*, *appear.in*) utilisés à la Fabrique numérique sont autant d'occasions pour l'intégration (l'*onboarding*) des agents intrapreneurs. 
 
-### Les rituels
+### Les rendez-vous récurrents
 
-Le mardi à 10h c'est le grand rassemblement à la Fabrique Numérique. Toutes les Startups d'Etat de la Fabrique Numérique se retrouvent pour présenter en quelques minutes les avancements et les nouveautés (ce qui a été fait la semaine dernière et les objectifs pour la semaine à venir). Sont ensuite abordés les points, questions et annonces transverses qui concernent tout le monde.
+#### Stand-up Fabrique numérique
 
-Vous êtes aussi conviés à participer au [grand standup de beta.gouv](https://github.com/betagouv/beta.gouv.fr/wiki/Standup). Ca se passe toutes les semaines, le mercredi 11h, 20 avenue de Ségur. C'est un bon moment pour faire corps avec la communauté des Startups d'Etat. Y aller au moins une fois par mois permet de rester proche de la communauté beta.gouv et bénéficier de l'expérience de nos pairs. 
+Réunion debout (*stand-up*) tous les mardis de 10h à 11h sur site à la Fabrique Numérique (Arche de la Défense) ou à distance (*en remote*). 
+* Les équipes constituées (agent intrapreneur, coach et développeur) se retrouvent pour présenter en quelques minutes leurs avancées et nouveautés : ce qui a été fait la semaine passée et les objectifs pour la semaine à venir. 
+* Les points, questions et annonces transverses sont abordés en fin de Stand-up meeting. 
 
-C'est enfin le moment de définir un point hebdomadaire récurrent (toutes les semaines, à la même heure) d'une heure entre le coach et l'intrapreneur.
+#### Standup beta.gouv
+
+Le [Standup de beta.gouv](https://github.com/betagouv/beta.gouv.fr/wiki/Standup) se déroule chaque mercredi à 11h, 20 avenue de Ségur à Paris. Pour chaque équipe de la Fabrique numérique, y aller une fois par mois permet de rester proche de la communauté beta.gouv et bénéficier de l'expérience de nos pairs. 
+
+#### Point hebdomadaire coach - agent intrapreneur 
+
+Toutes les semaines, à la même heure, une heure entre le coach et l'intrapreneur.
 
 ### Les premiers évènements
 
-**1. Le bootcamp**
+#### 1. Le bootcamp
 
-Il s'agit de 3 jours de workshop intensifs, dès la première semaine pour "dégrossir le sujet". Lors du bootcamp, il s'agit de travailler sur : 
+3 jours de workshop intensifs, dès la première semaine pour "dégrossir le sujet". 
+Lors du bootcamp, il s'agit de travailler sur : 
  - **Le problème à résoudre :** Quel est l'irritant existant ? Pour qui ? Quand est ce que cela arrive ? Pourquoi est ce vraiment grave ?
  - **Les indicateurs d'impact :** Comment pourra t'on mesurer la réussite de la Startup d'Etat ? Quel est l'impact final attendu ?
  - **Les Interviews avec des utilisateurs :** Aller sur le terrain pour rencontrer nos futurs utilisateurs et comprendre le plus finement possible le problème ?
  - **Une première vision du produit :** Quelle est la proposition de valeur ? A quoi pourrait ressembler le produit ? Quelles en seraient les fonctionnalités majeures ?
  - **Une stratégie de lancement :** Comment va-t-on lancer le produit ? Par quelle population va-t-on commencer ? Quelles sont les premières hypothèses à tester ?
 
-Les conclusions de ces 3 jours de travail seront retranscrites et rédigées dans une fiche produit qui constituera "l'acte de naissance" de la Startup et rejoindra le [portefeuille des Startups d'Etat](https://beta.gouv.fr/startups/).
+Les conclusions de ces 3 jours de travail seront retranscrites et rédigées dans une fiche produit qui constituera "l'acte de naissance" de la startup et rejoindra le [portefeuille des Startups d'Etat](https://beta.gouv.fr/startups/).
 
-**2. La formation alpha**
+#### 2. La formation Alpha
 
-Beta.gouv organise régulièrement 3 jours de formation pour les nouveaux intrapreneurs de Startups d'Etat. Au programme : retours d'expérience, interventions en plénière, ateliers concrets facilités par des coach sur des thèmes comme « Comment trouver son premier client » à « Écouter ses utilisateurs partout le temps » en passant par « Survivre en milieu hostile » ou « Comment faire de l’industriel en mode artisanal ».
+Beta.gouv organise régulièrement 3 jours de formation pour les nouveaux agents intrapreneurs. 
+Au programme : retours d'expérience, interventions en plénière, ateliers concrets facilités par des coach sur des thèmes comme « Comment trouver son premier client » à « Écouter ses utilisateurs partout le temps » en passant par « Survivre en milieu hostile » ou « Comment faire de l’industriel en mode artisanal ».
 
 ![Photos d'une formation alpha](https://beta.gouv.fr/img/posts/Photos%20Alpha.png)
 
 Pour se renseigner sur la prochaine formation alpha, demander sur le [slack beta.gouv](https://startups-detat.slack.com/messages) dans la chaine #incubateur-alpha.
 
-**3. Les open labs**
+#### 3. Les *open lab*
 
-Un open lab est un atelier de travail avec les utilisateurs finaux. Pendant cet atelier, il s'agit de présenter le plus humblement possible l'état de votre produit. Peu importe que ce soit une version en ligne ou un simple prototype papier, l'objectif est de récolter le plus  des retours des utilisateurs et de les engager dans la démarche.
+Un atelier ouvert (*open lab*) est un moment de travail avec les utilisateurs finaux. Pendant cet atelier, il s'agit de présenter le plus humblement possible l'état de votre produit. Peu importe que ce soit une version en ligne ou un simple prototype papier, l'objectif est de récolter le plus des retours des utilisateurs et de les engager dans votre démarche.
 
-Organiser un open lab tous les mois ou tous les deux mois est un bon rythme pour rester proche de ses usagers et animer votre réseau de "[early adopters](https://fr.wikipedia.org/wiki/Primo_adoptant)".
+Organiser un *open lab* tous les mois ou deux permet de rester proche de ses usagers et animer votre réseau de "[early adopters](https://fr.wikipedia.org/wiki/Primo_adoptant)".
 
 
 ## Mois 2-6 : La réalité du terrain
@@ -49,9 +56,9 @@ L'objectif est maintenant de lancer un service fonctionnel dès les premières s
 
 ### Le développeur
 
-A l'issue du mois 1, arrive le premier développeur. Le développeur aura son mot à dire sur le produit et la stratégie de déploiement. Autrement dit, le développeur est un co-fondateur de la Startup d'Etat, et non un prestataire de service qui exécute.
+A l'issue du mois 1, arrive le développeur. Le développeur aura son mot à dire sur le produit et la stratégie de déploiement. Autrement dit, le développeur est un co-fondateur de votre produit numérique, et non un prestataire de service qui exécute.
 
-Le binôme intrapreneur/développeur définit en autonomie ses routines de travail et ses sprints de développement.
+Le binôme agent intrapreneur/développeur définit en autonomie ses routines de travail et ses *sprints* de développement.
 
 ### Les itérations
 
@@ -59,7 +66,7 @@ Une fois le produit mis entre les mains des utilisateurs, il s'agit de suivre so
 
 Ces premiers retours d'utilisation permettent d'améliorer le produit, ses fonctionnalités, son contenu, son ergonomie, les process de déploiement, etc.
 
-## Fin du mois 3 : Revues de mi parcours
+## Fin du mois 3 : Revue de mi-parcours
 
 ### Point d'étape avec le coach
 
@@ -71,9 +78,9 @@ Un premier échange individuel est organisé entre l'intrapreneur et les coaches
  - Le pitch pour la revue de mi-parcours avec le SG
  - Le fonctionnement à la Fabrique Numérique
 
-### Avec le Secrétaire Général
+### Avec la Secrétaire Générale des MTES-MCT
 
-Un point plus formel est organisé à 3 mois avec le Secrétaire générale des MTES-MCT, le sponsor de proximité, un membre de l'équipe de la fabrique numérique, l'intrapreneur, le développeur et le coach. Les objectifs de ce point sont de partager : 
+Un point plus formel est organisé à 3 mois avec la Secrétaire générale des MTES-MCT, le sponsor de proximité, un membre de l'équipe de la fabrique numérique, l'intrapreneur, le développeur et le coach. Les objectifs de ce point sont de partager : 
  - **La vision :** Quel est le problème que l'ont souhaite résoudre et comment souhaite t'on le résoudre, quels sont les gains réels pour les usagers et les politiques publiques
  - **Les premiers résultats :** Qu'est ce qui a été réalisé à date et quels sont enseignements
  - **La démo produit :** A quoi ressemble le produit aujourd'hui 
@@ -84,7 +91,7 @@ Le format de ce point est 10 minutes de présentation suivis de 10 minutes d'éc
 
 Au préalable, un point est organisé avec le sponsor de proximité pour faire une première présentation du contenu de la revue de mi-parcours.
 
-## Fin du mois 6 : Le board
+## Fin du mois 6 : Le *board*
 
 ### C'est quoi le board ?
 
