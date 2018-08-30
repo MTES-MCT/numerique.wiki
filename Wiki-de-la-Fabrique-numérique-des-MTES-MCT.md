@@ -9,7 +9,7 @@ Pour ajouter du contenu, il suffit de cliquer sur le bouton vert "New Page" en h
 
 ### Les services numériques en cours de développement
 
-* Les agents *intrapreneurs* du pôle ministériel, ceux qui portent les services numériques 
+* Les agents *intrapreneurs* du pôle ministériel, ceux qui portent leurs services numériques **et** participe à la conception informatique
   * Élise Marion, DGALN/DHUP (habitat et urbanisme), administration centrale, service numérique *Aides-territoires*
   * Laurence Matringe, DGITM (transport), administration centrale, service numérique *Cobot*
   * Alexandre Dupont, DGITM (transport), service déconcentré DREAL Bretagne, service numérique *A Dock*
@@ -23,7 +23,7 @@ Pour ajouter du contenu, il suffit de cliquer sur le bouton vert "New Page" en h
   * Hela Ghariani, beta.gouv
   * Maxime Basset, NUMA, support coach
 
-* Les développeurs, ceux qui développent le code informatiques derrières les produits
+* Les développeurs, ceux qui développent le code informatiques derrières les produits **et** contribuent à la vision produit.
   * Stéphane Raimbault, service numérique *A Dock*
   * Thibault Jouannic, service numérique *Aides-territoires*
   * François Romain, service numérique *Camino*
