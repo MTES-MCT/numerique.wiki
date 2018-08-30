@@ -1,3 +1,5 @@
+(en cours : déplacer les documents du drive vers ici https://drive.google.com/drive/folders/16wc1s9Y4495_28gdACX3HxetPVufvKaW)
+
 ## Mois 1 : le vrai problème à résoudre
 
 Chaque agent intrapreneur, aidé par son coach, consacre le premier mois à l'**investigation du vrai problème à résoudre** par leur service numérique. Chaque intrapreneur doit commencer à bâtir sa vision produit.
