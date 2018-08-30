@@ -1,0 +1,55 @@
+![logo](https://image.noelshack.com/fichiers/2018/31/4/1533197674-logo-de-la-fabrique-numerique-v22.png)
+
+Ce wiki sert à documenter les pratiques (méthodes, outils, process ...) utilisées par la Fabrique numérique des ministères de la Transition écologique et solidaire et de la Cohésion des territoires. 
+
+Il est ouvert à la contribution pour tous les acteurs de la Fabrique numérique. 
+Pour ajouter du contenu, il suffit de cliquer sur le bouton vert "New Page" en haut à droite de cette page.
+
+## Les acteurs de la Fabrique numérique
+
+### Les services numériques en cours de développement
+
+* Les agents *intrapreneurs* du pôle ministériel, ceux qui portent les services numériques 
+  * Élise Marion, DGALN/DHUP (habitat et urbanisme), administration centrale, service numérique *Aides-territoires*
+  * Laurence Matringe, DGITM (transport), administration centrale, service numérique *Cobot*
+  * Alexandre Dupont, DGITM (transport), service déconcentré DREAL Bretagne, service numérique *A Dock*
+  * Guillaume Levieux, DGALN/DEB (eau et biodiversité), administration centrale, service numérique *Camino*
+  * Matthieu Heurtel, DGALN/DHUP (habitat et urbanisme), administration centrale, service numérique *Locatio*
+
+* Les *coach*, ceux qui accompagnent les équipes produits
+  * Maxime Basset, NUMA
+  * Jeoffrey Arruyer, NUMA
+  * Julien Dreher, NUMA
+  * Roxane Schultz, NUMA
+  * Hela Ghariani, beta.gouv
+
+* Les développeurs, ceux qui développent le code informatiques derrières les produits
+  * Stéphane Raimbault, service numérique *A Dock*
+  * Thibault Jouannic, service numérique *Aides-territoires*
+  * François Romain, service numérique *Camino*
+  * Stéphane Legouffe, service numérique *Cobot*
+  * Harlow Fres, service numérique *Locatio*
+
+* Le support
+  * Charles-Guillaume Blanchon, Secrétariat général du pôle ministériel
+  * Samuel Goldszmidt, Secrétariat général du pôle ministériel
+
+et les directeurs.rices d'administration centrale, sponsors des services numériques.
+
+### Les anciens participants et services numériques
+
+* Les agents intrapreneurs du pôle ministériel  
+  * Michel Perrel, service déconcentré DREAL PACA, service numérique *Assec*
+  * Jacob Carbonel, service déconcentré DREAL Grand Est, service numérique *Aeris*
+
+* Les développeurs
+  * Matthieu Lassalvy, service numérique *Assec*
+  * Clement Camin, service numérique *Aeris*
+  * Yann Boisselier, service numérique *Aides-territoires*
+
+* Le support
+  * Joël Mognol, Secrétariat général du pôle ministériel
+
+### Et toute la communauté beta.gouv 
+La communauté beta.gouv peut apporter un support juridique, informatique et méthodologique (sur le concept de Startup d’État).
+
