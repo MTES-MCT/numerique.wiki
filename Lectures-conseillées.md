@@ -1,6 +1,6 @@
 👍 **Enrichissez cette page si vous voyez d'autres lectures incontournables** 👍 
 
-- Obligatoire : ** *The Lean Startup, Adoptez l'innovation continue*, Eric Ries, 2011**
+- Obligatoire : __*The Lean Startup, Adoptez l'innovation continue*, Eric Ries, 2011__
 
 ## Inspiration dans le monde
 - [Governement Digital Services](https://gds.blog.gov.uk/), l'administration britannique dépendant du Bureau du Cabinet chargée de la transformation numérique
