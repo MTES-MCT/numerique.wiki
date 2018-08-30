@@ -1,7 +1,7 @@
 (en cours : déplacer les documents du drive vers ici https://drive.google.com/drive/folders/16wc1s9Y4495_28gdACX3HxetPVufvKaW)
 
 ## T0-2 : Appel à candidatures
-<https://github.com/MTES-MCT/numerique/wiki/Appel-%C3%A0-candidature-%C3%A0-la-Fabrique-num%C3%A9rique-des-MTES-MCT>
+<https://github.com/MTES-MCT/numerique/wiki/Appel-%C3%A0-candidature-%C3%A0-la-Fabrique-num%C3%A9rique-des-MTES-&-MCT>
 
 ## Mois 1 : le vrai problème à résoudre
 
