@@ -29,4 +29,4 @@ Beaucoup d'autres articles sont disponibles sur le [blog de beta.gouv](https://b
 - The Lean Startup, Adoptez l'innovation continue, Eric Ries, 2011
 - Zero to One: Notes on Startups, or How to Build the Future, Peter Thiel, 2014
 - Des startups d'État à l'État plateforme, Pierre Pezziardi et Henri Verdier, 2017
-- L'âge de la multitude, Nicolas Collin et Henri Verdier, 2015
+- L'âge de la multitude, Nicolas Colin et Henri Verdier, 2015
