@@ -3,6 +3,9 @@
 ## T0-2 : Appel à candidatures
 <https://github.com/MTES-MCT/numerique/wiki/Appel-%C3%A0-candidature-%C3%A0-la-Fabrique-num%C3%A9rique-des-MTES-&-MCT>
 
+## T0-1 : Informer les candidats sélectionnés ou pas à l’oral
+<https://github.com/MTES-MCT/numerique/wiki/Informer-les-candidats-s%C3%A9lectionn%C3%A9s-ou-pas-%C3%A0-l%E2%80%99oral>
+
 ## Mois 1 : le vrai problème à résoudre
 
 Chaque agent intrapreneur, aidé par son coach, consacre le premier mois à l'**investigation du vrai problème à résoudre** par leur service numérique. Chaque intrapreneur doit commencer à bâtir sa vision produit.
