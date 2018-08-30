@@ -1,10 +1,9 @@
-# Welcome aboard agent
+# Bienvenue sur le wiki de la Fabrique Numérique des MTES-MCT
+
 ![logo](https://image.noelshack.com/fichiers/2018/31/4/1533197674-logo-de-la-fabrique-numerique-v22.png)
 
-## Bienvenue sur le wiki de la Fabrique Numérique.
+Ce wiki sert à documenter les pratiques de la Fabrique numérique. Il est ouvert à la contribution. 
 
-C'est un espace ouvert qui sert à documenter nos pratiques. Donc si tu vois quelquechose qui pourrait servir à toute la communauté, enrichi le wiki 👍
+> Si tu vois quelque chose qui pourrait servir à toute la communauté, enrichi le wiki ! 👍
 
-## Comment ajouter du contenu ?
-
-C'est simple, il suffit de cliquer sur le bouton vert "New Page" en haut à droite et c'est parti.
+Pour ajouter du contenu, il suffit de cliquer sur le bouton vert "New Page" en haut à droite de cette page.
