@@ -1,5 +1,7 @@
 👍 **Enrichissez cette page si vous voyez d'autres lectures incontournables** 👍 
 
+- Obligatoire : ** *The Lean Startup, Adoptez l'innovation continue*, Eric Ries, 2011**
+
 ## Inspiration dans le monde
 - [Governement Digital Services](https://gds.blog.gov.uk/), l'administration britannique dépendant du Bureau du Cabinet chargée de la transformation numérique
 - [Govlab](http://www.thegovlab.org/), le laboratoire d’innovation publique de la ville de New York
