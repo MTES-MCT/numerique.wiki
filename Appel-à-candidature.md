@@ -1,10 +1,6 @@
-## 
-            La _Fabrique numérique des MTES-MCT_
+## La _Fabrique numérique des MTES-MCT_
 
-
-## 
-            _"Vous voulez améliorer le service public sur nos missions ? \
-Candidatez à la 2e saison de la Fabrique numérique des MTES-MCT !"_
+## _"Vous voulez améliorer le service public sur nos missions ? Candidatez à la 2e saison de la Fabrique numérique des MTES-MCT !"_
 
 Le numérique transforme la société et réinterroge les politiques publiques que nous portons : **nouveaux usages, nouvelles attentes, nouveaux acteurs** _(Uber, Waze, AirBnb …)_.
 
@@ -13,9 +9,7 @@ C'est un levier pour améliorer le service à l'usager, faire évoluer la postur
 
 ### L'approche _Fabrique numérique_
 
-**Une équipe autonome et responsable, composée d'un agent intrapreneur, d'un coach et d'un développeur, devra répondre aux besoins des utilisateurs en 6 mois.** Pour cela, elle utilise la méthode de développement pas à pas « [Agile](http://agilemanifesto.org/iso/fr/manifesto.html) » pour résoudre un problème « l'irritant » :
-
-
+** Une équipe autonome et responsable, composée d'un agent intrapreneur, d'un coach et d'un développeur, devra répondre aux besoins des utilisateurs en 6 mois.** Pour cela, elle utilise la méthode de développement pas à pas « [Agile](http://agilemanifesto.org/iso/fr/manifesto.html) » pour résoudre un problème « l'irritant » :
 
 *   **L'agent** du pôle ministériel, en **position _d'intrapreneur_ **, priorise les besoins fonctionnels du service numérique à l'écoute des usagers et partenaires. Il développe une stratégie de mise à disposition progressive du service numérique auprès des premiers utilisateurs. Il porte le service numérique en y dédiant une large part de son temps de travail.
 *   **Le coach** aide l'agent intrapreneur dans sa prise de fonction et veille au bon déroulé des travaux de l'équipe selon l'approche proposée par la Fabrique numérique.
@@ -25,9 +19,7 @@ Des moments privilégiés ponctuent les six premiers mois pour maximiser les cha
 
 A l'issue des 6 mois, selon ses premiers résultats, le développement du service numérique pourra être poursuivi.
 
-
 ### Calendrier de la deuxième saison
-
 
 <table>
   <tr>
@@ -74,8 +66,6 @@ A l'issue des 6 mois, selon ses premiers résultats, le développement du servic
   </tr>
 </table>
 
-
-
 ### Conditions d'accès à la Fabrique numérique
 
 **_Proposition par l'agent d'un service numérique à développer_**
@@ -85,8 +75,6 @@ L'agent qui souhaite endosser le rôle d'intrapreneur candidate en ligne [http:/
 **_Sélection par le Comité décisionnel de la Fabrique numérique_**
 
 Tous les 6 mois, jusqu'à 7 services numériques à développer seront sélectionnés parmi les propositions, pour être incubés pendant 6 mois. Les candidats défendront leur proposition de service numérique devant le _Comité décisionnel_ de la _Fabrique numériqu_e : 15 minutes de présentation et échanges. Ce comité est composé de la Secrétaire générale, la Commissaire générale au développement durable et des Directeurs généraux. Le comité prendra en compte :
-
-
 
 *   **la volonté** du candidat à faire aboutir son service numérique, et sa disponibilité hebdomadaire sur 6 mois ; 
 *   **le formulaire de candidature** avec des points d'attention particuliers sur :
@@ -98,8 +86,6 @@ Tous les 6 mois, jusqu'à 7 services numériques à développer seront sélectio
 
 Le Secrétariat général apportera à chacun des agents _intrapreneurs_ lauréats un soutien au développement de leur service numérique avec :
 
-
-
 *   une offre standard financée par le Secrétariat général :
     *   moyens humains : un _coach_ à temps partiel sur les 6 mois, et un développeur, à partir du deuxième mois, quasi-exclusivement dédié au service numérique ;
     *   moyens matériels : outil de développement (machine, logiciels), hébergement serveur.
@@ -107,20 +93,14 @@ Le Secrétariat général apportera à chacun des agents _intrapreneurs_ lauréa
 
 **_L'apport des directions générales et des services déconcentrés_ **
 
-
-
 *   La direction générale ou le service déconcentré libère l'agent _intrapreneur_ plusieurs jours par semaine pendant les 6 mois pour qu'il puisse porter son service numérique. 
 *   La direction d'administration centrale ou le service déconcentré dont est issu l'agent _intrapreneur_ finance ses déplacements.
 
 **_Qui peut participer ?_**
 
-
-
 *   Tous les agents d'administration centrale, des DREAL, des DIRM et des DIR peuvent participer à l'appel à candidatures.
 
-**_En savoir plus_ **
-
-
+** _En savoir plus_ **
 
 *   Contact : [fabrique.numerique@developpement-durable.gouv.fr](mailto:fabrique.numerique@developpement-durable.gouv.fr)
 *   Venez assister à nos points hebdomadaires à la _Fabrique numérique_, Arche de la Défense, les mardis à 10h (prévenez-nous de votre venue avant) 
