@@ -1,6 +1,6 @@
 ## La _Fabrique numérique des MTES-MCT_
 
-## _"Vous voulez améliorer le service public sur nos missions ? Candidatez à la 2e saison de la Fabrique numérique des MTES-MCT !"_
+> "Vous voulez améliorer le service public sur nos missions ? Candidatez à la 2e saison de la Fabrique numérique des MTES-MCT !"
 
 Le numérique transforme la société et réinterroge les politiques publiques que nous portons : **nouveaux usages, nouvelles attentes, nouveaux acteurs** _(Uber, Waze, AirBnb …)_.
 
