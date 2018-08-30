@@ -17,11 +17,11 @@ Pour ajouter du contenu, il suffit de cliquer sur le bouton vert "New Page" en h
   * Matthieu Heurtel, DGALN/DHUP (habitat et urbanisme), administration centrale, service numérique *Locatio*
 
 * Les *coach*, ceux qui accompagnent les équipes produits
-  * Maxime Basset, NUMA
-  * Jeoffrey Arruyer, NUMA
+  * Jeoffrey Arruyer, NUMA, spécialité "produit"
   * Julien Dreher, NUMA
   * Roxane Schultz, NUMA
   * Hela Ghariani, beta.gouv
+  * Maxime Basset, NUMA, support coach
 
 * Les développeurs, ceux qui développent le code informatiques derrières les produits
   * Stéphane Raimbault, service numérique *A Dock*
@@ -31,8 +31,8 @@ Pour ajouter du contenu, il suffit de cliquer sur le bouton vert "New Page" en h
   * Harlow Fres, service numérique *Locatio*
 
 * Le support
-  * Charles-Guillaume Blanchon, Secrétariat général du pôle ministériel
-  * Samuel Goldszmidt, Secrétariat général du pôle ministériel
+  * Charles-Guillaume Blanchon, Secrétariat général du pôle ministériel, focus administration.
+  * Samuel Goldszmidt, Secrétariat général du pôle ministériel, focus tech.
 
 et les directeurs.rices d'administration centrale, sponsors des services numériques.
 
