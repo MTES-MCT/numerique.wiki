@@ -17,7 +17,7 @@
 
 Chaque agent intrapreneur, aidé par son coach, consacre le premier mois à l'**investigation du vrai problème à résoudre** par leur service numérique. Chaque intrapreneur doit commencer à bâtir sa vision produit.
 
-La pratique des méthodes (interview utilisateurs, *lean canvas*, entrainement à *pitcher* ...) et des [outils de travail](https://github.com/MTES-MCT/numerique/wiki/Les-outils-pratiques) (*Trello*, *Slack*, *Google drive*, *appear.in*) utilisés à la Fabrique numérique sont autant d'occasions pour l'intégration (l'*onboarding*) des agents intrapreneurs. 
+Les deux premiers moments collectifs : le [Bootcamp](./Bootcamp) et la [Formation Alpha](./Formation-Alpha)), et la pratique des méthodes (interview utilisateurs, *lean canvas*, entrainement à *pitcher* ...) et des [outils de travail](https://github.com/MTES-MCT/numerique/wiki/Les-outils-pratiques) (*Trello*, *Slack*, *Google drive*, *appear.in*) utilisés à la Fabrique numérique sont autant d'occasions pour l'intégration (l'*onboarding*) des agents intrapreneurs. 
 
 ### Les rendez-vous récurrents
 
@@ -36,27 +36,6 @@ Le [Standup de beta.gouv](https://github.com/betagouv/beta.gouv.fr/wiki/Standup)
 Toutes les semaines, à la même heure, une heure entre le coach et l'intrapreneur.
 
 ### Les premiers évènements
-
-#### 1. Le bootcamp
-
-3 jours de workshop intensifs, dès la première semaine pour "dégrossir le sujet". 
-Lors du bootcamp, il s'agit de travailler sur : 
- - **Le problème à résoudre :** Quel est l'irritant existant ? Pour qui ? Quand est ce que cela arrive ? Pourquoi est ce vraiment grave ?
- - **Les indicateurs d'impact :** Comment pourra t'on mesurer la réussite de la Startup d'Etat ? Quel est l'impact final attendu ?
- - **Les Interviews avec des utilisateurs :** Aller sur le terrain pour rencontrer nos futurs utilisateurs et comprendre le plus finement possible le problème ?
- - **Une première vision du produit :** Quelle est la proposition de valeur ? A quoi pourrait ressembler le produit ? Quelles en seraient les fonctionnalités majeures ?
- - **Une stratégie de lancement :** Comment va-t-on lancer le produit ? Par quelle population va-t-on commencer ? Quelles sont les premières hypothèses à tester ?
-
-Les conclusions de ces 3 jours de travail seront retranscrites et rédigées dans une fiche produit qui constituera "l'acte de naissance" de la startup et rejoindra le [portefeuille des Startups d'Etat](https://beta.gouv.fr/startups/).
-
-#### 2. La formation Alpha
-
-Beta.gouv organise régulièrement 3 jours de formation pour les nouveaux agents intrapreneurs. 
-Au programme : retours d'expérience, interventions en plénière, ateliers concrets facilités par des coach sur des thèmes comme « Comment trouver son premier client » à « Écouter ses utilisateurs partout le temps » en passant par « Survivre en milieu hostile » ou « Comment faire de l’industriel en mode artisanal ».
-
-![Photos d'une formation alpha](https://beta.gouv.fr/img/posts/Photos%20Alpha.png)
-
-Pour se renseigner sur la prochaine formation alpha, demander sur le [slack beta.gouv](https://startups-detat.slack.com/messages) dans la chaine #incubateur-alpha.
 
 #### 3. Les *open lab*
 
