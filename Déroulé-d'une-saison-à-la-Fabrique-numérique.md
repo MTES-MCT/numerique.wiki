@@ -67,3 +67,5 @@ Ces premiers retours d'utilisation permettent d'améliorer le produit, ses fonct
 * Mois 3.5 : [Point Support - Intra](Point-support-intrapreneur)
 * Mois 3.5 : Point Support - Dev
 * Fin du mois 6 : le [board](./Board)
+
+Puis Retex Coach - Retex Intra sur la saison écoulée à Mois 7
