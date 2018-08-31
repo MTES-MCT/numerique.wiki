@@ -11,29 +11,23 @@
 
 ## T0-1 : Sélection des candidats lauréats
 
-[Sélection des candidats lauréats](./Sélection-des-candidats-lauréats)
+* [Sélection des candidats lauréats](./Sélection-des-candidats-lauréats)
 
 ## Mois 1 : le vrai problème à résoudre
 
 Chaque agent intrapreneur, aidé par son coach, consacre le premier mois à l'**investigation du vrai problème à résoudre** par leur service numérique. Chaque intrapreneur doit commencer à bâtir sa vision produit.
 
-Les deux premiers moments collectifs : le [Bootcamp](./Bootcamp) et la [Formation Alpha](./Formation-Alpha)), et la pratique des méthodes (interview utilisateurs, *lean canvas*, entrainement à *pitcher* ...) et des [outils de travail](https://github.com/MTES-MCT/numerique/wiki/Les-outils-pratiques) (*Trello*, *Slack*, *Google drive*, *appear.in*) utilisés à la Fabrique numérique sont autant d'occasions pour l'intégration (l'*onboarding*) des agents intrapreneurs. 
+2 premiers moments collectifs : 
+* le [Bootcamp](./Bootcamp) 
+* la [Formation Alpha](./Formation-Alpha))
 
-### Les rendez-vous récurrents
+La pratique des méthodes (interview utilisateurs, *lean canvas*, entrainement à *pitcher* ...) et des [outils de travail](./Outils-pratiques) (*Trello*, *Slack*, *Google drive*, *appear.in*) utilisés à la Fabrique numérique sont autant d'occasions pour l'intégration (l'*onboarding*) des agents intrapreneurs. 
 
-#### Stand-up Fabrique numérique
+Mise en place des rendez-vous récurrents :
 
-Réunion debout (*stand-up*) tous les mardis de 10h à 11h sur site à la Fabrique Numérique (Arche de la Défense) ou à distance (*en remote*). 
-* Les équipes constituées (agent intrapreneur, coach et développeur) se retrouvent pour présenter en quelques minutes leurs avancées et nouveautés : ce qui a été fait la semaine passée et les objectifs pour la semaine à venir. 
-* Les points, questions et annonces transverses sont abordés en fin de Stand-up meeting. 
-
-#### Standup beta.gouv
-
-Le [Standup de beta.gouv](https://github.com/betagouv/beta.gouv.fr/wiki/Standup) se déroule chaque mercredi à 11h, 20 avenue de Ségur à Paris. Pour chaque équipe de la Fabrique numérique, y aller une fois par mois permet de rester proche de la communauté beta.gouv et bénéficier de l'expérience de nos pairs. 
-
-#### Point hebdomadaire coach - agent intrapreneur 
-
-Toutes les semaines, à la même heure, une heure entre le coach et l'intrapreneur.
+* [Stand-up meeting de la Fabrique numérique](.Stand-up-meeting-de-la-Fabrique-numérique)
+* [Stand-up beta.gouv](./Stand-up-meeting-de-beta.gouv)
+* Point hebdomadaire coach - agent intrapreneur : Toutes les semaines, à la même heure, une heure entre le coach et l'intrapreneur.
 
 ### Les premiers évènements
 
@@ -42,7 +36,6 @@ Toutes les semaines, à la même heure, une heure entre le coach et l'intraprene
 Un atelier ouvert (*open lab*) est un moment de travail avec les utilisateurs finaux. Pendant cet atelier, il s'agit de présenter le plus humblement possible l'état de votre produit. Peu importe que ce soit une version en ligne ou un simple prototype papier, l'objectif est de récolter le plus des retours des utilisateurs et de les engager dans votre démarche.
 
 Organiser un *open lab* tous les mois ou deux permet de rester proche de ses usagers et animer votre réseau de "[early adopters](https://fr.wikipedia.org/wiki/Primo_adoptant)".
-
 
 ## Mois 2-6 : La réalité du terrain
 
