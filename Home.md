@@ -4,9 +4,9 @@
 <img src="https://image.noelshack.com/fichiers/2018/31/4/1533197674-logo-de-la-fabrique-numerique-v22.png">
 </p>
 
-Ce wiki sert à documenter les pratiques (méthodes, processus et outils) utilisées par la Fabrique numérique des ministères de la Transition écologique et solidaire et de la Cohésion des territoires. Il est ouvert à la contribution pour tous les acteurs de la Fabrique numérique. Pour ajouter du contenu, il suffit de cliquer sur le bouton vert "New Page" en haut à droite de cette page.
-
 L'ensemble des pages de ce wiki sont accessibles depuis la page **[Déroulé d'une saison à la Fabrique numérique](./Déroulé-d'une-saison-à-la-Fabrique-numérique)**, qui détaille l'organisation des six premiers mois d'incubations des produits des agents *intrapreneurs*.
+
+Ce wiki sert à documenter les pratiques (méthodes, processus et outils) utilisées par la Fabrique numérique des ministères de la Transition écologique et solidaire et de la Cohésion des territoires. Il est ouvert à la contribution pour tous les acteurs de la Fabrique numérique. Pour ajouter du contenu, il suffit de cliquer sur le bouton vert "New Page" en haut à droite de cette page.
 
 ## Les acteurs de la Fabrique numérique
 
