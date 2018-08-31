@@ -23,3 +23,19 @@ Le bootcamp permet de travailler sur :
   - Comment va-t-on lancer le produit ? 
   - Par quelle population va-t-on commencer ? 
   - Quelles sont les premières hypothèses à tester auprès des utilisateurs ?
+
+### Déroulé du premier jour 
+
+* Matin : Embarquement (9h30 - 12h30)
+  * Petit déjeuner : se connaître
+  * Préparation des outils (slack, github, trello...)
+  * Comment vous libérer le temps que vous dédiez à votre projet ?
+  * La vision des startups d'état
+  * Comment on va s'organiser dans les 6 mois à venir ?
+  * Objectifs du premier mois
+* Break : Déjeuner (12h30-14h00)
+* Après-midi : Fiche produit (14h00-18h00)
+  * Présentation des projets
+  * Retour sur le pitch canvas
+  * Première mise à jour de la fiche produit
+
