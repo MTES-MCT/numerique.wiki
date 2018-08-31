@@ -29,6 +29,7 @@ La pratique des méthodes (interview utilisateurs, *lean canvas*, entrainement �
 * [Stand-up meeting de la Fabrique numérique](.Stand-up-meeting-de-la-Fabrique-numérique)
 * [Stand-up beta.gouv](./Stand-up-meeting-de-beta.gouv)
 * Point hebdomadaire coach - agent intrapreneur : Toutes les semaines, à la même heure, une heure entre le coach et l'intrapreneur.
+* Point mensuel coach - support
 
 ## Mois 2 à 6
 
@@ -57,6 +58,9 @@ Une fois le produit mis entre les mains des utilisateurs, il s'agit de suivre so
 
 Ces premiers retours d'utilisation permettent d'améliorer le produit, ses fonctionnalités, son contenu, son ergonomie, les process de déploiement, etc.
 
+Les moments-clefs
+
 * Mois 2 : [Point d'étape avec le coach](./Point-étape-entre-l'intrapreneur-et-le-coach)
+* Mois 2 : [Pitch sponsor de proximité](./Pitch-sponsor-de-proximité)
 * Fin du Mois 3 : la [Revue de mi-parcours](./Revue-de-mi-parcours)
 * Fin du mois 6 : le [board](./Board)
