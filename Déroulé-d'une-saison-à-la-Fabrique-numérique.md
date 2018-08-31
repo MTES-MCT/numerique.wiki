@@ -57,53 +57,6 @@ Une fois le produit mis entre les mains des utilisateurs, il s'agit de suivre so
 
 Ces premiers retours d'utilisation permettent d'améliorer le produit, ses fonctionnalités, son contenu, son ergonomie, les process de déploiement, etc.
 
-### Fin du Mois 3 : Revue de mi-parcours
-
-### Point d'étape avec le coach
-
-Un premier échange individuel est organisé entre l'intrapreneur et les coaches pour faire un point d'étape. L'objectif de cet échange est d'aborder les points suivants : 
- - Le moral du moment
- - Les avancées sur la startup
- - Les premiers indicateurs
- - Les objectifs à 6 mois et les prochaines étapes
- - Le pitch pour la revue de mi-parcours avec la SG
- - Le fonctionnement à la Fabrique Numérique
-
-### Avec la Secrétaire Générale des MTES-MCT
-
-Un point plus formel est organisé à 3 mois avec la Secrétaire générale des MTES-MCT, le sponsor de proximité, un membre de l'équipe de la fabrique numérique, l'intrapreneur, le développeur et le coach. Les objectifs de ce point sont de partager : 
- - **La vision :** Quel est le problème que l'ont souhaite résoudre et comment souhaite t'on le résoudre, quels sont les gains réels pour les usagers et les politiques publiques
- - **Les premiers résultats :** Qu'est ce qui a été réalisé à date et quels sont enseignements
- - **La démo produit :** A quoi ressemble le produit aujourd'hui 
- - **Les objectifs à six mois :** Quelle est la stratégie de déploiement et comment va évoluer le produit
- - **Les prochaines étapes :** Comment va-t-on atteindre ces objectifs
-
-Le format de ce point est 10 minutes de présentation suivis de 10 minutes d'échanges.
-
-Au préalable, un point est organisé avec le sponsor de proximité pour faire une première présentation du contenu de la revue de mi-parcours.
-
-### Fin du Mois 6 : Le *board*
-
-#### C'est quoi le board ?
-
-A l'issue des 6 premiers mois d'accélération, une décision doit être prise quant au devenir de la startup. Une instance de décision est réunie, composée du SG, des DG, des sponsors et de représentants d'utilisateurs. Ce board a alors le choix de tout arrêter, de continuer en sortant du mode Startup, ou d’augmenter l’investissement pour accélérer la Startup. 
-
-Autrement dit, est-ce que la direction générale souhaite financer la poursuite du produit numérique ? Et est-ce que le service numérique se poursuit selon l’approche Fabrique numérique ?
-
-Les points à aborder lors du board sont les suivants (liste non exhaustive) : 
- - **La vision :** Quel est le problème que l'ont souhaite résoudre et comment souhaite t'on le résoudre, quels sont les gains réels pour les usagers et les politiques publiques
- - **Les résultats atteints:** Qu'est ce qui a été réalisé à date et quels sont enseignements
- - **La démo produit :** A quoi ressemble le produit aujourd'hui 
- - **Les objectifs futurs :** Quelle pourrait être la stratégie de déploiement et comment pourrait évoluer le produit
- - **Les prochaines étapes :** Comment pourrait-t-on atteindre ces objectifs
- - **Les besoins:** De quoi a-t-on besoin pour atteindre ces objectifs
-
-Pour bien préparer la présentation du board, deux articles de beta.gouv à lire : 
- - [Les 6 prochains mois d'une Startup d'Etat](https://beta.gouv.fr/2017/09/05/les-6-prochains-mois-dune-startup-detat.html)
- - [Le board, une planche de salut ?](https://beta.gouv.fr/2018/01/08/le-conseil-d-administration.html)
-
-#### Déroulé pour chaque startup
-- 10 minutes de présentation de l’intrapreneur
-- 10 minutes d’échanges (et les représentants d’utilisateurs qui montrent l’intérêt du service développé)
-- 5 minutes : la Secrétaire générale et le Directeur métier, seuls, actent la suite
-- 5 minutes : la Secrétaire générale et le Directeur métier annoncent la suite à l’intrapreneur
+* Mois 2 : [Point d'étape avec le coach](./Point-étape-entre-l'intrapreneur-et-le-coach)
+* Fin du Mois 3 : la [Revue de mi-parcours](./Revue-de-mi-parcours)
+* Fin du mois 6 : le [board](./Board)
