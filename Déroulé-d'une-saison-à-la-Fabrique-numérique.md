@@ -13,7 +13,7 @@
 
 * [Sélection des candidats lauréats](./Sélection-des-candidats-lauréats)
 
-# Les 6 premiers mois d'incubation à la Fabrique numérique
+# Les 6 premiers mois d'incubation
 
 ## T0 à T0 + 1 mois : le vrai problème à résoudre
 
