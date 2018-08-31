@@ -1,0 +1,3 @@
+Réunion debout (*stand-up*) tous les mardis de 10h à 11h sur site à la Fabrique Numérique (Arche de la Défense) ou à distance (*en remote*). 
+* Les équipes constituées (agent intrapreneur, coach et développeur) se retrouvent pour présenter en quelques minutes leurs avancées et nouveautés : ce qui a été fait la semaine passée et les objectifs pour la semaine à venir. 
+* Les points, questions et annonces transverses sont abordés en fin de Stand-up meeting. 
