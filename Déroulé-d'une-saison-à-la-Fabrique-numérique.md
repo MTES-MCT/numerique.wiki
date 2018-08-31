@@ -1,5 +1,3 @@
-(en cours : déplacer les documents du drive vers ici https://drive.google.com/drive/folders/16wc1s9Y4495_28gdACX3HxetPVufvKaW)
-
 ## T0 - 3 mois : Appel à candidatures Fabrique numérique
 
 * [Texte de l'appel à candidature](./Appel-%C3%A0-candidature-%C3%A0-la-Fabrique-num%C3%A9rique-des-MTES-&-MCT)
@@ -13,7 +11,7 @@
 
 * [Sélection des candidats lauréats](./Sélection-des-candidats-lauréats)
 
-## Mois 1 : le vrai problème à résoudre
+## T0 à T0 + 1 mois : le vrai problème à résoudre
 
 Chaque agent intrapreneur, aidé par son coach, consacre le premier mois à l'**investigation du vrai problème à résoudre** par leur service numérique. Chaque intrapreneur doit commencer à bâtir sa vision produit.
 
@@ -32,20 +30,22 @@ La pratique des méthodes (interview utilisateurs, *lean canvas*, entrainement �
 * Point mensuel coach - support
 * Point hebdo support - "chef" coach
 
-## Mois 2 à 6
+## T0 + 1 mois à T0 + 6 mois
+
+### Le cadre et méthode de travail
 
 Mise en place d'une routine d'équipe pour pouvoir : 
 - construire continument le produit
 - tester des hypothèses auprès des utilisateurs 
 - et mesurer leur impact en terme de croissance
 
-### Le développeur
+#### Le développeur
 
 A l'issue du mois 1, arrive le développeur. Le développeur aura son mot à dire sur le produit et la stratégie de déploiement. Autrement dit, le développeur est un co-fondateur de votre produit numérique, et non un prestataire de service qui exécute.
 
 Le binôme agent intrapreneur/développeur définit en autonomie ses routines de travail et ses *sprints* de développement.
 
-### Des *open lab*
+#### Des *open lab*
 
 Un atelier ouvert (*open lab*) est un moment de travail avec les utilisateurs finaux. Pendant cet atelier, il s'agit de présenter le plus humblement possible l'état de votre produit. Peu importe que ce soit une version en ligne ou un simple prototype papier, l'objectif est de récolter le plus des retours des utilisateurs et de les engager dans votre démarche.
 
@@ -53,7 +53,7 @@ Organiser un *open lab* tous les mois ou deux permet de rester proche de ses usa
 
 L'objectif est maintenant de lancer un service fonctionnel dès les premières semaines. Même s’il est imparfait et ne répond pas encore à tous les cas de figure, l'enjeu est de tester rapidement le produit auprès de premiers usagers dans des conditions réelles.
 
-### Les itérations
+#### Les itérations
 
 Une fois le produit mis entre les mains des utilisateurs, il s'agit de suivre son usage. Pour savoir comment vos utilisateurs interagissent avec le produit, il est possible d'utiliser des outils d'analyse de trafic comme [Matomo](https://matomo.org/) ou réaliser des tests avec vos utilisateurs.
 
@@ -63,9 +63,8 @@ Ces premiers retours d'utilisation permettent d'améliorer le produit, ses fonct
 
 * Mois 2 : [Point d'étape avec le coach](./Point-étape-entre-l'intrapreneur-et-le-coach)
 * Mois 2 : [Pitch sponsor de proximité](./Pitch-sponsor-de-proximité)
-* Fin du Mois 3 : la [Revue de mi-parcours](./Revue-de-mi-parcours)
+* Mois 3 : la [Revue de mi-parcours](./Revue-de-mi-parcours)
 * Mois 3.5 : [Point Support - Intra](Point-support-intrapreneur)
 * Mois 3.5 : Point Support - Dev
 * Fin du mois 6 : le [board](./Board)
-
-Puis Retex Coach - Retex Intra sur la saison écoulée à Mois 7
+* Mois 7 : Retex Coach - Retex Intra sur la saison écoulée 
