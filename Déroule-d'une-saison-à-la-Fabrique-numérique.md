@@ -6,7 +6,8 @@
 * [Formulaire de candidature](https://docs.google.com/forms/d/e/1FAIpQLSddmZql58LjjGJkkOUc_hw4pEXPuWYfWgDiKC5IMUGD11BOpg/viewform)
 
 ## T0-1 : Informer les candidats sélectionnés ou pas à l’oral
-<https://github.com/MTES-MCT/numerique/wiki/Informer-les-candidats-s%C3%A9lectionn%C3%A9s-ou-pas-%C3%A0-l%E2%80%99oral>
+
+* [Informer les candidats sélectionnés ou pas à l’oral](./Informer-les-candidats-s%C3%A9lectionn%C3%A9s-ou-pas-%C3%A0-l%E2%80%99oral)
 
 ## Mois 1 : le vrai problème à résoudre
 
