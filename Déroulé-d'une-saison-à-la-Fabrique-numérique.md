@@ -33,6 +33,11 @@ La pratique des méthodes (interview utilisateurs, *lean canvas*, entrainement �
 * Point hebdomadaire coach - agent intrapreneur : Toutes les semaines, à la même heure, une heure entre le coach et l'intrapreneur.
 * Point mensuel coach - support
 * Point hebdo support - "chef" coach
+* A l'issue des stand-up meeting, assez régulièrement, est proposé : 
+  * un [geek-lunch](https://mtes-mct.github.io/numerique/geek-lunch/)
+  * le retex d'un agent intrapreneur sur un point particulier de son produit
+  * une présentation d'une offre de service du SG (DAJ, DSI ...)
+  * une intervention d'un membre de la communauté beta.gouv
 
 ## T0 + 1 mois à T0 + 6 mois
 
