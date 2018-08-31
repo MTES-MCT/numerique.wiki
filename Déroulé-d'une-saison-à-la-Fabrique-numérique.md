@@ -1,15 +1,15 @@
 (en cours : déplacer les documents du drive vers ici https://drive.google.com/drive/folders/16wc1s9Y4495_28gdACX3HxetPVufvKaW)
 
-## T0-3 : Appel à candidatures Fabrique numérique
+## T0 - 3 mois : Appel à candidatures Fabrique numérique
 
 * [Texte de l'appel à candidature](./Appel-%C3%A0-candidature-%C3%A0-la-Fabrique-num%C3%A9rique-des-MTES-&-MCT)
 * [Formulaire de candidature](https://docs.google.com/forms/d/e/1FAIpQLSddmZql58LjjGJkkOUc_hw4pEXPuWYfWgDiKC5IMUGD11BOpg/viewform)
 
-## T0-2 : Informer les candidats retenus à l’oral et ceux non retenus
+## T0 - 2 mois : Informer les candidats retenus à l’oral et ceux non retenus
 
 * [Informer les candidats sélectionnés ou pas à l’oral](./Informer-les-candidats-s%C3%A9lectionn%C3%A9s-ou-pas-%C3%A0-l%E2%80%99oral)
 
-## T0-1 : Sélection des candidats lauréats
+## T0 - 1 mois : Sélection des candidats lauréats
 
 * [Sélection des candidats lauréats](./Sélection-des-candidats-lauréats)
 
@@ -19,7 +19,7 @@ Chaque agent intrapreneur, aidé par son coach, consacre le premier mois à l'**
 
 2 premiers moments collectifs : 
 * le [Bootcamp](./Bootcamp) 
-* la [Formation Alpha](./Formation-Alpha))
+* la [Formation Alpha](./Formation-Alpha)
 
 La pratique des méthodes (interview utilisateurs, *lean canvas*, entrainement à *pitcher* ...) et des [outils de travail](./Outils-pratiques) (*Trello*, *Slack*, *Google drive*, *appear.in*) utilisés à la Fabrique numérique sont autant d'occasions pour l'intégration (l'*onboarding*) des agents intrapreneurs. 
 
