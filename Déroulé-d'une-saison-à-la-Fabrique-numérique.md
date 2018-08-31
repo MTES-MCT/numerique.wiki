@@ -1,3 +1,5 @@
+# Sélection des agents intrapreneurs
+
 ## T0 - 3 mois : Appel à candidatures Fabrique numérique
 
 * [Texte de l'appel à candidature](./Appel-%C3%A0-candidature-%C3%A0-la-Fabrique-num%C3%A9rique-des-MTES-&-MCT)
@@ -10,6 +12,8 @@
 ## T0 - 1 mois : Sélection des candidats lauréats
 
 * [Sélection des candidats lauréats](./Sélection-des-candidats-lauréats)
+
+# Les 6 premiers mois d'incubation à la Fabrique numérique
 
 ## T0 à T0 + 1 mois : le vrai problème à résoudre
 
@@ -67,4 +71,8 @@ Ces premiers retours d'utilisation permettent d'améliorer le produit, ses fonct
 * Mois 3.5 : [Point Support - Intra](Point-support-intrapreneur)
 * Mois 3.5 : Point Support - Dev
 * Fin du mois 6 : le [board](./Board)
+
+# Après les 6 mois d'incubation
+
 * Mois 7 : Retex Coach - Retex Intra sur la saison écoulée 
+* Poursuite des produits numériques dont le *board* soutien l'investissement pour 6 mois supplémentaires
