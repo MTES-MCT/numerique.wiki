@@ -1,7 +1,9 @@
 (en cours : déplacer les documents du drive vers ici https://drive.google.com/drive/folders/16wc1s9Y4495_28gdACX3HxetPVufvKaW)
 
 ## T0-2 : Appel à candidatures
-<https://github.com/MTES-MCT/numerique/wiki/Appel-%C3%A0-candidature-%C3%A0-la-Fabrique-num%C3%A9rique-des-MTES-&-MCT>
+
+* [Texte de l'appel à candidature](./Appel-%C3%A0-candidature-%C3%A0-la-Fabrique-num%C3%A9rique-des-MTES-&-MCT)
+* [Formulaire de candidature](https://docs.google.com/forms/d/e/1FAIpQLSddmZql58LjjGJkkOUc_hw4pEXPuWYfWgDiKC5IMUGD11BOpg/viewform)
 
 ## T0-1 : Informer les candidats sélectionnés ou pas à l’oral
 <https://github.com/MTES-MCT/numerique/wiki/Informer-les-candidats-s%C3%A9lectionn%C3%A9s-ou-pas-%C3%A0-l%E2%80%99oral>
