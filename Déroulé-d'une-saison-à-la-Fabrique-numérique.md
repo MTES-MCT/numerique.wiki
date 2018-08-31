@@ -30,6 +30,7 @@ La pratique des méthodes (interview utilisateurs, *lean canvas*, entrainement �
 * [Stand-up beta.gouv](./Stand-up-meeting-de-beta.gouv)
 * Point hebdomadaire coach - agent intrapreneur : Toutes les semaines, à la même heure, une heure entre le coach et l'intrapreneur.
 * Point mensuel coach - support
+* Point hebdo support - "chef" coach
 
 ## Mois 2 à 6
 
