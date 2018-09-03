@@ -3,7 +3,7 @@
 * Les agents *intrapreneurs* du pôle ministériel, qui portent leurs services numériques **et** contribuent à la conception informatique
   * Élise Marion, DGALN/DHUP (habitat et urbanisme), administration centrale, service numérique *Aides-territoires*
   * Laurence Matringe, DGITM (transport), administration centrale, service numérique *Cobot*
-  * Alexandre Dupont, DGITM (transport), service déconcentré DREAL Bretagne, service numérique *A Dock*
+  * Alexandre Dupont, DGITM (transport), service déconcentré DREAL Bretagne, service numérique [A Dock](./A-Dock)
   * Guillaume Levieux, DGALN/DEB (eau et biodiversité), administration centrale, service numérique *Camino*
   * Matthieu Heurtel, DGALN/DHUP (habitat et urbanisme), administration centrale, service numérique *Locatio*
 
