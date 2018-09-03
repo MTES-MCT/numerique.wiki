@@ -1,4 +1,4 @@
-# [Sélection des agents intrapreneurs](./Sélection-des-agents-intrapreneurs)
+[Sélection des agents intrapreneurs](./Sélection-des-agents-intrapreneurs)
 
 # Les 6 premiers mois d'incubation
 
