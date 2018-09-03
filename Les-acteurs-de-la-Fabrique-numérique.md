@@ -1,11 +1,11 @@
 ### Les services numériques en cours de développement
 
 * Les agents *intrapreneurs* du pôle ministériel, qui portent leurs services numériques **et** contribuent à la conception informatique
-  * Élise Marion, DGALN/DHUP (habitat et urbanisme), administration centrale, service numérique *Aides-territoires*
-  * Laurence Matringe, DGITM (transport), administration centrale, service numérique *Cobot*
+  * Élise Marion, DGALN/DHUP (habitat et urbanisme), administration centrale, service numérique [Aides-territoires](./Aides-territoires)
+  * Laurence Matringe, DGITM (transport), administration centrale, service numérique [Co-construisons](./Co-construisons)
   * Alexandre Dupont, DGITM (transport), service déconcentré DREAL Bretagne, service numérique [A Dock](./A-Dock)
-  * Guillaume Levieux, DGALN/DEB (eau et biodiversité), administration centrale, service numérique *Camino*
-  * Matthieu Heurtel, DGALN/DHUP (habitat et urbanisme), administration centrale, service numérique *Locatio*
+  * Guillaume Levieux, DGALN/DEB (eau et biodiversité), administration centrale, service numérique [Camino](./Camino)
+  * Matthieu Heurtel, DGALN/DHUP (habitat et urbanisme), administration centrale, service numérique [Locatio](./Locatio)
 
 * Les *coach*, qui accompagnent les équipes selon l'approche *lean startup*
   * Jeoffrey Arruyer, NUMA, spécialité "produit"
@@ -30,8 +30,8 @@ et les directeurs.rices d'administration centrale, sponsors des services numéri
 ### Les anciens participants et services numériques
 
 * Les agents intrapreneurs du pôle ministériel  
-  * Michel Perrel, service déconcentré DREAL PACA, service numérique *Assec*
-  * Jacob Carbonel, service déconcentré DREAL Grand Est, service numérique *Aeris*
+  * Michel Perrel, service déconcentré DREAL PACA, service numérique [Assec](./Assec)
+  * Jacob Carbonel, service déconcentré DREAL Grand Est, service numérique [Aeris](./Aeris)
 
 * Les développeurs
   * Matthieu Lassalvy, service numérique *Assec*
