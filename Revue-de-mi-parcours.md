@@ -1,3 +1,5 @@
+L'intrapreneur doit remplir cette [fiche](./Fiche-produit-synth%C3%A8se-type-%C3%A0-remplir-pour-les-points-%C3%A9tapes)
+
 ## Attendus
 
 *   Pour l'équipe produit : avoir un retour _challengeant_ 3 mois après le début
