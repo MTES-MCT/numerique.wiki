@@ -7,3 +7,4 @@ Ce service est d’abord développé pour et avec des agriculteurs du Var, qui o
 
 Pour nos missions de service public : Assec simplifie la communication de l’Etat vers les usagers de l’eau, sans sacrifier la complexité de la gestion de l’eau. Assec participe d’une bonne gestion de la sécheresse en permettant un partage équitable de la ressource et la préservation des cours d’eau et nappes souterraines.
 
+Fiche produit : <https://mtes-mct.github.io/numerique/startup/assec.html>
