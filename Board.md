@@ -1,5 +1,7 @@
 > A l'issue des 6 premiers mois d'accélération, une décision doit être prise quant au devenir de la startup. Une instance de décision est réunie, composée du SG, des DG, des sponsors et de représentants d'utilisateurs. Ce board a alors le choix de tout arrêter, de continuer en sortant du mode Startup, ou d’augmenter l’investissement pour accélérer la startup. Autrement dit, est-ce que la direction générale souhaite financer la poursuite du produit numérique ? Et est-ce que le service numérique se poursuit selon l’approche Fabrique numérique ?
 
+L'intrapreneur doit remplir cette [fiche](./Fiche-produit-synth%C3%A8se-type-%C3%A0-remplir-pour-les-points-%C3%A9tapes)
+
 ## Attendus
 
 *   Est-ce que la direction générale souhaite financer la poursuite du produit numérique ?
