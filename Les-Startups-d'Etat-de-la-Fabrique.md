@@ -60,3 +60,44 @@ Equipe :
 * Laurence Matringe, DGITM (transport), administration centrale, service numérique 
 * Roxane Schultz, coach
 * Stephane Legouffe, développeur
+
+# Camino
+_Saison 1, en construction_  
+
+**Camino ouvre les données du domaine minier pour partager l'information sur les projets et faciliter leur gestion/**
+
+En dotant l’administration d’un outil de gestion des domaines miniers, Camino simplifie les démarches des entreprises, ouvre les projets aux citoyens et facilite le travail des agents publics. Grâce à Camino, vous pouvez déjà consulter les caractéristiques des titres miniers valides sur une carte à jour et suivre les projets en cours à chaque étape importante de leur vie. Ainsi les entreprises gagnent en visibilité sur leur business, les agents publics construisent un service commun et bénéficient d’une vision partagée, enfin les citoyens accèdent simplement aux informations qui les concernent.
+
+Pour nos missions de service public : (1) un accès plus simple aux dossiers et données partagés avec les entreprises, les administrations et opérateurs publics pour concentrer l’effort des agents public sur les points clefs des projets ; (2) une nouvelles capacité à maîtriser et valoriser les données pour pleinement assurer les missions régaliennes de pilotage et de gestion des domaines miniers nationaux.
+
+Site :  
+<http://camino.beta.gouv.fr/>
+
+Fiche produit :  
+<https://mtes-mct.github.io/numerique/startup/camino.html>
+
+L'équipe :  
+* Guillaume Levieux, DGALN/DEB (eau et biodiversité), administration centrale, service numérique
+* Joeffrey Arruyer, Coach
+* François Romain, développeur
+
+
+# Locatio
+_Saison 1, en construction_  
+
+**Locatio  rétablit la confiance entre locataires et propriétaires.**
+
+Locatio vise à remettre la confiance au centre de la relation entre bailleurs et propriétaires en éprouvant, synthétisant et standardisant l’information des dossiers de location. Après 3 mois seulement de développement, le projet a reçu une validation à la fois des bailleurs particuliers et des locataires. Si cette validation est cruciale, elle reste cantonnée à un nombre réduit d’utilisateurs : il est désormais nécessaire d'entrer dans la phase de montée en charge du produit. Locatio se propose ainsi d’actionner différents partenariats stratégiques (acteurs publics ou parapublics, startups de l’écosystème, professionnels de l’immobilier, etc.) durant le deuxième semestre 2018.
+
+Pour nos missions de service public : Locatio permet à l’Etat de jouer son rôle de tiers de confiance. L’Etat est le seul acteur à pouvoir jouer légitimement ce rôle dans un contexte de relation tendues entre propriétaires et locataires. A terme le service participera à la connaissance du monde du logement (enjeu essentiel pour des politiques publiques de plusieurs milliards d’euros annuels). 
+
+Site :  
+<https://location.beta.gouv.fr>
+
+Fiche produit :  
+<https://mtes-mct.github.io/numerique/startup/locat.io.html>
+
+Equipe :  
+* Matthieu Heurtel, DGALN/DHUP (habitat et urbanisme), administration centrale, service numérique
+* Julien Dreher, Coach
+* Harlow Fres, Développeur
