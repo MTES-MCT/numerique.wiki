@@ -1,5 +1,5 @@
 # Adock
-_Alexandre Dupont, DGITM (transport), service déconcentré DREAL Bretagne, service numérique_
+_Alexandre Dupont, DGITM (transport), service déconcentré DREAL Bretagne, service numérique_  
 _Jeoffrey Arruyer, coach_
 
 <http://adock.beta.gouv.fr/>
