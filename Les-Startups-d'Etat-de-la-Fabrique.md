@@ -101,3 +101,41 @@ Equipe :
 * Matthieu Heurtel, DGALN/DHUP (habitat et urbanisme), administration centrale, service numérique
 * Julien Dreher, Coach
 * Harlow Fres, Développeur
+
+# Assec
+_Saison 1, Produit abandonné_  
+
+**Assec informe des règles de partage de l’eau en période de sécheresse.**
+
+Le premier enjeu est de rendre facile d’accès et compréhensible les règles complexes de partage de l’eau en période de sécheresse.
+Ce service est d’abord développé pour et avec des agriculteurs du Var, qui ont besoin d’information précise et de règles adaptées à leurs multiples utilisations de l’eau, afin de minimiser l’impact de la sécheresse sur l’économie agricole. Une réponse précise leur est apportée, ainsi que la possibilité d’être averti de tout changement de situation par alerte mail.
+
+Pour nos missions de service public : Assec simplifie la communication de l’Etat vers les usagers de l’eau, sans sacrifier la complexité de la gestion de l’eau. Assec participe d’une bonne gestion de la sécheresse en permettant un partage équitable de la ressource et la préservation des cours d’eau et nappes souterraines.
+
+Fiche produit :  
+<https://mtes-mct.github.io/numerique/startup/assec.html>
+
+L'équipe :  
+* Michel Perrel, service déconcentré DREAL PACA, service numérique
+* Julien Dreher, coach
+* Matthieu Lassalvy, développeur
+
+# Aeris  
+_Saison 1, Produit abandonné_  
+
+**Aeris facilite et harmonise le suivi des émissions de polluants dans l'air des installations industrielles.**
+
+Aujourd'hui, Aeris permet déjà aux exploitants d'incinérateurs de déchets dans le Grand Est de déclarer en ligne leurs rejets dans l'air. Exploitants et inspecteurs ont accès à un tableau de bord permettant de suivre l’évolution de ces rejets et d’identifier les rejets anormaux.
+
+Pour nos missions de service public :  
+* Mieux cibler l’action de l’inspection et être plus réactif
+* Améliorer la connaissance des rejets des installations industrielles
+* Pouvoir répondre aux demandes d’information à l’échelon européen
+
+Fiche produit :  
+<https://mtes-mct.github.io/numerique/startup/aeris.html>
+
+Equipe : 
+* Jacob Carbonel, service déconcentré DREAL Grand Est, service numérique
+* Joeffrey Arruyer, Coach
+* Clément Camin, Développeur
