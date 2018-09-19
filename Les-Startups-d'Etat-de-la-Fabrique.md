@@ -1,8 +1,5 @@
 # Adock  
 _Saison 1, en construction_  
-    
-Alexandre Dupont, DGITM (transport), service déconcentré DREAL Bretagne, service numérique  
-Jeoffrey Arruyer, coach  
 
 <http://adock.beta.gouv.fr/>
 
@@ -15,11 +12,13 @@ Pour nos missions de service public : A Dock, positionné en tant que plateforme
 
 Fiche produit : <https://mtes-mct.github.io/numerique/startup/a-dock.html>
 
+Equipe : 
+* Alexandre Dupont, DGITM (transport), service déconcentré DREAL Bretagne, service numérique  
+* Jeoffrey Arruyer, coach  
+* Stéphane Raimbault, développeur
+
 # Aides-Territoires  
 _Saison 1, en construction_  
-  
-Élise Marion, DGALN/DHUP (habitat et urbanisme), administration centrale, service numérique  
-Héla Ghariani, coach
 
 <https://www.aides-territoires.beta.gouv.fr>
 
@@ -31,11 +30,13 @@ Pour nos missions de service public : En présentant de façon structurée et tr
 
 Fiche produit : <https://mtes-mct.github.io/numerique/startup/aides-territoires.html>
 
+Equipe : 
+* Élise Marion, DGALN/DHUP (habitat et urbanisme), administration centrale, service numérique  
+* Héla Ghariani, coach
+* Thibault Jouannic, développeur 
+
 # Cobot
 _Saison 1, en construction_  
-
-Laurence Matringe, DGITM (transport), administration centrale, service numérique 
-Roxane Schultz, coach
 
 <https://cobot.beta.gouv.fr/>
 
@@ -49,4 +50,7 @@ Pour nos missions de service public : dégager du temps de travail des agents en
 
 Fiche produit : <https://mtes-mct.github.io/numerique/startup/co-construisons.html>
 
-
+Equipe : 
+* Laurence Matringe, DGITM (transport), administration centrale, service numérique 
+* Roxane Schultz, coach
+* Stephane Legouffe, développeur
