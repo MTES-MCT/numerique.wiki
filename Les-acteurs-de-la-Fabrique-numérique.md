@@ -1,13 +1,13 @@
 ### Les services numériques en cours de développement
 
 * Les agents *intrapreneurs* du pôle ministériel, qui portent leurs services numériques **et** contribuent à la conception informatique
-  * Élise Marion, DGALN/DHUP (habitat et urbanisme), administration centrale, service numérique [Aides-territoires](./Aides-territoires)
-  * Laurence Matringe, DGITM (transport), administration centrale, service numérique [Co-construisons](./Co-construisons)
-  * Alexandre Dupont, DGITM (transport), service déconcentré DREAL Bretagne, service numérique [A Dock](./A-Dock)
-  * Guillaume Levieux, DGALN/DEB (eau et biodiversité), administration centrale, service numérique [Camino](./Camino)
-  * Matthieu Heurtel, DGALN/DHUP (habitat et urbanisme), administration centrale, service numérique [Locatio](./Locatio)
+  * Élise Marion, DGALN/DHUP (habitat et urbanisme), administration centrale, service numérique [Aides-territoires](https://github.com/MTES-MCT/numerique/wiki/Les-Startups-d'Etat-de-la-Fabrique#aides-territoires)
+  * Laurence Matringe, DGITM (transport), administration centrale, service numérique [Co-construisons](https://github.com/MTES-MCT/numerique/wiki/Les-Startups-d'Etat-de-la-Fabrique#cobot)
+  * Alexandre Dupont, DGITM (transport), service déconcentré DREAL Bretagne, service numérique [A Dock](https://github.com/MTES-MCT/numerique/wiki/Les-Startups-d'Etat-de-la-Fabrique#adock)
+  * Guillaume Levieux, DGALN/DEB (eau et biodiversité), administration centrale, service numérique [Camino](https://github.com/MTES-MCT/numerique/wiki/Les-Startups-d'Etat-de-la-Fabrique#camino)
+  * Matthieu Heurtel, DGALN/DHUP (habitat et urbanisme), administration centrale, service numérique [Locatio](https://github.com/MTES-MCT/numerique/wiki/Les-Startups-d'Etat-de-la-Fabrique#locatio)
 
-* Les *coach*, qui accompagnent les équipes selon l'approche *lean startup*
+* Les *coach(e)s*, qui accompagnent les équipes selon l'approche *lean startup*
   * Jeoffrey Arruyer, NUMA, spécialité "produit"
   * Julien Dreher, NUMA
   * Roxane Schultz, NUMA
@@ -30,8 +30,8 @@ et les directeurs.rices d'administration centrale, sponsors des services numéri
 ### Les anciens participants et services numériques
 
 * Les agents intrapreneurs du pôle ministériel  
-  * Michel Perrel, service déconcentré DREAL PACA, service numérique [Assec](./Assec)
-  * Jacob Carbonel, service déconcentré DREAL Grand Est, service numérique [Aeris](./Aeris)
+  * Michel Perrel, service déconcentré DREAL PACA, service numérique [Assec](https://github.com/MTES-MCT/numerique/wiki/Les-Startups-d'Etat-de-la-Fabrique#assec)
+  * Jacob Carbonel, service déconcentré DREAL Grand Est, service numérique [Aeris](https://github.com/MTES-MCT/numerique/wiki/Les-Startups-d'Etat-de-la-Fabrique#aeris)
 
 * Les développeurs
   * Matthieu Lassalvy, service numérique *Assec*
