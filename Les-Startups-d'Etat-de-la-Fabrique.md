@@ -1,7 +1,7 @@
 # Adock  
 _Saison 1, en construction_  
 
-> A Dock simplifie les relations entre les transporteurs et les chargeurs en mettant à disposition les données essentielles à leurs relations commerciales. 
+**A Dock simplifie les relations entre les transporteurs et les chargeurs en mettant à disposition les données essentielles à leurs relations commerciales. **
 
 Le premier enjeu est de redonner de la visibilité à l’ensemble des transporteurs en développant l’annuaire des 50 000 entreprises de transport de marchandises, accessible par un moteur de recherche multicritères, extrêmement simple d’utilisation. 
 Au-delà de l’accueil très positif de la profession et de leurs fédérations (FNTR, OTRE), l’équipe s’attèle désormais à faire connaître A Dock auprès des transporteurs pour qu’ils valident et mettent à jour leurs données.
