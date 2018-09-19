@@ -1,5 +1,5 @@
 # Adock  
-### _Saison 1, en construction_  
+_Saison 1, en construction_  
     
 Alexandre Dupont, DGITM (transport), service déconcentré DREAL Bretagne, service numérique  
 Jeoffrey Arruyer, coach  
@@ -17,7 +17,7 @@ Fiche produit : <https://mtes-mct.github.io/numerique/startup/a-dock.html>
 
 #Aides-Territoires  
 _Saison 1, en construction_  
--  
+  
 Élise Marion, DGALN/DHUP (habitat et urbanisme), administration centrale, service numérique  
 Héla Ghariani, coach
 
