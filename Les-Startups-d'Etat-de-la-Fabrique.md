@@ -1,6 +1,8 @@
 # Adock
-_Alexandre Dupont, DGITM (transport), service déconcentré DREAL Bretagne, service numérique_  
-_Jeoffrey Arruyer, coach_
+_Saison 1, en construction_  
+-    
+Alexandre Dupont, DGITM (transport), service déconcentré DREAL Bretagne, service numérique  
+Jeoffrey Arruyer, coach  
 
 <http://adock.beta.gouv.fr/>
 
@@ -12,3 +14,19 @@ Au-delà de l’accueil très positif de la profession et de leurs fédérations
 Pour nos missions de service public : A Dock, positionné en tant que plateforme de référence des professionnels du secteur du transport routier, utile depuis la recherche de transporteurs jusqu’à la validation des titres de circulation, permet à l’État, à travers l’utilisation de ces services numériques (site web ou par API), de mieux réguler le secteur et de faciliter la saine concurrence. 
 
 Fiche produit : <https://mtes-mct.github.io/numerique/startup/a-dock.html>
+
+#Aides-Territoires
+_Saison 1, en construction_  
+-  
+Élise Marion, DGALN/DHUP (habitat et urbanisme), administration centrale, service numérique  
+Héla Ghariani, coach
+
+<https://www.aides-territoires.beta.gouv.fr>
+
+>  Aides-territoires permet aux collectivités d’accéder aux meilleures aides pour leurs projets de territoire.
+
+Simplicité et égalité d’accès pour toutes les collectivités aux aides publiques relatives à l’aménagement durable, qu’elles soient financières ou non. Le service intéresse toutes les collectivités ainsi que les structures, publiques ou non, qui les accompagnent, mais le besoin est d’autant plus important chez les collectivités les moins dotées en ingénierie : les collectivités rurales, centres-bourgs, collectivités d’Outre-mer sont les utilisateurs privilégiés de la première version. 
+
+Pour nos missions de service public : En présentant de façon structurée et transparente l’offre en matière d’aides publiques disponibles à destination des collectivités, Aides-territoires permet à toute collectivité du territoire de disposer de la même information au même moment, contribuant ainsi à rétablir la confiance entre l’État et les collectivités. Ce gain en lisibilité favorisera à l’avenir une conception des aides & politiques publiques adaptées aux réalités des territoires. 
+
+Fiche produit : <https://mtes-mct.github.io/numerique/startup/aides-territoires.html>
