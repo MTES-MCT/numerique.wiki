@@ -1,10 +1,10 @@
-# T0 - 3 mois : Appel à candidatures Fabrique numérique
+## T0 - 3 mois : Appel à candidatures Fabrique numérique
   * [Texte de l'appel à candidature](https://github.com/MTES-MCT/numerique/wiki/L'appel-%C3%A0-Candidature#le-texte-de-lappel-%C3%A0-candidature)
   * [Formulaire de candidature](https://docs.google.com/forms/d/e/1FAIpQLSddmZql58LjjGJkkOUc_hw4pEXPuWYfWgDiKC5IMUGD11BOpg/viewform)
 
-# T0 - 2 mois : Informer les candidats retenus à l’oral et ceux non retenus
+## T0 - 2 mois : Informer les candidats retenus à l’oral et ceux non retenus
 
-## Mail pour les candidats non sélectionnés à l'oral
+### Mail pour les candidats non sélectionnés à l'oral
 
 _Objet_ : Votre candidature à la deuxième saison de la Fabrique numérique
 
@@ -18,7 +18,7 @@ _Corps de mail_
 
 _Votre proposition n'a pas été retenue._
 
-## Mail pour les candidats sélectionnés à l'oral
+### Mail pour les candidats sélectionnés à l'oral
 
 _Objet : _Votre candidature à la deuxième saison de la Fabrique numérique
 
@@ -48,6 +48,6 @@ Merci de nous confirmer par retour de mail à fabrique.numerique@developpement-d
 
 Bien cordialement,
 
-* T0 - 1 mois : Sélection des candidats lauréats - Le pitch Day
+## T0 - 1 mois : Sélection des candidats lauréats - Le pitch Day
 
 Organisation d'une journée où les candidats sont coachés pour présenter leur projets devant un jury : le (pitch day)[https://github.com/MTES-MCT/numerique/wiki/Le-pitch-day]
