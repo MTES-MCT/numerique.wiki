@@ -1,4 +1,4 @@
-Autrement dit, le *pitch day*.
+Le pitch day, c'est la journée de sélection des futurs intrapreneurs de la Fabrique Numérique.
 
 > Sélection par le comité décisionnel de la Fabrique numérique (comité composé des directeurs.rices d'administration centrale des MTES-MCT) des agents lauréats de l'appel à candidatures (maximum 6 produits numériques initiés par saison). 
 
