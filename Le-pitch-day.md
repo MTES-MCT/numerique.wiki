@@ -2,8 +2,6 @@ Le pitch day, c'est la journée de sélection des futurs intrapreneurs de la Fab
 
 > Sélection par le comité décisionnel de la Fabrique numérique (comité composé des directeurs.rices d'administration centrale des MTES-MCT) des agents lauréats de l'appel à candidatures (maximum 6 produits numériques initiés par saison). 
 
-## Format
-
 ### Matin
 
 Les agents sélectionnés pour l'oral sont challengés sur leur proposition par les _coach_, les agents _intrapreneurs_ des saisons précédentes, l'équipe support de la Fabrique numérique et des membres de la communauté beta.gouv invités
