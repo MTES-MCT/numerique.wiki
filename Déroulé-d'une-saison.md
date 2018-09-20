@@ -1,5 +1,3 @@
-[Sélection des agents intrapreneurs](./Sélection-des-agents-intrapreneurs)
-
 # Les 6 premiers mois d'incubation
 
 ## T0 à T0 + 1 mois : le vrai problème à résoudre
@@ -36,8 +34,7 @@ Le bootcamp permet de travailler sur :
   - Par quelle population va-t-on commencer ? 
   - Quelles sont les premières hypothèses à tester auprès des utilisateurs ?
 
-`Déroulé du premier jour 
-
+> Déroulé du premier jour 
 * Matin : Embarquement (9h30 - 12h30)
   * Petit déjeuner : se connaître
   * Préparation des outils (slack, github, trello...)
@@ -50,7 +47,6 @@ Le bootcamp permet de travailler sur :
   * Présentation des projets
   * Retour sur le pitch canvas
   * Première mise à jour de la fiche produit
-`
 
 * la [Formation Alpha](./Formation-Alpha)
 
