@@ -8,7 +8,7 @@
       - [Le développeur](#le-d-veloppeur)
       - [Des *open lab*](#des--open-lab-)
       - [Les itérations](#les-it-rations)
-    + [Les rendez-vous](#les-rendez-vous)
+    + [Les points d'étapes](#les-points-d--tapes)
 - [Après les 6 mois d'incubation](#apr-s-les-6-mois-d-incubation)
 
 # Les 6 premiers mois d'incubation
