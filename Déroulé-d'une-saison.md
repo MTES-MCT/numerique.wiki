@@ -113,12 +113,12 @@ Ces premiers retours d'utilisation permettent d'améliorer le produit, ses fonct
 
 ### Les points d'étapes
 
-* Mois 2 : [Point d'étape avec le coach](./Point-étape-entre-l'intrapreneur-et-le-coach)
-* Mois 2 : [Pitch sponsor de proximité](./Pitch-sponsor-de-proximité)
-* Mois 3 : la [Revue de mi-parcours](./Revue-de-mi-parcours)
-* Mois 3.5 : [Point Support - Intra](Point-support-intrapreneur)
-* Mois 3.5 : Point Support - Dev
-* Fin du mois 6 : le [board](./Board)
+* Mois 2 : [Point d'étape avec le coach](https://github.com/MTES-MCT/numerique/wiki/Les-points-d'%C3%A9tape#mois-2---point-d--tape-avec-le-coach)
+* Mois 2 : [Pitch sponsor de proximité](https://github.com/MTES-MCT/numerique/wiki/Les-points-d'%C3%A9tape#mois-2---pitch-sponsor-de-proximit-)
+* Mois 3 : la [Revue de mi-parcours](https://github.com/MTES-MCT/numerique/wiki/Les-points-d'%C3%A9tape#mois-3---la-revue-de-mi-parcours)
+* Mois 3.5 : [Point Support - Intra](https://github.com/MTES-MCT/numerique/wiki/Les-points-d'%C3%A9tape#mois-35---point-support---intra)
+* Mois 3.5 : [Point Support - Dev](https://github.com/MTES-MCT/numerique/wiki/Les-points-d'%C3%A9tape#mois-35---point-support---dev)
+* Fin du mois 6 : le [board](https://github.com/MTES-MCT/numerique/wiki/Le-Board)
 
 # Après les 6 mois d'incubation
 
