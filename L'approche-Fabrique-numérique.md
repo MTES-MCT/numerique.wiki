@@ -6,11 +6,9 @@ C'est un levier pour améliorer le service à l'usager, faire évoluer la postur
 
 Afin d'accélérer ce mouvement, le Secrétariat général a mis en place un incubateur, la **_Fabrique numérique_**, pour développer des services numériques à destination des usagers (collectivités, entreprises, particuliers et agents).
 
-## L'approche Fabrique numérique
+**Une équipe pluridisciplinaire autonome et responsable, composée d'un agent *intrapreneur*, d'un coach et d'un développeur, devra répondre aux besoins des utilisateurs en 6 mois.** Pour cela, elle utilise la méthode de développement pas à pas « [Agile](http://agilemanifesto.org/iso/fr/manifesto.html) » pour résoudre un problème « l'irritant » :
 
-** Une équipe pluridisciplinaire autonome et responsable, composée d'un agent *intrapreneur*, d'un coach et d'un développeur, devra répondre aux besoins des utilisateurs en 6 mois.** Pour cela, elle utilise la méthode de développement pas à pas « [Agile](http://agilemanifesto.org/iso/fr/manifesto.html) » pour résoudre un problème « l'irritant » :
-
-*   **L'agent** du pôle ministériel, en **position _d'intrapreneur_ **, priorise les besoins fonctionnels du service numérique à l'écoute des usagers et partenaires. Il développe une stratégie de mise à disposition progressive du service numérique auprès des premiers utilisateurs. Il porte le service numérique en y dédiant une large part de son temps de travail.
+*   **L'agent** du pôle ministériel, en **position _d'intrapreneur_**, priorise les besoins fonctionnels du service numérique à l'écoute des usagers et partenaires. Il développe une stratégie de mise à disposition progressive du service numérique auprès des premiers utilisateurs. Il porte le service numérique en y dédiant une large part de son temps de travail.
 *   **Le coach** aide l'agent *intrapreneur* dans sa prise de fonction et veille au bon déroulé des travaux de l'équipe selon l'approche proposée par la Fabrique numérique.
 *   **Le développeur** réalise le développement du service numérique depuis le prototypage fonctionnel jusqu'à l'industrialisation. Le développeur assure le développement des fonctionnalités et le déploiement en continu du service numérique. Il choisit des outils qui garantissent une haute qualité de code informatique et débouchent sur un service numérique en ligne utilisé, et non pas un prototype qu'il faudrait re-développer avec les méthodes traditionnelles.
 
@@ -18,7 +16,7 @@ Des moments privilégiés ponctuent les six premiers mois pour maximiser les cha
 
 A l'issue des 6 mois, selon ses premiers résultats, le développement du service numérique pourra être poursuivi.
 
-## Calendrier de la deuxième saison
+## Calendrier type d'une saison
 
 <table>
   <tr>
