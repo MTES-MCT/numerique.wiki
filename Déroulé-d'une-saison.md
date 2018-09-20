@@ -10,7 +10,7 @@ La pratique des méthodes (interview utilisateurs, *lean canvas*, entrainement �
 
 Le premier moment collectif : 3 jours de travail intensif, dès la première semaine pour "dégrossir le sujet". Les conclusions de ces 3 jours de travail permettront de remplir une fiche produit qui constituera "l'acte de naissance" de la startup et rejoindra le [portefeuille des Startups d'Etat de la communauté beta.gouv](https://beta.gouv.fr/startups/).
 
-Le bootcamp permet de travailler sur : 
+**Le bootcamp permet de travailler sur :**
 
 - **Le problème à résoudre** 
   - Quel est l'irritant existant ? 
@@ -35,18 +35,18 @@ Le bootcamp permet de travailler sur :
   - Quelles sont les premières hypothèses à tester auprès des utilisateurs ?
 
 > Déroulé du premier jour 
-* Matin : Embarquement (9h30 - 12h30)
-  * Petit déjeuner : se connaître
-  * Préparation des outils (slack, github, trello...)
-  * Comment vous libérer le temps que vous dédiez à votre projet ?
-  * La vision des startups d'état
-  * Comment on va s'organiser dans les 6 mois à venir ?
-  * Objectifs du premier mois
-* Break : Déjeuner (12h30-14h00)
-* Après-midi : Fiche produit (14h00-18h00)
-  * Présentation des projets
-  * Retour sur le pitch canvas
-  * Première mise à jour de la fiche produit
+>* Matin : Embarquement (9h30 - 12h30)
+>  * Petit déjeuner : se connaître
+>  * Préparation des outils (slack, github, trello...)
+>  * Comment vous libérer le temps que vous dédiez à votre projet ?
+>  * La vision des startups d'état
+>  * Comment on va s'organiser dans les 6 mois à venir ?
+>  * Objectifs du premier mois
+>* Break : Déjeuner (12h30-14h00)
+>* Après-midi : Fiche produit (14h00-18h00)
+>  * Présentation des projets
+>  * Retour sur le pitch canvas
+>  * Première mise à jour de la fiche produit
 
 * la [Formation Alpha](./Formation-Alpha)
 
