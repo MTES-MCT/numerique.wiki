@@ -111,7 +111,7 @@ Une fois le produit mis entre les mains des utilisateurs, il s'agit de suivre so
 
 Ces premiers retours d'utilisation permettent d'améliorer le produit, ses fonctionnalités, son contenu, son ergonomie, les process de déploiement, etc.
 
-### Les rendez-vous
+### Les points d'étapes
 
 * Mois 2 : [Point d'étape avec le coach](./Point-étape-entre-l'intrapreneur-et-le-coach)
 * Mois 2 : [Pitch sponsor de proximité](./Pitch-sponsor-de-proximité)
