@@ -6,8 +6,6 @@
 - [Assec](#assec)
 - [Aeris](#aeris)
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
-
 # Adock  
 _Saison 1, en construction_  
 
