@@ -71,7 +71,7 @@ Pour se renseigner sur la prochaine formation Alpha, demander sur le [slack beta
 
 ### Mise en place des rendez-vous récurrents
 
-* [Stand-up meeting de la Fabrique numérique](.Stand-up-meeting-de-la-Fabrique-numérique)
+* [Stand-up meeting de la Fabrique numérique](https://github.com/MTES-MCT/numerique/wiki/Stand-up-meeting-de-la-Fabrique-num%C3%A9rique)
 * [Stand-up beta.gouv](./Stand-up-meeting-de-beta.gouv)
 * Point hebdomadaire coach - agent intrapreneur : Toutes les semaines, à la même heure, une heure entre le coach et l'intrapreneur.
 * Point mensuel coach - support
