@@ -48,7 +48,13 @@ Le premier moment collectif : 3 jours de travail intensif, dès la première sem
 >  * Retour sur le pitch canvas
 >  * Première mise à jour de la fiche produit
 
-* la [Formation Alpha](./Formation-Alpha)
+### la Formation Alpha
+
+2 jours de Retours d'expérience, interventions en plénière, ateliers concrets facilités par des coach sur des thèmes suivants : « Comment trouver son premier client », « Écouter ses utilisateurs partout le temps », « Survivre en milieu hostile » ou encore « Comment faire de l’industriel en mode artisanal ».
+
+Beta.gouv organise régulièrement 2 jours de formation pour les nouveaux agents *intrapreneurs*. Tous les agents *intrapreneurs*  de la Fabrique numérique doivent suivre cette formation.
+
+Pour se renseigner sur la prochaine formation Alpha, demander sur le [slack beta.gouv](https://startups-detat.slack.com/messages) dans la chaine #incubateur-alpha.
 
 ### Mise en place des rendez-vous récurrents
 
