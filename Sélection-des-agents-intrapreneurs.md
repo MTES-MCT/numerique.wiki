@@ -50,4 +50,4 @@ Bien cordialement,
 
 ## T0 - 1 mois : Sélection des candidats lauréats - Le pitch Day
 
-Organisation d'une journée où les candidats sont coachés pour présenter leur projets devant un jury : le (pitch day)[https://github.com/MTES-MCT/numerique/wiki/Le-pitch-day]
+Organisation d'une journée où les candidats sont coachés pour présenter leur projets devant un jury : le [pitch day](https://github.com/MTES-MCT/numerique/wiki/Le-pitch-day)
