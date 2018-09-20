@@ -1,1 +1,0 @@
-Le [Standup de beta.gouv](https://github.com/betagouv/beta.gouv.fr/wiki/Standup) se déroule chaque mercredi à 11h, 20 avenue de Ségur à Paris. Pour chaque équipe de la Fabrique numérique, y aller une fois par mois permet de rester proche de la communauté beta.gouv et bénéficier de l'expérience de nos pairs. 
