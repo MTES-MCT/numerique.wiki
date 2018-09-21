@@ -21,7 +21,9 @@ La pratique des méthodes (interview utilisateurs, *lean canvas*, entrainement �
 
 ### Le bootcamp
 
-Le premier moment collectif : 3 jours de travail intensif, dès la première semaine pour "dégrossir le sujet". Les conclusions de ces 3 jours de travail permettront de remplir une fiche produit qui constituera "l'acte de naissance" de la startup et rejoindra le [portefeuille des Startups d'Etat de la communauté beta.gouv](https://beta.gouv.fr/startups/).
+Le premier moment collectif à la Fabrique numérique : 3 jours de travail répartis sur les 2 premières semaines.
+Il s'agit de : *faire ses interview utilisateurs* et *remplir son lean canvas*.
+Cela permettra de remplir une *fiche produit* qui constituera l'acte de naissance de la startup et rejoindra le [portefeuille des Startups d’État de la communauté beta.gouv](https://beta.gouv.fr/startups/).
 
 **Le bootcamp permet de travailler sur :**
 
