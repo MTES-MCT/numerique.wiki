@@ -7,4 +7,5 @@
 * Inviter le dev aux tableaux Trello de l'équipe
 * Les choix des technologies sont à la discrétion du·de la dev
 * Le choix de l'hébergement sont au choix du·de la dev, mais hébergement en France (OVH remplit les conditions)
-* Sous domaine et redirection DNS XXX.beta.gouv.fr : à demander sur le slack beta gouv
+* Sous domaine et redirection DNS XXX.beta.gouv.fr : à demander (gentiment évidement) sur le Slack Beta gouv channel #incubateur-ops
+* Pour les statistiques d'utilisation de votre service numérique (https://stats.data.gouv.fr - instance matomo respectueuse RGPD), demander sur le Slack Beta gouv channel #incubateur-ops pour y enregistrer votre produit
