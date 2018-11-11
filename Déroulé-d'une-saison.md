@@ -99,6 +99,8 @@ A l'issue du mois 1, arrive le développeur. Le développeur aura son mot à dir
 
 Le binôme agent intrapreneur/développeur définit en autonomie ses routines de travail et ses *sprints* de développement.
 
+Onboarding développeur : https://github.com/MTES-MCT/numerique/wiki/Onboarding-DEV
+
 #### Des *open lab*
 
 Un atelier ouvert (*open lab*) est un moment de travail avec les utilisateurs finaux. Pendant cet atelier, il s'agit de présenter le plus humblement possible l'état de votre produit. Peu importe que ce soit une version en ligne ou un simple prototype papier, l'objectif est de récolter le plus des retours des utilisateurs et de les engager dans votre démarche.
