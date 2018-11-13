@@ -27,7 +27,7 @@ L'intrapreneur doit remplir cette [fiche](./Fiche-produit-synth%C3%A8se-type-%C3
 **Participants**
 
 *   Equipe produit : l'agent intrapreneur, le développeur et le coach
-*   Sponsor de proximité
+*   Sponsor de proximité (le sponsor de proximité, c'est "souvent" celui qui a validé la candidature de l'agent intrapreneur, une personne qui soutient vraiment l'agent et son produit, sans être trop haut dans la hiérarchie, (il/elle se rend compte de l'impact que c'est d'avoir un agent intrapreneur dans son service). Après, on interroge cela au cas par cas, selon les produits.
 *   Support Fabrique numérique
 *   Coachs
 *   Intrapreneurs saison 1
