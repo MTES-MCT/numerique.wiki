@@ -15,7 +15,7 @@
     * Sébastien Vienot, Romain Campillo, Christophe Riboullet, DGPR, service déconcentré DREAL AURA - Outil pour les inspecteurs et industriels Installations classées pour la protection de l'environnement
     * Jean-Michel Coste, DGALN/DHUP, administration centrale - Dématérialisation des permis de construire
   * Saison 2 hors comité de sélection
-    * David Caubel, DGITM-CGDD, administration centrale, plateforme de mise en relation collectivités et nouvelles mobilités (French Mobility)
+    * David Caubel, CGDD - pour DGITM, administration centrale, plateforme de mise en relation collectivités et nouvelles mobilités (French Mobility)
     * Martin Regner, Sonia Godard, ADEME, opérateur, rapprocher particuliers et acteurs du développement durable, nationaux ou territoriaux sur les thématiques déchets, économies d’énergie, consommation 
 
 * Les *coach(e)s*, qui accompagnent les équipes selon l'approche *lean startup*
@@ -23,10 +23,10 @@
   * Julien Dreher, NUMA - saison 1
   * Roxane Schultz, NUMA - saison 1
   * Hela Ghariani, beta.gouv - saison 1 poursuite
-  * Maxime Basset, NUMA, support coach - saison 1 et saison 2
   * Sébastien Jallot, via NUMA, coach, saison 2
   * Claire Vigier, Numa, saison 2
   * Clément Chapalain, beta.gouv, saison 2
+  * Maxime Basset, NUMA, support coach - saison 1 et saison 2
 
 * Les développeurs, qui développent le code informatiques derrière les produits **et** contribuent à la vision produit.
   * Stéphane Raimbault, freelance, service numérique *A Dock*
