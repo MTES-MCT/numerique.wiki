@@ -1,25 +1,43 @@
 ### Les services numériques en cours de développement
 
 * Les agents *intrapreneurs* du pôle ministériel, qui portent leurs services numériques **et** contribuent à la conception informatique
-  * Élise Marion, DGALN/DHUP (habitat et urbanisme), administration centrale, service numérique [Aides-territoires](https://github.com/MTES-MCT/numerique/wiki/Les-Startups-d'Etat-de-la-Fabrique#aides-territoires)
-  * Laurence Matringe, DGITM (transport), administration centrale, service numérique [Co-construisons](https://github.com/MTES-MCT/numerique/wiki/Les-Startups-d'Etat-de-la-Fabrique#cobot)
-  * Alexandre Dupont, DGITM (transport), service déconcentré DREAL Bretagne, service numérique [A Dock](https://github.com/MTES-MCT/numerique/wiki/Les-Startups-d'Etat-de-la-Fabrique#adock)
-  * Guillaume Levieux, DGALN/DEB (eau et biodiversité), administration centrale, service numérique [Camino](https://github.com/MTES-MCT/numerique/wiki/Les-Startups-d'Etat-de-la-Fabrique#camino)
-  * Matthieu Heurtel, DGALN/DHUP (habitat et urbanisme), administration centrale, service numérique [Locatio](https://github.com/MTES-MCT/numerique/wiki/Les-Startups-d'Etat-de-la-Fabrique#locatio)
+  * Saison 1 (phase de construction Janvier 2018 à début Juillet 2018, puis phase de croissance)
+    * Élise Marion, DGALN/DHUP (habitat et urbanisme), administration centrale, service numérique [Aides-territoires](https://github.com/MTES-MCT/numerique/wiki/Les-Startups-d'Etat-de-la-Fabrique#aides-territoires)
+    * Laurence Matringe, DGITM (transport), administration centrale, service numérique [Co-construisons](https://github.com/MTES-MCT/numerique/wiki/Les-Startups-d'Etat-de-la-Fabrique#cobot)
+    * Alexandre Dupont, DGITM (transport), service déconcentré DREAL Bretagne, service numérique [A Dock](https://github.com/MTES-MCT/numerique/wiki/Les-Startups-d'Etat-de-la-Fabrique#adock)
+    * Guillaume Levieux, DGALN/DEB (eau et biodiversité), administration centrale, service numérique [Camino](https://github.com/MTES-MCT/numerique/wiki/Les-Startups-d'Etat-de-la-Fabrique#camino)
+    * Matthieu Heurtel, DGALN/DHUP (habitat et urbanisme), administration centrale, service numérique [Locatio](https://github.com/MTES-MCT/numerique/wiki/Les-Startups-d'Etat-de-la-Fabrique#locatio)
+  * Saison 2 (phase de construction d'Octobre 2018 à début Avril 2019)
+    * Karl Dupart, DGITM, administration centrale - Transport fluvial de marchandise
+    * Emmanuel Flahaut, DGPR, service déconcentré DREAL NA - Bordereaux de suivi des déchets
+    * Sophie Jacquemont, DIHAL, administration centrale - Résorption des bidonvilles 
+    * Laurent Olivé, DGPR, service déconcentré unité départementale DRIEE UD91 - Informations aux acquéreurs de sols pollués
+    * Sébastien Vienot, Romain Campillo, Christophe Riboullet, DGPR, service déconcentré DREAL AURA - Outil pour les inspecteurs et industriels Installations classées pour la protection de l'environnement
+    * Jean-Michel Coste, DGALN/DHUP, administration centrale - Dématérialisation des permis de construire
+  * Saison 2 hors comité de sélection
+    * David Caubel, DGITM-CGDD, administration centrale, plateforme de mise en relation collectivités et nouvelles mobilités (French Mobility)
+    * Martin Regner, Sonia Godard, ADEME, opérateur, rapprocher particuliers et acteurs du développement durable, nationaux ou territoriaux sur les thématiques déchets, économies d’énergie, consommation 
 
 * Les *coach(e)s*, qui accompagnent les équipes selon l'approche *lean startup*
-  * Jeoffrey Arruyer, NUMA, spécialité "produit"
-  * Julien Dreher, NUMA
-  * Roxane Schultz, NUMA
-  * Hela Ghariani, beta.gouv
-  * Maxime Basset, NUMA, support coach
+  * Jeoffrey Arruyer, NUMA, spécialité "produit" - saison 1 et saison 2
+  * Julien Dreher, NUMA - saison 1
+  * Roxane Schultz, NUMA - saison 1
+  * Hela Ghariani, beta.gouv - saison 1 poursuite
+  * Maxime Basset, NUMA, support coach - saison 1 et saison 2
+  * Sébastien Jallot, via NUMA, coach, saison 2
+  * Claire Vigier, Numa, saison 2
+  * Clément Chapalain, beta.gouv, saison 2
 
 * Les développeurs, qui développent le code informatiques derrière les produits **et** contribuent à la vision produit.
-  * Stéphane Raimbault, service numérique *A Dock*
-  * Thibault Jouannic, service numérique *Aides-territoires*
-  * François Romain, service numérique *Camino*
-  * Stéphane Legouffe, service numérique *Cobot*
-  * Harlow Fres, service numérique *Locatio*
+  * Stéphane Raimbault, freelance, service numérique *A Dock*
+  * Thibault Jouannic, freelance, service numérique *Aides-territoires*
+  * François Romain, freelance, service numérique *Camino*
+  * Stéphane Legouffe, freelance, service numérique *Cobot*
+  * Harlow Fres, freelance, service numérique *Locatio*
+  * Thomas Bouchardon, DSI MTES-MCTRCT, service numérique
+  * Mathieu Soldano, DSI MTES-MCTRCT, service numérique
+  * Tristan Robert, DSI MTES-MCTRCT, service numérique *fil'harmonic*
+  * Stéphane Vergier, DSI MTES-MCTRCT, service numérique *locatio*
 
 * Le support, ceux qui s'assurent du fonctionnement de l'approche proposée par la Fabrique numérique
   * Charles-Guillaume Blanchon, Secrétariat général du pôle ministériel, focus administration.
