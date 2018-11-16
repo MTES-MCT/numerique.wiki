@@ -34,8 +34,13 @@
   * François Romain, freelance, service numérique *Camino*
   * Stéphane Legouffe, freelance, service numérique *Cobot*
   * Harlow Fres, freelance, service numérique *Locatio*
-  * Thomas Bouchardon, DSI MTES-MCTRCT, service numérique
-  * Mathieu Soldano, DSI MTES-MCTRCT, service numérique
+  * Adrien Risser, freelance, service numérique *Camino*
+  * Anis Safine, freelance, service numérique bidonvilles
+  * Clément Camin, freelance, service numérique démat autorisation urbanisme
+  * Orion Charlier, freelance, service numérique bordereaux déchets
+  * Elias Boukamza, freelance, service numérique fluctuat
+  * Thomas Bouchardon, DSI MTES-MCTRCT, service numérique *kelrisks*
+  * Mathieu Soldano, DSI MTES-MCTRCT, service numérique *A Dock*, *Aides-territoires*
   * Tristan Robert, DSI MTES-MCTRCT, service numérique *fil'harmonic*
   * Stéphane Vergier, DSI MTES-MCTRCT, service numérique *locatio*
 
