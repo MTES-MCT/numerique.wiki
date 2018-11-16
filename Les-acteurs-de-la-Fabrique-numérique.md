@@ -45,8 +45,8 @@
   * Stéphane Vergier, DSI MTES-MCTRCT, service numérique *locatio*
 
 * Le support, ceux qui s'assurent du fonctionnement de l'approche proposée par la Fabrique numérique
-  * Charles-Guillaume Blanchon, Secrétariat général du pôle ministériel, focus administration.
-  * Samuel Goldszmidt, Secrétariat général du pôle ministériel, focus tech.
+  * Charles-Guillaume Blanchon, Secrétariat général du pôle ministériel
+  * Samuel Goldszmidt, Secrétariat général du pôle ministériel
 
 et les directeurs.rices d'administration centrale, sponsors des services numériques.
 
