@@ -44,6 +44,9 @@
   * Tristan Robert, DSI MTES-MCTRCT, service numérique *fil'harmonic*
   * Stéphane Vergier, DSI MTES-MCTRCT, service numérique *locatio*
 
+* Stagiaire
+  * Clémence Gourragne, stagiaire business developer sur *locatio*
+
 * Le support, ceux qui s'assurent du fonctionnement de l'approche proposée par la Fabrique numérique
   * Charles-Guillaume Blanchon, Secrétariat général du pôle ministériel
   * Samuel Goldszmidt, Secrétariat général du pôle ministériel
@@ -60,6 +63,9 @@ et les directeurs.rices d'administration centrale, sponsors des services numéri
   * Matthieu Lassalvy, service numérique *Assec*
   * Clément Camin, service numérique *Aeris*
   * Yann Boisselier, service numérique *Aides-territoires*
+
+* Stagiaire
+  * Lucie-Anna Oddon, stagiaire business developer sur *locatio*
 
 * Le support
   * Joël Mognol, Secrétariat général du pôle ministériel
