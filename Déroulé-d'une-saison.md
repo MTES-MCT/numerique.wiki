@@ -15,17 +15,17 @@
 
 ## T0 à T0 + 1 mois : le vrai problème à résoudre
 
-Chaque agent intrapreneur, aidé par son coach, consacre le premier mois à l'**investigation du vrai problème à résoudre** par leur service numérique. Chaque intrapreneur doit commencer à bâtir sa vision produit.
+Chaque agent "intrapreneur" (entrepreneur en interne), aidé par son coach (un praticien du numérique dans ses composantes technologiques et modes de faire, doté de compétences en conception de *produit numérique*), consacre le premier mois à l'**investigation du vrai problème à résoudre** par leur service numérique. Chaque agent intrapreneur doit commencer à bâtir sa vision produit.
 
-La pratique des méthodes (interview utilisateurs, *lean canvas*, entrainement à *pitcher* ...) et des [outils de travail](./Outils-pratiques) (*Trello*, *Slack*, *Google drive*, *appear.in*) utilisés à la Fabrique numérique sont autant d'occasions pour l'intégration (l'*onboarding*) des agents intrapreneurs. 
+La pratique des méthodes (interview utilisateurs, *lean canvas*, entrainement à *pitcher* ...) et des [outils de travail](./Outils-pratiques) (*Trello*, *Slack*, *Google Drive*, *appear.in*) utilisés à la Fabrique numérique sont autant d'occasions pour l'intégration (l'*onboarding*) des agents intrapreneurs. 
 
-### Le bootcamp
+### Le *bootcamp* (camp d'entraînement)
 
-Le premier moment collectif à la Fabrique numérique : 3 jours de travail répartis sur les 2 premières semaines.
+Premier moment collectif à la Fabrique numérique : 3 jours de travail répartis sur les 2 premières semaines.
 Il s'agit de : *faire ses interview utilisateurs* et *remplir son lean canvas*.
-Cela permettra de remplir une *fiche produit* qui constituera l'acte de naissance de la startup et rejoindra le [portefeuille des Startups d’État de la communauté beta.gouv](https://beta.gouv.fr/startups/).
+Cela permettra de remplir une *fiche produit* qui constituera l'acte de naissance de la Startup d'État qui rejoindra le [portefeuille de la communauté beta.gouv](https://beta.gouv.fr/startups/).
 
-**Le bootcamp permet de travailler sur :**
+Le *bootcamp* permet de travailler sur :
 
 - **Le problème à résoudre** 
   - Quel est l'irritant existant ? 
@@ -35,7 +35,7 @@ Cela permettra de remplir une *fiche produit* qui constituera l'acte de naissanc
 
 - **Les indicateurs d'impact** 
   - Comment pourra t'on mesurer la réussite du produit numérique ? 
-  - Quel est l'impact final attendu ?
+  - Quel est l'impact final attendu ? Quelle est la finalité ?
 
 - **Les interview avec des utilisateurs** : aller sur le terrain pour rencontrer nos futurs utilisateurs et comprendre le plus finement possible le problème
 
@@ -49,19 +49,19 @@ Cela permettra de remplir une *fiche produit* qui constituera l'acte de naissanc
   - Par quelle population va-t-on commencer ? 
   - Quelles sont les premières hypothèses à tester auprès des utilisateurs ?
 
-> Déroulé du premier jour 
->* Matin : Embarquement (9h30 - 12h30)
->  * Petit déjeuner : se connaître
->  * Préparation des outils (slack, github, trello...)
->  * Comment vous libérer le temps que vous dédiez à votre projet ?
->  * La vision des startups d'état
->  * Comment on va s'organiser dans les 6 mois à venir ?
->  * Objectifs du premier mois
->* Break : Déjeuner (12h30-14h00)
->* Après-midi : Fiche produit (14h00-18h00)
->  * Présentation des projets
->  * Retour sur le pitch canvas
->  * Première mise à jour de la fiche produit
+Déroulé du premier jour de bootcamp
+* Matin : Embarquement (9h30 - 12h30)
+  * Petit déjeuner : se connaître
+  * Préparation des outils (Slack, GitHub, Trello...)
+  * Comment vous libérez le temps que vous dédiez à votre projet ?
+  * La vision des Startups d'État
+  * Comment on va s'organiser dans les 6 mois à venir ?
+  * Objectifs du premier mois
+* Break : Déjeuner (12h30-14h00)
+* Après-midi : Fiche produit (14h00-18h00)
+  * Présentation des projets
+  * Le *pitch canvas*
+  * Première mise à jour de la fiche produit
 
 ### la Formation Alpha
 
@@ -69,7 +69,7 @@ Cela permettra de remplir une *fiche produit* qui constituera l'acte de naissanc
 
 Beta.gouv organise régulièrement 2 jours de formation pour les nouveaux agents *intrapreneurs*. Tous les agents *intrapreneurs*  de la Fabrique numérique doivent suivre cette formation.
 
-Pour se renseigner sur la prochaine formation Alpha, demander sur le [slack beta.gouv](https://startups-detat.slack.com/messages) dans la chaine #incubateur-alpha.
+Pour se renseigner sur la prochaine formation Alpha, demander sur le [slack beta.gouv](https://startups-detat.slack.com/messages) dans la chaine #incubateur-alpha. Cette formation est aussi disponible en MOOC.
 
 ### Mise en place des rendez-vous récurrents
 
