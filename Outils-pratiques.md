@@ -4,6 +4,8 @@
 
 Slack est un outil de messagerie instantanée bien plus efficace que les mails. Vous pouvez discuter à plusieurs, partager vos documents de travail, créer des chaines de discussions spécifiques et faire bien d'autres choses :)
 
+Slack est utilisé pour les échanges avec l'équipe produit (channel dédié), les autres membres de la Fabrique numérique (channels selon le besoin) ou les acteurs de la communauté betagouv (Slack dédié)
+
 ![screenshot slack](https://image.noelshack.com/fichiers/2018/31/3/1533137024-screenshot-slack.png)
 
 **Liens utiles**
@@ -38,5 +40,9 @@ Piwik, récemment renommé Matomo est un outil d'analyse de traffic gratuit et e
 ## Envoyer des campagnes de mails : Mailjet
 
 [Mailjet](https://app.mailjet.com/campaigns) est un service en ligne gratuit jusqu'à 50 000 mails qui permet d'envoyer des mails à l'ensemble d'une base de donnée et suivre les statistiques d'une campagne de emailing : taux d'ouverture, taux de clic, temps de lecture, etc.
+
+## Github
+
+[Github](http://github.com/) est utilisé a minima pour l'hébergement du code source des produits numériques développés à la Fabrique numérique.
 
 ![Screenshot Mailjet](https://image.noelshack.com/fichiers/2018/31/3/1533139275-screenshot-mailjet.png)
