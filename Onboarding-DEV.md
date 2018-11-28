@@ -5,6 +5,7 @@
 * Samuel Goldszmidt : Associer le·a developpeur·se à l'organisation MTES-MCT sur GitHub (https://github.com/orgs/MTES-MCT/people)
 * Samuel Goldszmidt ou Maxime Basset : Inviter le·a developpeur·se sur le Slack Fabrique Numérique (https://la-fabrique-numerique.slack.com/admin)
 * Maxime Basset : Inviter le·a developpeur·se sur le Slack Beta gouv
+* Samuel Goldszmidt ou Charles-Guillaume Blanchon : Inviter le·a developpeur·se sur le Google cal Fabrique numérique.
 * Samuel Goldszmidt ou Maxime Basset : Proposer au·à la developpeur·se de se présenter sur les 2 Slack
 * Samuel Goldszmidt  ou Maxime Basset : Entrer les mail, compte Google Drive, n° de téléphone sur le https://docs.google.com/spreadsheets/d/1FJNnACyyikDvZmM1HJxYzflrJ0ze8XsiSInzUjyN-9M/edit#gid=0
 * Équipe produit : Inviter le·a developpeur·se aux tableaux Trello de l'équipe
