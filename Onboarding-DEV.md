@@ -11,7 +11,7 @@ iCal : https://calendar.google.com/calendar/ical/fabrique.numerique.calendrier%4
 * Samuel Goldszmidt ou Maxime Basset : Proposer au·à la developpeur·se de se présenter sur les 2 Slack
 * Samuel Goldszmidt  ou Maxime Basset : Entrer les mail, compte Google Drive, n° de téléphone sur le https://docs.google.com/spreadsheets/d/1FJNnACyyikDvZmM1HJxYzflrJ0ze8XsiSInzUjyN-9M/edit#gid=0
 * Équipe produit : Inviter le·a developpeur·se aux tableaux Trello de l'équipe
-* Charles-Guillaume Blanchon ou Samuel Goldszmidt : Badge pour accès à l'arche
+* Charles-Guillaume Blanchon ou Samuel Goldszmidt : Badge pour accès à l'arche (détail ici : https://github.com/MTES-MCT/numerique/wiki/Obtenir-un-badge-d'acc%C3%A8s)
 * Charles-Guillaume Blanchon ou Samuel Goldszmidt : Accès Wifi Fabrique numérique
 
 [Les outils utilisés à la Fabrique numérique](https://github.com/MTES-MCT/numerique/wiki/Outils-pratiques)
