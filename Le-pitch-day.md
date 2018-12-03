@@ -10,4 +10,4 @@ Les agents sélectionnés pour l'oral, environ 12 agents, sont *challengés* sur
 
 Le jury est *coaché* afin qu'il adopte un point de vue d'investisseur pour juger les candidats.
 
-Chaque candidat passe devant le jury : 9 minutes par candidat (4 minutes de *pitch* et 5 minutes d'échange avec le jury). A l'issue du jury, les lauréats recevront un courrier des maraine et parrains de l'incubateur.
+Chaque candidat passe devant le jury : 9 minutes par candidat (4 minutes de *pitch* et 5 minutes d'échange avec le jury). A l'issue du jury, les lauréats recevront un courrier des marraine et parrain de l'incubateur.
