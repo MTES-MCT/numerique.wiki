@@ -133,3 +133,4 @@ Ces premiers retours d'utilisation permettent d'améliorer le produit, ses fonct
 
 * Mois 7 : Retex Coach - Retex Intra sur la saison écoulée 
 * Poursuite des produits numériques dont le *board* soutien l'investissement pour 6 mois supplémentaires
+* Mois 11 : Exercice de préparation au pitch du *board* avec l'ensemble des startups qui ont continué.
