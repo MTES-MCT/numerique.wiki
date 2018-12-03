@@ -1,7 +1,7 @@
 # Wiki de la Fabrique numérique des MTES & MCT
 
 <p align="center"> 
-<img src="https://image.noelshack.com/fichiers/2018/31/4/1533197674-logo-de-la-fabrique-numerique-v22.png">
+<img src="http://image.noelshack.com/fichiers/2018/49/1/1543835400-logo-fabriquenumerique.png">
 </p>
 
 L'ensemble des pages de ce wiki sont accessibles depuis la page **[Déroulé d'une saison à la Fabrique numérique](https://github.com/MTES-MCT/numerique/wiki/D%C3%A9roul%C3%A9-d'une-saison)** qui détaille l'organisation des six premiers mois d'incubations des produits des agents *intrapreneurs*.
