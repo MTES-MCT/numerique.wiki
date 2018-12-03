@@ -1,4 +1,5 @@
 Le *pitch day* est la journée de sélection des futurs agents intrapreneur·es à la Fabrique Numérique. 
+
 Le jury de la Fabrique numérique, composé des directeurs·rices d'administration centrale des MTES-MCTRCT sélectionnera ce jour-là les agents lauréats de l'appel à candidatures (maximum 6 produits numériques initiés par saison). 
 
 ## Matin
