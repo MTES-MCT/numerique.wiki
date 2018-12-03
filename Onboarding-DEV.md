@@ -29,7 +29,9 @@ iCal : https://calendar.google.com/calendar/ical/fabrique.numerique.calendrier%4
   * du reporting des erreurs (sentry)
   * du monitoring de leur produit (New Relic)
   * des backups des données
-  * de la documentation à jour,
+  * un produit qui respecte les standards d'accessibilité (ARIA, et à minima passe ce test : https://validator.w3.org/)
+  * lorsque vous mettez une carte, vous pouvez utiliser celle de l'IGN
+  * de la documentation à jour
 ... mais pas tout ça dès le premier jour !
 
 
@@ -39,3 +41,25 @@ iCal : https://calendar.google.com/calendar/ical/fabrique.numerique.calendrier%4
 * Agilité et sécurité : en partant de https://www.ssi.gouv.fr/administration/guide/agilite-et-securite-numeriques-methode-et-outils-a-lusage-des-equipes-projet/ , vous (pouvez|devrez) organiser a minima un atelier d'analyse des risques, et, souhaitons-le, passer l'étape d'homologation
 * "La question technique de la semaine" : vous voulez échanger sur un sujet technique avec d'autres développeurs·ses ? Proposez le sur le Slack, et si les échanges sont fructueux, consolidez-les et publiez-le (ici ou ailleurs !)
 * "Et pourquoi pas proposer à un·e autre développeur·se de relire son code ou le vôtre ?"
+
+## Le périmètre ministériel du MTES-MCTRCT
+
+* Vous avez atterri dans la partie administrative de 2 ministères, les ministère de la Transition écologique et solidaire "MTES" (qui contient aussi le ministère en charge des transports), et de la Cohésion des territoires et des Relations avec les collectivités territoriales.
+
+* Les politiques publiques portées par ce pôle ministériel : 
+  * MTES : 
+    * DGPR : la prévention des risques (naturels, technologiques, industriels)
+    * DGITM : les transports
+    * DGEC : l'énergie, le climat
+    * DEB : l'eau et la biodiversité
+  * MCT-RCT
+    * DHUP : le logement, l'urbanisme
+
+ 
+* 40 000 agents
+  * en administration centrale (ie. sur le site de la Défense, dans l'Arche pour la partie secrétariat général qui regroupe les fonctions supports, et dans la tour Séquoïa pour les directions métiers)
+  * en service déconcentré : DREAL, DIR, DIRM, DDT, DEAL
+  * des opérateurs (IGN, Météo-France, ADEME, Cerema, CSTB ...)
+ 
+* de très nombreux systèmes d'informations et bases de données
+
