@@ -18,7 +18,24 @@ iCal : https://calendar.google.com/calendar/ical/fabrique.numerique.calendrier%4
 
 ## A savoir pour le·a developpeur·se
 
-* Les choix des technologies sont à la discrétion du·de le·a developpeur·se
-* Le choix de l'hébergement sont au choix du·de le·a developpeur·se, mais hébergement en France (OVH remplit les conditions)
+* Les choix techniques sont à l'entière discrétion du·de le·a developpeur·se (et "with great power comes great responsibility").
+* Le choix de l'hébergement sont au choix du·de le·a developpeur·se, mais hébergement en France (OVH remplit les conditions, et plusieurs stratégies existent : OVH dédié, OVH + LXC, VPS OVH + Docker)
 * Sous domaine et redirection DNS XXX.beta.gouv.fr : à demander par le·a developpeur·se (gentiment évidement) sur le Slack Beta gouv channel #incubateur-ops
 * Pour les statistiques d'utilisation de votre service numérique (https://stats.data.gouv.fr - instance matomo respectueuse RGPD), à demander par le·a developpeur·se sur le Slack Beta gouv channel #incubateur-ops pour y enregistrer votre produit
+
+* On attend des développeurs·ses
+  * un déploiement automatique de leur code (local, pré-prod et production - Ansible, Docker, Fabric, "Vaste champ des possibles tant que c'est reproductible.")
+  * des tests (test unitaire, test d'intégration, ... couverture de code)
+  * du reporting des erreurs (sentry)
+  * du monitoring de leur produit (New Relic)
+  * des backups des données
+  * de la documentation à jour,
+... mais pas tout ça dès le premier jour !
+
+
+## Des ressources et des idées, pour ne pas se brider !
+
+* Faites-donc un tour des différents produits de la Fabrique numérique et plus généralement de la communauté Beta.gouv pour trouver des bonnes idées, faire converger vos choix et trouver des développeurs·ses interlocuteurs·rices côté tech !
+* Agilité et sécurité : en partant de https://www.ssi.gouv.fr/administration/guide/agilite-et-securite-numeriques-methode-et-outils-a-lusage-des-equipes-projet/ , vous (pouvez|devrez) organiser a minima un atelier d'analyse des risques, et, souhaitons-le, passer l'étape d'homologation
+* "La question technique de la semaine" : vous voulez échanger sur un sujet technique avec d'autres développeurs·ses ? Proposez le sur le Slack, et si les échanges sont fructueux, consolidez-les et publiez-le (ici ou ailleurs !)
+* "Et pourquoi pas proposer à un·e autre développeur·se de relire son code ou le vôtre ?"
