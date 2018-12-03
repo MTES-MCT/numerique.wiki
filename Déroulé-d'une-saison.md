@@ -69,7 +69,7 @@ Déroulé du premier jour de bootcamp
 
 Beta.gouv organise régulièrement 2 jours de formation pour les nouveaux agents *intrapreneurs*. Tous les agents *intrapreneurs*  de la Fabrique numérique doivent suivre cette formation.
 
-Pour se renseigner sur la prochaine formation Alpha, demander sur le [slack beta.gouv](https://startups-detat.slack.com/messages) dans la chaine #incubateur-alpha. Cette formation est aussi disponible en MOOC.
+Plus de renseignement sur la prochaine formation Alpha [ici](https://beta.gouv.fr/alpha/). Cette formation est aussi disponible sous la forme d'un MOOC.
 
 ### Mise en place des rendez-vous récurrents
 
