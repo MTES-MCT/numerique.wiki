@@ -124,6 +124,11 @@ Ces premiers retours d'utilisation permettent d'améliorer le produit, ses fonct
 * Mois 3.5 : [Point Support - Dev](https://github.com/MTES-MCT/numerique/wiki/Les-points-d'%C3%A9tape#mois-35---point-support---dev)
 * Fin du mois 6 : le [board](https://github.com/MTES-MCT/numerique/wiki/Le-Board)
 
+* Focus données et droit
+  * 1 présentation par la DAJ (et présence possible de juristes de la DINSIC) entre 0 et 3 mois sur le RGPD, et plus généralement la protection des données
+  * La DAJ rencontre chaque agent intrapreneur pour vérifier les données manipulées dans le produit autour du 3e ou 4e mois.
+
+
 # Après les 6 mois d'incubation
 
 * Mois 7 : Retex Coach - Retex Intra sur la saison écoulée 
