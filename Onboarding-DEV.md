@@ -42,9 +42,9 @@ iCal : https://calendar.google.com/calendar/ical/fabrique.numerique.calendrier%4
 
 ## Le périmètre ministériel du MTES-MCTRCT
 
-* Vous avez atterri dans la partie administrative de 2 ministères, les ministère de la Transition écologique et solidaire "MTES" (qui contient aussi le ministère en charge des transports), et de la Cohésion des territoires et des Relations avec les collectivités territoriales.
+Pour les développeurs·ses indépendants (*free lance*), vous avez atterri dans la partie administrative de 2 ministères, les ministère de la Transition écologique et solidaire "MTES" (qui contient aussi le ministère en charge des transports), et de la Cohésion des territoires et des Relations avec les collectivités territoriales "MCTRCT".
 
-* Les politiques publiques portées par ce pôle ministériel : 
+Les politiques publiques portées par les directions métiers du pôle ministériel : 
   * MTES : 
     * DGPR : la prévention des risques (naturels, technologiques, industriels)
     * DGITM : les transports
@@ -52,12 +52,21 @@ iCal : https://calendar.google.com/calendar/ical/fabrique.numerique.calendrier%4
     * DEB : l'eau et la biodiversité
   * MCT-RCT
     * DHUP : le logement, l'urbanisme
+    * DIHAL : hébergement et l'accès au logement
 
- 
-* 40 000 agents
+Le pôle ministériel comporte 3 directions transverses : 
+* le CGDD
+* le CGEDD
+* le SG, secrétariat général, qui héberge la Fabrique numérique 
+
+
+Le pôle ministériel comporte 40 000 agents
   * en administration centrale (ie. sur le site de la Défense, dans l'Arche pour la partie secrétariat général qui regroupe les fonctions supports, et dans la tour Séquoïa pour les directions métiers)
   * en service déconcentré : DREAL, DIR, DIRM, DDT, DEAL
   * des opérateurs (IGN, Météo-France, ADEME, Cerema, CSTB ...)
  
 * de très nombreux systèmes d'informations et bases de données
 
+Côté budget, sur le Projet de Loi de Finance 2019 : 
+* [34,2 Milliards pour le MTES et ses opérateurs](https://www.ecologique-solidaire.gouv.fr/sites/default/files/2018.09.23_fdr_dp-plfmtes2019_VDEF.pdf)
+* [31,1 Milliards pour le MCT-RCT et ses opérateurs](http://www.cohesion-territoires.gouv.fr/IMG/pdf/2018.09.27_dp_plf_2019.pdf)
