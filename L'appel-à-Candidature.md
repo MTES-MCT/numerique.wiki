@@ -1,11 +1,3 @@
-- [Le texte de l'appel à Candidature](#le-texte-de-l-appel---candidature)
-- [Calendrier type d'une saison](#calendrier-type-d-une-saison)
-- [Conditions d'accès à la Fabrique numérique](#conditions-d-acc-s---la-fabrique-num-rique)
-- [L'apport du Secrétariat général](#l-apport-du-secr-tariat-g-n-ral)
-- [L'apport des directions générales et des services déconcentrés](#l-apport-des-directions-g-n-rales-et-des-services-d-concentr-s)
-- [Qui peut participer ?](#qui-peut-participer--)
-- [En savoir plus](#en-savoir-plus)
-
 ## Le texte de l'appel à Candidature 
 
 > "Vous voulez améliorer le service public sur nos missions ? Candidatez à la [XXX]e saison de la Fabrique numérique des MTES-MCT !"
