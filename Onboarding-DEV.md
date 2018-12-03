@@ -1,5 +1,3 @@
-# Onboarding DEV
-
 ## Circuit administratif de gestion des comptes pour les outils utilisés à la Fabrique numérique
 
 * Samuel Goldszmidt : Associer le·a developpeur·se à l'organisation MTES-MCT sur GitHub (https://github.com/orgs/MTES-MCT/people)
