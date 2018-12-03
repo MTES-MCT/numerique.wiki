@@ -128,6 +128,8 @@ Ces premiers retours d'utilisation permettent d'améliorer le produit, ses fonct
   * 1 présentation par la DAJ (et présence possible de juristes de la DINSIC) entre 0 et 3 mois sur le RGPD, et plus généralement la protection des données
   * La DAJ rencontre chaque agent intrapreneur pour vérifier les données manipulées dans le produit autour du 3e ou 4e mois.
 
+* Focus sécurité
+  * Non encore testé : il faudrait organisé, par le dev, pour chaque produit une revue de sécurité (https://www.ssi.gouv.fr/administration/guide/agilite-et-securite-numeriques-methode-et-outils-a-lusage-des-equipes-projet/)
 
 # Après les 6 mois d'incubation
 
