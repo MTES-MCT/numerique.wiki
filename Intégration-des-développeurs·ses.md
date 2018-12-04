@@ -1,6 +1,6 @@
 ## Circuit administratif de gestion des comptes pour les outils utilisés à la Fabrique numérique et dans la communauté Beta.gouv
 
-### Côté Support Fabrique numérique
+### 1. Côté Support Fabrique numérique
 
   * Associer le·a developpeur·se à [l'organisation MTES-MCTRCT sur GitHub](https://github.com/orgs/MTES-MCT/people)
   * Inviter le·a developpeur·se sur le [Slack Fabrique Numérique](https://la-fabrique-numerique.slack.com/admin)
@@ -11,14 +11,14 @@ https://calendar.google.com/calendar/embed?src=fabrique.numerique.calendrier%40g
   * Lancer l'édition du badge pour [l'accès à l'Arche](https://github.com/MTES-MCT/numerique/wiki/Obtenir-un-badge-d'acc%C3%A8s)
   * Donner accès Wifi de l'incubateur
 
-### Côté Support Coach
+### 2. Côté Support Coach
 
   * Ajouter le·a dévelopeur·se à la [communauté Beta.gouv](https://github.com/betagouv/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-un-membre-%C3%A0-la-communaut%C3%A9-betagouv)
   * [Créer son mail](https://github.com/betagouv/beta.gouv.fr/wiki/Mail(
   * Inviter le·a developpeur·se sur le Slack Beta gouv
   * Proposer au·à la developpeur·se de se présenter sur le Slack Beta gouv
 
-### Côté Équipe produit 
+### 3. Côté Équipe produit 
 
   * Inviter le·a developpeur·se aux tableaux Trello de l'équipe
 
