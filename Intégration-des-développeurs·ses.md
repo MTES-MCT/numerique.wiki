@@ -14,7 +14,7 @@ https://calendar.google.com/calendar/embed?src=fabrique.numerique.calendrier%40g
 ### 2. Côté Support Coach
 
   * Ajouter le·a dévelopeur·se à la [communauté Beta.gouv](https://github.com/betagouv/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-un-membre-%C3%A0-la-communaut%C3%A9-betagouv)
-  * [Créer son mail](https://github.com/betagouv/beta.gouv.fr/wiki/Mail(
+  * [Créer son mail](https://github.com/betagouv/beta.gouv.fr/wiki/Mail)
   * Inviter le·a developpeur·se sur le Slack Beta gouv
   * Proposer au·à la developpeur·se de se présenter sur le Slack Beta gouv
 
