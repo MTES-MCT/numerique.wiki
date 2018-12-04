@@ -7,7 +7,7 @@
   * Inviter le·a developpeur·se en éditeur sur le [Google Cal de l'incubateur](
 https://calendar.google.com/calendar/embed?src=fabrique.numerique.calendrier%40gmail.com&ctz=Europe%2FParis), [iCal](https://calendar.google.com/calendar/ical/fabrique.numerique.calendrier%40gmail.com/public/basic.ics).
   * Proposer au·à la developpeur·se de se présenter sur le Slack Fabrique numérique
-  * Entrer les mail, compte Google Drive, n° de téléphone sur [le document qui contient les coordonnées des acteurs de l'incubateur] https://docs.google.com/spreadsheets/d/1FJNnACyyikDvZmM1HJxYzflrJ0ze8XsiSInzUjyN-9M/edit#gid=0
+  * Entrer les mail, compte Google Drive, n° de téléphone sur [le document qui contient les coordonnées des acteurs de l'incubateur](https://docs.google.com/spreadsheets/d/1FJNnACyyikDvZmM1HJxYzflrJ0ze8XsiSInzUjyN-9M/edit#gid=0)
   * Lancer l'édition du badge pour [l'accès à l'Arche](https://github.com/MTES-MCT/numerique/wiki/Obtenir-un-badge-d'acc%C3%A8s)
   * Donner accès Wifi de l'incubateur
 
