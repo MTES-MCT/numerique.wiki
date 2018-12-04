@@ -1,19 +1,19 @@
 ## Circuit administratif de gestion des comptes pour les outils utilisés à la Fabrique numérique et dans la communauté Beta.gouv
 
 * Support Fabrique numérique
-  * Associer le·a developpeur·se à l'organisation MTES-MCTRCT sur GitHub (https://github.com/orgs/MTES-MCT/people)
-  * Inviter le·a developpeur·se sur le Slack Fabrique Numérique (https://la-fabrique-numerique.slack.com/admin)
-  *  Inviter le·a developpeur·se en éditeur sur le Google cal Fabrique numérique (fabrique.numerique.calendrier@gmail.com) url publique :
-https://calendar.google.com/calendar/embed?src=fabrique.numerique.calendrier%40gmail.com&ctz=Europe%2FParis
-iCal : https://calendar.google.com/calendar/ical/fabrique.numerique.calendrier%40gmail.com/public/basic.ics.
+  * Associer le·a developpeur·se à [l'organisation MTES-MCTRCT sur GitHub](https://github.com/orgs/MTES-MCT/people)
+  * Inviter le·a developpeur·se sur le [Slack Fabrique Numérique](https://la-fabrique-numerique.slack.com/admin)
+  * Inviter le·a developpeur·se en éditeur sur le [Google Cal de l'incubateur](
+https://calendar.google.com/calendar/embed?src=fabrique.numerique.calendrier%40gmail.com&ctz=Europe%2FParis),
+iCal : https://calendar.google.com/calendar/ical/fabrique.numerique.calendrier%40gmail.com/public/basic.ics .
   * Proposer au·à la developpeur·se de se présenter sur le Slack Fabrique numérique
-  * Entrer les mail, compte Google Drive, n° de téléphone sur le https://docs.google.com/spreadsheets/d/1FJNnACyyikDvZmM1HJxYzflrJ0ze8XsiSInzUjyN-9M/edit#gid=0
-  * Badge pour accès à l'arche (détail ici : https://github.com/MTES-MCT/numerique/wiki/Obtenir-un-badge-d'acc%C3%A8s)
-  * Donner l'accès Wifi Fabrique numérique
+  * Entrer les mail, compte Google Drive, n° de téléphone sur [le document qui contient les coordonnées des acteurs de l'incubateur] https://docs.google.com/spreadsheets/d/1FJNnACyyikDvZmM1HJxYzflrJ0ze8XsiSInzUjyN-9M/edit#gid=0
+  * Lancer l'édition du badge pour [l'accès à l'Arche](https://github.com/MTES-MCT/numerique/wiki/Obtenir-un-badge-d'acc%C3%A8s)
+  * Donner accès Wifi de l'incubateur
 
 * Support Coach
-  * Ajouter le·a dévelopeur·se à la communauté Beta.gouv : https://github.com/betagouv/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-un-membre-%C3%A0-la-communaut%C3%A9-betagouv
-  * Créer son mail : https://github.com/betagouv/beta.gouv.fr/wiki/Mail
+  * Ajouter le·a dévelopeur·se à la [communauté Beta.gouv](https://github.com/betagouv/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-un-membre-%C3%A0-la-communaut%C3%A9-betagouv)
+  * [Créer son mail](https://github.com/betagouv/beta.gouv.fr/wiki/Mail(
   * Inviter le·a developpeur·se sur le Slack Beta gouv
   * Proposer au·à la developpeur·se de se présenter sur le Slack Beta gouv
 
