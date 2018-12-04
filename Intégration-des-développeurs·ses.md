@@ -1,42 +1,45 @@
 ## Circuit administratif de gestion des comptes pour les outils utilisés à la Fabrique numérique et dans la communauté Beta.gouv
 
-* Support Fabrique numérique
+### Côté Support Fabrique numérique
+
   * Associer le·a developpeur·se à [l'organisation MTES-MCTRCT sur GitHub](https://github.com/orgs/MTES-MCT/people)
   * Inviter le·a developpeur·se sur le [Slack Fabrique Numérique](https://la-fabrique-numerique.slack.com/admin)
   * Inviter le·a developpeur·se en éditeur sur le [Google Cal de l'incubateur](
-https://calendar.google.com/calendar/embed?src=fabrique.numerique.calendrier%40gmail.com&ctz=Europe%2FParis),
-iCal : https://calendar.google.com/calendar/ical/fabrique.numerique.calendrier%40gmail.com/public/basic.ics .
+https://calendar.google.com/calendar/embed?src=fabrique.numerique.calendrier%40gmail.com&ctz=Europe%2FParis), [iCal](https://calendar.google.com/calendar/ical/fabrique.numerique.calendrier%40gmail.com/public/basic.ics).
   * Proposer au·à la developpeur·se de se présenter sur le Slack Fabrique numérique
   * Entrer les mail, compte Google Drive, n° de téléphone sur [le document qui contient les coordonnées des acteurs de l'incubateur] https://docs.google.com/spreadsheets/d/1FJNnACyyikDvZmM1HJxYzflrJ0ze8XsiSInzUjyN-9M/edit#gid=0
   * Lancer l'édition du badge pour [l'accès à l'Arche](https://github.com/MTES-MCT/numerique/wiki/Obtenir-un-badge-d'acc%C3%A8s)
   * Donner accès Wifi de l'incubateur
 
-* Support Coach
+### Côté Support Coach
+
   * Ajouter le·a dévelopeur·se à la [communauté Beta.gouv](https://github.com/betagouv/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-un-membre-%C3%A0-la-communaut%C3%A9-betagouv)
   * [Créer son mail](https://github.com/betagouv/beta.gouv.fr/wiki/Mail(
   * Inviter le·a developpeur·se sur le Slack Beta gouv
   * Proposer au·à la developpeur·se de se présenter sur le Slack Beta gouv
 
-* Équipe produit 
+### Côté Équipe produit 
+
   * Inviter le·a developpeur·se aux tableaux Trello de l'équipe
 
-[Les outils utilisés à la Fabrique numérique](https://github.com/MTES-MCT/numerique/wiki/Outils-pratiques)
+[Rappel sur les outils utilisés à la Fabrique numérique](https://github.com/MTES-MCT/numerique/wiki/Outils-pratiques)
 
 ## A savoir pour le·a développeur·se
 
-* Les choix techniques sont à l'entière discrétion du·de le·a developpeur·se (et "with great power comes great responsibility").
+* Les choix techniques sont à l'entière discrétion du·de le·a developpeur·se (et _"with great power comes great responsibility"_).
 * Le choix de l'hébergement sont au choix du·de le·a developpeur·se, mais hébergement en France (OVH remplit les conditions, et plusieurs stratégies existent : OVH dédié, OVH + LXC, VPS OVH + Docker)
 * Sous domaine et redirection DNS XXX.beta.gouv.fr : à demander par le·a developpeur·se (gentiment évidement) sur le Slack Beta gouv channel #incubateur-ops
 * Pour les statistiques d'utilisation de votre service numérique (https://stats.data.gouv.fr - instance matomo respectueuse RGPD), à demander par le·a developpeur·se sur le Slack Beta gouv channel #incubateur-ops pour y enregistrer votre produit
 
 * On attend des développeurs·ses
-  * un déploiement automatique de leur code (local, pré-prod et production - Ansible, Docker, Fabric, "Vaste champ des possibles tant que c'est reproductible.")
-  * des tests (test unitaire, test d'intégration, ... couverture de code)
-  * du reporting des erreurs (sentry)
+  * des commits réguliers et un historique git propre sur GitHub
+  * un déploiement automatique de leur code (local, pré-prod et production - Ansible, Docker, Fabric, _"vaste champ des possibles tant que c'est reproductible."_)
+  * des tests (tests unitaires, tests d'intégration, … couverture de code)
+  * du reporting des erreurs (Sentry)
   * du monitoring de leur produit (New Relic)
-  * des backups des données
-  * un produit qui respecte les standards d'accessibilité (ARIA, et à minima passe ce test : https://validator.w3.org/)
-  * lorsque vous mettez une carte, vous pouvez utiliser celle de l'IGN
+  * des sauvegardes des données
+  * un produit qui respecte les standards d'accessibilité (ARIA, et a minima passe ce test : https://validator.w3.org/)
+  * lorsque vous mettez une carte, vous pouvez utiliser celle de l'IGN (demandez au support Fabrique numérique pour l'accès)
   * de la documentation à jour
 ... mais pas tout ça dès le premier jour !
 
@@ -49,7 +52,7 @@ iCal : https://calendar.google.com/calendar/ical/fabrique.numerique.calendrier%4
 
 ## Le périmètre ministériel du MTES-MCTRCT
 
-Pour les développeurs·ses indépendants (*free lance*), vous avez atterri dans la partie administrative de 2 ministères, les ministère de la Transition écologique et solidaire "MTES" (qui contient aussi le ministère en charge des transports), et de la Cohésion des territoires et des Relations avec les collectivités territoriales "MCTRCT".
+Pour les développeurs·ses indépendants (*free lance*), vous avez atterri dans la partie administrative de 2 ministères, les ministère de la Transition écologique et solidaire "MTES" (qui contient aussi les transports), et de la Cohésion des territoires et des Relations avec les collectivités territoriales "MCTRCT".
 
 Les politiques publiques portées par les directions métiers du pôle ministériel : 
   * MTES : 
@@ -59,7 +62,7 @@ Les politiques publiques portées par les directions métiers du pôle ministér
     * DEB : l'eau et la biodiversité
   * MCTRCT
     * DHUP : le logement, l'urbanisme, l'aménagement
-    * DIHAL : hébergement et l'accès au logement
+    * DIHAL : l'hébergement et l'accès au logement
 
 Le pôle ministériel comporte 3 directions transverses : 
 * le CGDD
@@ -67,7 +70,7 @@ Le pôle ministériel comporte 3 directions transverses :
 * le SG, secrétariat général, qui héberge la Fabrique numérique 
 
 
-Le pôle ministériel comporte 40 000 agents
+Le pôle ministériel compte environ 40 000 agents
   * en administration centrale (ie. sur le site de la Défense, dans l'Arche pour la partie secrétariat général qui regroupe les fonctions supports, et dans la tour Séquoïa pour les directions métiers)
   * en service déconcentré : DREAL, DIR, DIRM, DDT, DEAL
   * des opérateurs (IGN, Météo-France, ADEME, Cerema, CSTB ...)
