@@ -2,7 +2,7 @@
 
 ### 1. Côté Support Fabrique numérique
 
-  * Associer le·a developpeur·se à [l'organisation MTES-MCTRCT sur GitHub](https://github.com/orgs/MTES-MCT/people)
+  * Associer le·a developpeur·se à [l'organisation MTES-MCT sur GitHub](https://github.com/orgs/MTES-MCT/people)
   * Inviter le·a developpeur·se sur le [Slack Fabrique Numérique](https://la-fabrique-numerique.slack.com/admin)
   * Inviter le·a developpeur·se en éditeur sur le [Google Cal de l'incubateur](
 https://calendar.google.com/calendar/embed?src=fabrique.numerique.calendrier%40gmail.com&ctz=Europe%2FParis), [iCal](https://calendar.google.com/calendar/ical/fabrique.numerique.calendrier%40gmail.com/public/basic.ics).
