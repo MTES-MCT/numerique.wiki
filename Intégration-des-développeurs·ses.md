@@ -1,4 +1,4 @@
-## Circuit administratif de gestion des comptes pour les outils utilisés à la Fabrique numérique
+## Circuit administratif de gestion des comptes pour les outils utilisés à la Fabrique numérique et dans la communauté Beta.gouv
 
 * Support Fabrique numérique
   * Associer le·a developpeur·se à l'organisation MTES-MCTRCT sur GitHub (https://github.com/orgs/MTES-MCT/people)
@@ -12,6 +12,8 @@ iCal : https://calendar.google.com/calendar/ical/fabrique.numerique.calendrier%4
   * Donner l'accès Wifi Fabrique numérique
 
 * Support Coach
+  * Ajouter le·a dévelopeur·se à la communauté Beta.gouv : https://github.com/betagouv/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-un-membre-%C3%A0-la-communaut%C3%A9-betagouv
+  * Créer son mail : https://github.com/betagouv/beta.gouv.fr/wiki/Mail
   * Inviter le·a developpeur·se sur le Slack Beta gouv
   * Proposer au·à la developpeur·se de se présenter sur le Slack Beta gouv
 
