@@ -1,20 +1,26 @@
 ## Circuit administratif de gestion des comptes pour les outils utilisés à la Fabrique numérique
 
-* Samuel Goldszmidt : Associer le·a developpeur·se à l'organisation MTES-MCT sur GitHub (https://github.com/orgs/MTES-MCT/people)
-* Samuel Goldszmidt ou Maxime Basset : Inviter le·a developpeur·se sur le Slack Fabrique Numérique (https://la-fabrique-numerique.slack.com/admin)
-* Maxime Basset : Inviter le·a developpeur·se sur le Slack Beta gouv
-* Samuel Goldszmidt ou Charles-Guillaume Blanchon : Inviter le·a developpeur·se en éditeur sur le Google cal Fabrique numérique (fabrique.numerique.calendrier@gmail.com) url publique :
+* Support Fabrique numérique
+  * Associer le·a developpeur·se à l'organisation MTES-MCTRCT sur GitHub (https://github.com/orgs/MTES-MCT/people)
+  * Inviter le·a developpeur·se sur le Slack Fabrique Numérique (https://la-fabrique-numerique.slack.com/admin)
+  *  Inviter le·a developpeur·se en éditeur sur le Google cal Fabrique numérique (fabrique.numerique.calendrier@gmail.com) url publique :
 https://calendar.google.com/calendar/embed?src=fabrique.numerique.calendrier%40gmail.com&ctz=Europe%2FParis
 iCal : https://calendar.google.com/calendar/ical/fabrique.numerique.calendrier%40gmail.com/public/basic.ics.
-* Samuel Goldszmidt ou Maxime Basset : Proposer au·à la developpeur·se de se présenter sur les 2 Slack
-* Samuel Goldszmidt  ou Maxime Basset : Entrer les mail, compte Google Drive, n° de téléphone sur le https://docs.google.com/spreadsheets/d/1FJNnACyyikDvZmM1HJxYzflrJ0ze8XsiSInzUjyN-9M/edit#gid=0
-* Équipe produit : Inviter le·a developpeur·se aux tableaux Trello de l'équipe
-* Charles-Guillaume Blanchon ou Samuel Goldszmidt : Badge pour accès à l'arche (détail ici : https://github.com/MTES-MCT/numerique/wiki/Obtenir-un-badge-d'acc%C3%A8s)
-* Charles-Guillaume Blanchon ou Samuel Goldszmidt : Accès Wifi Fabrique numérique
+  * Proposer au·à la developpeur·se de se présenter sur le Slack Fabrique numérique
+  * Entrer les mail, compte Google Drive, n° de téléphone sur le https://docs.google.com/spreadsheets/d/1FJNnACyyikDvZmM1HJxYzflrJ0ze8XsiSInzUjyN-9M/edit#gid=0
+  * Badge pour accès à l'arche (détail ici : https://github.com/MTES-MCT/numerique/wiki/Obtenir-un-badge-d'acc%C3%A8s)
+  * Donner l'accès Wifi Fabrique numérique
+
+* Support Coach
+  * Inviter le·a developpeur·se sur le Slack Beta gouv
+  * Proposer au·à la developpeur·se de se présenter sur le Slack Beta gouv
+
+* Équipe produit 
+  * Inviter le·a developpeur·se aux tableaux Trello de l'équipe
 
 [Les outils utilisés à la Fabrique numérique](https://github.com/MTES-MCT/numerique/wiki/Outils-pratiques)
 
-## A savoir pour le·a developpeur·se
+## A savoir pour le·a développeur·se
 
 * Les choix techniques sont à l'entière discrétion du·de le·a developpeur·se (et "with great power comes great responsibility").
 * Le choix de l'hébergement sont au choix du·de le·a developpeur·se, mais hébergement en France (OVH remplit les conditions, et plusieurs stratégies existent : OVH dédié, OVH + LXC, VPS OVH + Docker)
@@ -31,7 +37,6 @@ iCal : https://calendar.google.com/calendar/ical/fabrique.numerique.calendrier%4
   * lorsque vous mettez une carte, vous pouvez utiliser celle de l'IGN
   * de la documentation à jour
 ... mais pas tout ça dès le premier jour !
-
 
 ## Des ressources et des idées, pour ne pas se brider !
 
@@ -50,8 +55,8 @@ Les politiques publiques portées par les directions métiers du pôle ministér
     * DGITM : les transports
     * DGEC : l'énergie, le climat
     * DEB : l'eau et la biodiversité
-  * MCT-RCT
-    * DHUP : le logement, l'urbanisme
+  * MCTRCT
+    * DHUP : le logement, l'urbanisme, l'aménagement
     * DIHAL : hébergement et l'accès au logement
 
 Le pôle ministériel comporte 3 directions transverses : 
@@ -67,6 +72,6 @@ Le pôle ministériel comporte 40 000 agents
  
 * de très nombreux systèmes d'informations et bases de données
 
-Côté budget, sur le Projet de Loi de Finance 2019 : 
-* [34,2 Milliards d'euros pour le MTES et ses opérateurs](https://www.ecologique-solidaire.gouv.fr/sites/default/files/2018.09.23_fdr_dp-plfmtes2019_VDEF.pdf)
-* [31,1 Milliards d'euros pour le MCT-RCT et ses opérateurs](http://www.cohesion-territoires.gouv.fr/IMG/pdf/2018.09.27_dp_plf_2019.pdf)
+Côté budget : 
+* [Projet de Loi de Finance 2019 pour le MTES et ses opérateurs](https://www.ecologique-solidaire.gouv.fr/sites/default/files/2018.09.23_fdr_dp-plfmtes2019_VDEF.pdf)
+* [Projet de Loi de Finance 2019 pour le MCT-RCT et ses opérateurs](http://www.cohesion-territoires.gouv.fr/IMG/pdf/2018.09.27_dp_plf_2019.pdf)
