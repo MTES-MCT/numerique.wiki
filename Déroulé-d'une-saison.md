@@ -101,6 +101,19 @@ Le binôme agent intrapreneur/développeur définit en autonomie ses routines de
 
 Onboarding développeur : https://github.com/MTES-MCT/numerique/wiki/Onboarding-DEV
 
+#### Le fonctionnement de l'équipe
+
+##### Côté tech 
+
+* le développeur
+ * ne doit pas hésiter à sensibiliser vraiment l’intrapreneur à la technique (ex. “lui montrer une API, lui expliquer la différence front/back ..., lui explique ce que sont les tests, lui montrer comment on manipule des données”)
+ * doit “au mieux” estimer l’effort de développement nécessaire sur chaque user story
+ * doit se faire expliquer les acronymes
+
+* l’agent intrapreneur doit mettre les mains dans le cambouis sur la question des données (ie. bien comprendre les données manipulées en détail)
+
+* le coach doit trouver l’organisation optimale de l’agilité, et en fonction des phases du projet (Kanban, Scrum ou ...)
+
 #### Des *open lab*
 
 Un atelier ouvert (*open lab*) est un moment de travail avec les utilisateurs finaux. Pendant cet atelier, il s'agit de présenter le plus humblement possible l'état de votre produit. Peu importe que ce soit une version en ligne ou un simple prototype papier, l'objectif est de récolter le plus des retours des utilisateurs et de les engager dans votre démarche.
