@@ -40,6 +40,8 @@ https://calendar.google.com/calendar/embed?src=fabrique.numerique.calendrier%40g
   * des sauvegardes des données
   * un produit qui respecte les standards d'accessibilité (ARIA, et a minima passe ce test : https://validator.w3.org/)
   * lorsque vous mettez une carte, vous pouvez utiliser celle de l'IGN (demandez au support Fabrique numérique pour l'accès)
+  * une page https://monService.beta.gouv.fr/stats
+  * qu'ils suivent au mieux [la politique de contribution aux logiciels libres de l’État ](https://www.numerique.gouv.fr/publications/politique-logiciel-libre/)
   * de la documentation à jour
 ... mais pas tout ça dès le premier jour !
 
