@@ -5,7 +5,7 @@
   * Entrer les mail, compte Google Drive, compte Trello, compte GitHub, n° de téléphone sur [le document qui contient les coordonnées des acteurs de l'incubateur](https://docs.google.com/spreadsheets/d/1FJNnACyyikDvZmM1HJxYzflrJ0ze8XsiSInzUjyN-9M/edit#gid=0)
   * Associer le·a developpeur·se à [l'organisation MTES-MCT sur GitHub](https://github.com/orgs/MTES-MCT/people)
   * Inviter le·a developpeur·se sur le [Slack Fabrique Numérique](https://la-fabrique-numerique.slack.com/admin)
-  * Ajouter le.a developpeur·se aux channels #dev
+  * Ajouter le.a developpeur·se au channel privé #dev du slack Fabrique numérique
   * Inviter le·a developpeur·se en éditeur sur le [Google Cal de l'incubateur](
 https://calendar.google.com/calendar/embed?src=fabrique.numerique.calendrier%40gmail.com&ctz=Europe%2FParis), [iCal](https://calendar.google.com/calendar/ical/fabrique.numerique.calendrier%40gmail.com/public/basic.ics).
   * Proposer au·à la developpeur·se de se présenter sur le Slack Fabrique numérique
@@ -28,6 +28,7 @@ https://calendar.google.com/calendar/embed?src=fabrique.numerique.calendrier%40g
 ## A savoir pour le·a développeur·se
 
 * Les choix techniques sont à l'entière discrétion du·de le·a developpeur·se (et _"with great power comes great responsibility"_).
+* Le channel #domaine-dev sur le Slack de beta.gouv est un bon endroit pour rentrer en contact avec l'ensemble des dev de la communauté beta.gouv  
 * Le choix de l'hébergement sont au choix du·de le·a developpeur·se, mais hébergement en France (OVH remplit les conditions, et plusieurs stratégies existent : OVH dédié, OVH + LXC, VPS OVH + Docker)
 * Sous domaine et redirection DNS XXX.beta.gouv.fr : à demander par le·a developpeur·se (gentiment évidement) sur le Slack Beta gouv channel #incubateur-ops
 * Pour les statistiques d'utilisation de votre service numérique (https://stats.data.gouv.fr - instance matomo respectueuse RGPD), à demander par le·a developpeur·se sur le Slack Beta gouv channel #incubateur-ops pour y enregistrer votre produit
