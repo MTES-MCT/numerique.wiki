@@ -43,7 +43,8 @@ https://calendar.google.com/calendar/embed?src=fabrique.numerique.calendrier%40g
   * un produit qui respecte les standards d'accessibilité (ARIA, et a minima passe ce test : https://validator.w3.org/)
   * lorsque vous mettez une carte, vous pouvez utiliser celle de l'IGN (demandez au support Fabrique numérique pour l'accès)
   * des statistiques accessibles depuis l'url /stats (le Matomo beta.gouv est votre ami, et pas de _vanity metric_)
-  * qu'ils suivent au mieux [la politique de contribution aux logiciels libres de l’État ](https://www.numerique.gouv.fr/publications/politique-logiciel-libre/)
+  * des Conditions générales d'utilisation (_CGU_) accessibles et claires
+  * qu'ils suivent au mieux [la politique de contribution aux logiciels libres de l’État ](https://www.numerique.gouv.fr/publications/politique-logiciel-libre/) - et un choix de licence _qui va bien_
   * de la documentation à jour
 ... mais pas tout ça dès le premier jour !
 
