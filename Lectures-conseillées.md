@@ -6,6 +6,10 @@
 - L'âge de la multitude, Nicolas Colin et Henri Verdier, 2015
 - INSPIRED: How to Create Tech Products Customers Love, Marty Cagan, 2008
 
+# En ligne
+
+- [Construire des communs numériques](https://communs.mattischneider.fr)
+
 # Le best-of du blog de beta.gouv
 
 - [Le board, une planche de salut ?](https://beta.gouv.fr/2018/01/08/le-conseil-d-administration.html)
