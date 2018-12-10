@@ -1,7 +1,7 @@
 * Nom du produit
 * Le produit en 2 lignes
 * URL du produit
-* Agent intrapreneur : Prénom Nom, Structure
+* Agent intrapreneur : Prénom Nom, Poste, Structure
 * Le produit en 6 lignes
 * L'apport du produit sur nos missions de service public en 6 lignes
 * KPI (Key Performance Indicator, Indicateurs clés de performance) à date
@@ -9,7 +9,8 @@
   * les CGU (DAJ)
   * l'open data
   * autre
-Pour le board spécifiquement
+
+Pour le board à 6 mois spécifiquement
 * Participants au board : 
   * Représentants des utilisateurs : qui
 * Proposition de poursuite du produit
