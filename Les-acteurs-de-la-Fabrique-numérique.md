@@ -39,6 +39,7 @@
   * Clément Camin, freelance, service numérique démat autorisation urbanisme
   * Orion Charlier, freelance, service numérique bordereaux déchets
   * Elias Boukamza, freelance, service numérique fluctuat
+  * Maxime Dréau, freelance, service numérique *fil'harmonic*
   * Thomas Bouchardon, DSI MTES-MCTRCT, service numérique *kelrisks*
   * Mathieu Soldano, DSI MTES-MCTRCT, service numérique *A Dock*, *Aides-territoires*
   * Tristan Robert, DSI MTES-MCTRCT, service numérique *fil'harmonic*
