@@ -104,13 +104,15 @@ Onboarding développeur : https://github.com/MTES-MCT/numerique/wiki/Onboarding-
 #### Le fonctionnement de l'équipe
 
 * le·a développeur·se
- * ne doit pas hésiter à sensibiliser vraiment l’agent intrapreneur à la technique (ex. “lui montrer une API, lui expliquer la différence front-end/back-end, lui expliquer ce que sont les tests, lui montrer comment on manipule des données”)
- * doit faire des retours à l'équipe sur le temps que lui ont pris les développements des _user story_ (et ce qu'elles ont impliqué par exemple en terme de mise à jour de l'infrastructure technique)
+  * ne doit pas hésiter à sensibiliser vraiment l’agent intrapreneur à la technique (ex. “lui montrer une API, lui expliquer la différence front-end/back-end, lui expliquer ce que sont les tests, lui montrer comment on manipule des données”)
+  * doit faire des retours à l'équipe sur le temps que lui ont pris les développements des _user story_ (et ce qu'elles ont impliqué par exemple en terme de mise à jour de l'infrastructure technique)
+
 
 * l’agent intrapreneur 
- * doit expliquer la politique publique et les métiers en relation avec le produit (en plus des acronymes)
- * doit mettre les mains dans le cambouis sur la question des données (ie. bien comprendre les données manipulées en détail), et s’intéresser un peu à l'aspect technique du produit
- * doit expliciter à l'équipe le temps que lui ont pris les actions ("parce que monter un open lab, par exemple, ça prend du temps")
+  * doit expliquer la politique publique et les métiers en relation avec le produit (en plus des acronymes)
+  * doit mettre les mains dans le cambouis sur la question des données (ie. bien comprendre les données manipulées en détail), et s’intéresser un peu à l'aspect technique du produit
+  * doit expliciter à l'équipe le temps que lui ont pris les actions ("parce que monter un open lab, par exemple, ça prend du temps")
+
 
 * le coach 
   * doit trouver l’organisation optimale de l’agilité, et en fonction des phases du projet (Kanban, Scrum ou ...)
