@@ -50,6 +50,7 @@ L'intrapreneur doit remplir cette [fiche](./Fiche-produit-synth%C3%A8se-type-%C3
 
 *   Équipe produit : l'agent *intrapreneur*, le développeur et le coach
 *   Secrétaire générale
+*   Secrétaire général adjoint
 *   Conseiller numérique
 *   DSI
 
@@ -63,16 +64,19 @@ L'intrapreneur doit remplir cette [fiche](./Fiche-produit-synth%C3%A8se-type-%C3
 *   10 minutes de _pitch_
     *   présentation rapide par l'intrapreneur de l'équipe : le _coach_, le développeur et du sponsor de proximité
     *   _pitch_ sur le produit numérique par l'intrapreneur (et possiblement interventions du développeur et du  _coach_), points clefs à aborder :
-        *   le problème que l'ont souhaite résoudre et comment souhaite t'on le résoudre, quels sont les gains réels pour les usagers et les politiques publiques
+        *   le problème ("l'irritant") que l'ont souhaite résoudre et comment souhaite t'on le résoudre, quels sont les gains réels pour les usagers et les politiques publiques
         *   la proposition de valeur (suite aux échanges avec les utilisateurs, et le pivot si il y a lieu)
         *   les premiers résultats et mesures d'impact actuelles (ce qui a été réalisé à date et quels sont enseignements tirés)
         *   la démonstration du produit numérique 
         *   la stratégie de déploiement du produit - prochaines étapes envisagées et objectifs en termes :  
             *   de gains réels pour les usagers et nos politiques publiques
             *   de cible de recrutement de nouveaux utilisateurs
-            *   d'usage du produit numérique
+            *   d'usage du produit numérique (si utile)
     *   les besoins de l'intrapreneur pour poursuivre au delà des 6 mois, si les résultats qu'il/elle donne sont satisfaisants ou encourageants
 *   8 minutes d'échanges
+    * le sponsor de proximité se positionne sur l’intérêt pour l’administration (politiques publiques et processus internes) à poursuivre le développement du produit
+    * questions/réponses de la Secrétaire générale avec l’équipe produit : intrapreneur, développeur, coach
+
 *   2 minutes de battement
 
 # Mois 3.5 : Point Support - Intra
