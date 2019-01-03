@@ -18,7 +18,6 @@ Le fonctionnement à la Fabrique Numérique
 
 # Mois 2 : Pitch sponsor de proximité
 
-L'intrapreneur doit remplir cette [fiche](./Fiche-produit-synth%C3%A8se-type-%C3%A0-remplir-pour-les-points-%C3%A9tapes)
 
 **Attendus**
 
@@ -39,7 +38,6 @@ L'intrapreneur doit remplir cette [fiche](./Fiche-produit-synth%C3%A8se-type-%C3
 
 # Mois 3 : la Revue de mi-parcours
 
-L'intrapreneur doit remplir cette [fiche](./Fiche-produit-synth%C3%A8se-type-%C3%A0-remplir-pour-les-points-%C3%A9tapes)
 
 **Attendus**
 
