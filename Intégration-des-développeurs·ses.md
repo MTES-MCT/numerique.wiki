@@ -30,7 +30,7 @@ https://calendar.google.com/calendar/embed?src=fabrique.numerique.calendrier%40g
 * Les choix techniques sont à l'entière discrétion du·de le·a developpeur·se (et _"with great power comes great responsibility"_).
 * Le channel #domaine-dev sur le Slack de beta.gouv est un bon endroit pour rentrer en contact avec l'ensemble des dev de la communauté beta.gouv  
 * Le choix de l'hébergement sont au choix du·de le·a developpeur·se, mais hébergement en France (OVH remplit les conditions, et plusieurs stratégies existent : OVH dédié, OVH + LXC, VPS OVH + Docker)
-* Sous domaine et redirection DNS XXX.beta.gouv.fr : à demander par le·a developpeur·se (gentiment évidement) sur le Slack Beta gouv channel #incubateur-ops, il faut aussi demander la procédure sur #domaine-dev pour obtenir un certificat SSL pour faire du HTTPS.
+* Sous domaine et redirection DNS XXX.beta.gouv.fr : à demander par le·a developpeur·se (gentiment évidement) sur le Slack Beta gouv channel #incubateur-ops, il faut aussi demander la procédure sur #domaine-dev pour obtenir un certificat SSL (Let's Encrypt est votre ami) pour faire du HTTPS.
 * Pour les statistiques d'utilisation de votre service numérique (https://stats.data.gouv.fr - instance matomo respectueuse RGPD), à demander par le·a developpeur·se sur le Slack Beta gouv channel #incubateur-ops pour y enregistrer votre produit
 
 * On attend des développeurs·ses
