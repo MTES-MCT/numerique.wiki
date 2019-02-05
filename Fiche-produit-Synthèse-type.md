@@ -1,10 +1,23 @@
-## Nom de la Startup d'Etat
-* Phrase d'accroche de la Startup
+## Nom du Produit
+
+* Phrase d'accroche
 * URL du produit
+
+## L'équipe à date
+  * Agent intrapreneur : Prénom Nom, Poste, Structure
+  * Coach
+  * Développeur(s)
+  * Le sponsor de proximité : Prénom Nom, Poste, Structure
+
+## Participants au board à 6 mois
+  * Représentants des utilisateurs : combien et qui sont-ils et comment seront-ils mobilisés (in situ, en visio, une vidéo témoignage ...)
+  * Sponsor de proximité ?
+  * Coach ? Dev ? (à priori oui dans tous les cas)
+
 
 ## Le problème
 
-* Description courte : le produit en 2 lignes (revenir sur "le problème / l'irritant" à ce stade clairement identifié)
+* Le produit en 2 lignes, revenir sur "le problème / l'irritant" en l'identifiant clairement
 
 ## La vision produit
 
@@ -24,8 +37,8 @@
   * l'open data
   * la com' sur le produit
   * la sécurité
-  * la signature de partenariat
-  * autre
+  * la signature de partenariats
+  * etc.
 
 ## Proposition de poursuite
 
@@ -35,20 +48,8 @@
 * Moyens humains et financiers nécessaires pour atteindre ces KPI
   * Agent intrapreneur (nb jours par semaine)
   * Développeurs (combien et compétences)
-  * Autre
-
-## L'équipe 
-  * Agent intrapreneur : Prénom Nom, Poste, Structure
-  * Coach
-  * Développeur(s)
-
-## Gouvernance
-
-* Le sponsor de proximité : Prénom Nom, Poste, Structure
-* Participants au board à 6 mois
-  * Représentants des utilisateurs : combien et qui sont-ils et comment seront-ils mobilisés (in situ, en visio, une vidéo témoignage ...)
-  * Sponsor de proximité ?
-  * Coach ? Dev ? (à priori oui dans tous les cas)
+  * Coach (nb jours par semaine)
+  * Autre (business developer)
 
 
 Pour les produits les plus avancés, ou parce que le produit nécessite cette approche, en "régime permanent". Il faut préciser la future structure potentiellement porteuse du produit : internalisation État ? co-portage public-privé ? portage uniquement privé ? 
