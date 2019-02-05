@@ -33,9 +33,9 @@
 * Objectif, chiffrés et clairs (KPI au bout de six mois supplémentaires)
 * Plan d'action pour atteindre ces objectifs
 * Moyens humains et financiers nécessaires pour atteindre ces KPI
-      * Agent intrapreneur (nb jours par semaine)
-      * Développeurs (combien et compétences)
-      * Autre
+  * Agent intrapreneur (nb jours par semaine)
+  * Développeurs (combien et compétences)
+  * Autre
 
 ## L'équipe 
   * Agent intrapreneur : Prénom Nom, Poste, Structure
