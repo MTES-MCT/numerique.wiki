@@ -1,4 +1,4 @@
-## La Startup
+## Nom de la Startup d'Etat
 * Phrase d'accroche de la Startup
 * URL du produit
 
@@ -6,17 +6,26 @@
 
 * Description courte : le produit en 2 lignes (revenir sur "le problème / l'irritant" à ce stade clairement identifié)
 
-## La Vision
+## La vision produit
 
 * La proposition de valeur pour les utilisateurs 
 * La description du produit en 6 à 10 lignes 
-* L'apport du produit sur nos missions de service public en 6 lignes
+* L'apport du produit sur nos politiques publiques et missions de service public en 6 lignes
 
 ## Accomplissements à date
 
 * Périmètre du produit à date
-* Etat du déploiement
+* État du déploiement
 * Indicateurs de performance (KPI) à date. _Par exemple "XXX transactions ont été réalisées sur le produit entre les mois de XXX et de XXX."_
+
+###  Autres éléments
+  * les CGU (DAJ)
+  * RGPD
+  * l'open data
+  * la com' sur le produit
+  * la sécurité
+  * la signature de partenariat
+  * autre
 
 ## Proposition de poursuite
 
@@ -40,16 +49,6 @@
   * Représentants des utilisateurs : combien et qui sont-ils et comment seront-ils mobilisés (in situ, en visio, une vidéo témoignage ...)
   * Sponsor de proximité ?
   * Coach ? Dev ? (à priori oui dans tous les cas)
-
-## Autres éléments
-
-  * les CGU (DAJ)
-  * RGPD
-  * l'open data
-  * la com' sur le produit
-  * la sécurité
-  * la signature de partenariat
-  * autre
 
 
 Pour les produits les plus avancés, ou parce que le produit nécessite cette approche, en "régime permanent". Il faut préciser la future structure potentiellement porteuse du produit : internalisation État ? co-portage public-privé ? portage uniquement privé ? 
