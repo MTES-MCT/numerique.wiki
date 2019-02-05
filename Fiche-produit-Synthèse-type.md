@@ -3,13 +3,13 @@
 * Phrase d'accroche
 * URL du produit
 
-## L'équipe à date
+### L'équipe à date
   * Agent intrapreneur : Prénom Nom, Poste, Structure
   * Coach
   * Développeur(s)
   * Le sponsor de proximité : Prénom Nom, Poste, Structure
 
-## Participants au board à 6 mois
+### Participants au board à 6 mois
   * Représentants des utilisateurs : combien et qui sont-ils et comment seront-ils mobilisés (in situ, en visio, une vidéo témoignage ...)
   * Sponsor de proximité ?
   * Coach ? Dev ? (à priori oui dans tous les cas)
