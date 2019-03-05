@@ -45,11 +45,12 @@
   * Tristan Robert, DSI MTES-MCTRCT, service numérique *fil'harmonic*
   * Stéphane Vergier, DSI MTES-MCTRCT, service numérique *locatio*
 
-* Business developer
-  * Clémence Gourragne, stagiaire business developer sur *locatio*
+* Business developpeur 
+  * Clémence Gourragne, stagiaire business developpeur sur *locatio*
 
 * Stagiaire  
   * Salah-Eddine Aitakkaouali, stagiaire business developpeur sur *locatio*
+  * Florent Chalvet, stagiaire developpeur sur *Camino*
 
 * Le support, ceux qui s'assurent du fonctionnement de l'approche proposée par la Fabrique numérique
   * Charles-Guillaume Blanchon, Secrétariat général du pôle ministériel
