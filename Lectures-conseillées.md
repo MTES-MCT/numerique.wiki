@@ -13,12 +13,12 @@
 # Le best-of du blog de beta.gouv
 
 - [Le board, une planche de salut ?](https://blog.beta.gouv.fr/general/pole-emploi/2018/01/08/le-conseil-d-administration/)
-- [10 bonnes raisons pour ne pas faire de tests utilisateurs](https://beta.gouv.fr/2017/10/02/10-bonnes-raisons-pour-ne-pas-faire-de-tests-utilisateur.html)
-- [L'intrapreneur n'est pas un product owner](https://beta.gouv.fr/2017/09/21/l-intrapreneur-n-est-pas-un-product-owner.html)
-- [Les 6 prochains mois d'une Startup d'Etat](https://beta.gouv.fr/2017/09/05/les-6-prochains-mois-dune-startup-detat.html)
-- [No more digital bullshit please](https://beta.gouv.fr/2017/03/24/no-more-digital-bullshit-please.html)
-- [La modernisation numérique, un enjeu de souveraineté](https://beta.gouv.fr/2017/03/21/la-modernisation-numerique-enjeu-de-souverainete.html)
-- [L'intrapreneur de Startup d'État, un entrepreneur comme les autres ?](https://beta.gouv.fr/2017/02/16/intrapreneur-startup-d-etat.html)
+- [10 bonnes raisons pour ne pas faire de tests utilisateurs](https://blog.beta.gouv.fr/general/2017/10/02/10-bonnes-raisons-pour-ne-pas-faire-de-tests-utilisateur/)
+- [L'intrapreneur n'est pas un product owner](https://blog.beta.gouv.fr/general/2017/09/21/l-intrapreneur-n-est-pas-un-product-owner/)
+- [Les 6 prochains mois d'une Startup d'Etat](https://blog.beta.gouv.fr/general/2017/09/05/les-6-prochains-mois-dune-startup-detat/)
+- [No more digital bullshit please](https://blog.beta.gouv.fr/general/2017/03/24/no-more-digital-bullshit-please/)
+- [La modernisation numérique, un enjeu de souveraineté](https://blog.beta.gouv.fr/general/presse/2017/03/21/la-modernisation-numerique-enjeu-de-souverainete/)
+- [L'intrapreneur de Startup d'État, un entrepreneur comme les autres ?](https://blog.beta.gouv.fr/general/2017/02/16/intrapreneur-startup-d-etat/)
 
 Beaucoup d'autres articles sont disponibles sur le [blog de beta.gouv](https://beta.gouv.fr/blog/).
 
