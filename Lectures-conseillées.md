@@ -12,7 +12,7 @@
 
 # Le best-of du blog de beta.gouv
 
-- [Le board, une planche de salut ?](https://beta.gouv.fr/2018/01/08/le-conseil-d-administration.html)
+- [Le board, une planche de salut ?](https://blog.beta.gouv.fr/general/pole-emploi/2018/01/08/le-conseil-d-administration/)
 - [10 bonnes raisons pour ne pas faire de tests utilisateurs](https://beta.gouv.fr/2017/10/02/10-bonnes-raisons-pour-ne-pas-faire-de-tests-utilisateur.html)
 - [L'intrapreneur n'est pas un product owner](https://beta.gouv.fr/2017/09/21/l-intrapreneur-n-est-pas-un-product-owner.html)
 - [Les 6 prochains mois d'une Startup d'Etat](https://beta.gouv.fr/2017/09/05/les-6-prochains-mois-dune-startup-detat.html)
