@@ -6,4 +6,4 @@ Implication des coach sur un produit de la Fabrique numérique, lors de la premi
 - participation au standup de la Fabrique le mardi matin (1/4 journée à la Fabrique numérique)
 - participation mensuelle au standup beta gouv (1/4 journée le mercredi en fin de matinée à Segur)
 - 1 réunion mensuelle avec les coach de la Fabrique numérique (1/2 journée)
-- 1 réunion hebdo de tous les coach beta, toutes les semaines (1/4 journée)
+- 1 réunion mensuelle de tous les coach beta, toutes les semaines (1/4 journée)
