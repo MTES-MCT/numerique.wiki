@@ -27,7 +27,7 @@
   * Claire Vigier, Numa, saison 2
   * Clément Chapalain, beta.gouv, saison 2
   * Maxime Basset, NUMA, support coach - saison 1 et saison 2
-Quelque détail sur le travail : (Les-coach-produit)[https://github.com/MTES-MCT/numerique/wiki/Les-coach-produit]
+Quelques détails sur le travail : [Les-coach-produit](https://github.com/MTES-MCT/numerique/wiki/Les-coach-produit])
 
 * Les développeurs, qui développent le code informatiques derrière les produits **et** contribuent à la vision produit.
   * Stéphane Raimbault, freelance, service numérique *A Dock*
