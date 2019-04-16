@@ -52,8 +52,8 @@ Quelques détails sur le travail : [Les-coach-produit](https://github.com/MTES-M
 * Stagiaires
   * Salah-Eddine Aitakkaouali, stagiaire business developpeur sur *locatio*
   * Nicolas Prod'homme, stagiaire business developpeur sur *locatio*
-  * Florent Chalvet, stagiaire developpeur sur *Camino*
-  * Asmahan Lamzildi, stagiaire developpeur sur *TrackDéchets*
+  * Florent Chalvet, stagiaire développeur sur *Camino*
+  * Asmahan Lamzildi, stagiaire développeuse sur *TrackDéchets*
 
 * Le support, ceux qui s'assurent du fonctionnement de l'approche proposée par la Fabrique numérique
   * Charles-Guillaume Blanchon, Secrétariat général du pôle ministériel
