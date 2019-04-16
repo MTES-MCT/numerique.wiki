@@ -47,9 +47,9 @@ Quelques détails sur le travail : [Les-coach-produit](https://github.com/MTES-M
   * Stéphane Vergier, DSI MTES-MCTRCT, service numérique *locatio*
 
 * Business developpeur 
-  * Clémence Gourragne, stagiaire business developpeur sur *locatio*
+  * Clémence Gourragne, business developpeur sur *A Dock*
 
-* Stagiaire  
+* Stagiaires
   * Salah-Eddine Aitakkaouali, stagiaire business developpeur sur *locatio*
   * Nicolas Prod'homme, stagiaire business developpeur sur *locatio*
   * Florent Chalvet, stagiaire developpeur sur *Camino*
