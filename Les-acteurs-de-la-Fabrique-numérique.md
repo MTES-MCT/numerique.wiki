@@ -12,10 +12,6 @@
     * Emmanuel Flahaut, DGPR, service déconcentré DREAL NA - Bordereaux de suivi des déchets
     * Sophie Jacquemont, DIHAL, administration centrale - Résorption des bidonvilles 
     * Laurent Olivé, DGPR, service déconcentré unité départementale DRIEE UD91 - Informations aux acquéreurs de sols pollués
-    * Sébastien Vienot, Romain Campillo, Christophe Riboullet, DGPR, service déconcentré DREAL AURA - Outil pour les inspecteurs et industriels Installations classées pour la protection de l'environnement
-    * Jean-Michel Coste, DGALN/DHUP, administration centrale - Dématérialisation des permis de construire
-  * Saison 2 hors comité de sélection
-    * David Caubel, CGDD - pour DGITM, administration centrale, plateforme de mise en relation collectivités et nouvelles mobilités (French Mobility)
     * Martin Regner, Sonia Godard, ADEME, opérateur, rapprocher particuliers et acteurs du développement durable, nationaux ou territoriaux sur les thématiques déchets, économies d’énergie, consommation 
 
 * Les *coach(e)s*, qui accompagnent les équipes selon l'approche *lean startup*
@@ -46,14 +42,14 @@ Quelques détails sur le travail : [Les-coach-produit](https://github.com/MTES-M
   * Tristan Robert, DSI MTES-MCTRCT, service numérique *fil'harmonic*
   * Stéphane Vergier, DSI MTES-MCTRCT, service numérique *locatio*
 
-* Business developpeur 
+* Business developer 
   * Clémence Gourragne, business developpeur sur *A Dock*
 
 * Stagiaires
-  * Salah-Eddine Aitakkaouali, stagiaire business developpeur sur *locatio*
-  * Nicolas Prod'homme, stagiaire business developpeur sur *locatio*
+  * Salah-Eddine Aitakkaouali, stagiaire business developer sur *locatio*
+  * Nicolas Prod'homme, stagiaire business developer sur *locatio*
+  * Neilly Gaillard, stagiaire business developer sur *locatio*
   * Florent Chalvet, stagiaire développeur sur *Camino*
-  * Asmahan Lamzildi, stagiaire développeuse sur *TrackDéchets*
 
 * Le support, ceux qui s'assurent du fonctionnement de l'approche proposée par la Fabrique numérique
   * Charles-Guillaume Blanchon, Secrétariat général du pôle ministériel
@@ -66,6 +62,10 @@ et les directeurs.rices d'administration centrale, sponsors des services numéri
 * Les agents intrapreneurs du pôle ministériel  
   * Michel Perrel, service déconcentré DREAL PACA, service numérique [Assec](https://github.com/MTES-MCT/numerique/wiki/Les-Startups-d'Etat-de-la-Fabrique#assec)
   * Jacob Carbonel, service déconcentré DREAL Grand Est, service numérique [Aeris](https://github.com/MTES-MCT/numerique/wiki/Les-Startups-d'Etat-de-la-Fabrique#aeris)
+* Sébastien Vienot, Romain Campillo, Christophe Riboullet, DGPR, service déconcentré DREAL AURA - Outil pour les inspecteurs et industriels Installations classées pour la protection de l'environnement
+    * Jean-Michel Coste, DGALN/DHUP, administration centrale - Dématérialisation des permis de construire
+  * Saison 2 hors comité de sélection
+    * David Caubel, CGDD - pour DGITM, administration centrale, plateforme de mise en relation collectivités et nouvelles mobilités (French Mobility)
 
 * Les développeurs
   * Matthieu Lassalvy, service numérique *Assec*
@@ -75,7 +75,7 @@ et les directeurs.rices d'administration centrale, sponsors des services numéri
 * Stagiaire
   * Lucie-Anna Oddon, stagiaire business developer sur *locatio*
   * Lucie Prohin, stagiaire business developer sur *locatio*
-
+  * Asmahan Lamzildi, stagiaire développeuse sur *TrackDéchets*
 
 * Le support
   * Joël Mognol, Secrétariat général du pôle ministériel
