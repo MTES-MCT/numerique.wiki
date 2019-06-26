@@ -1,6 +1,6 @@
 ## Le texte de l'appel à Candidature 
 
-> "Vous voulez améliorer le service public sur nos missions ? Candidatez à la [XXX]e saison de la Fabrique numérique des MTES-MCT !"
+"Vous voulez améliorer le service public sur nos missions ? Candidatez à la 3e saison de la Fabrique numérique des MTES-MCTRCT !"
 
 Le numérique transforme la société et réinterroge les politiques publiques que nous portons : **nouveaux usages, nouvelles attentes, nouveaux acteurs** _(Uber, Waze, AirBnb …)_.
 
@@ -8,57 +8,51 @@ C'est un levier pour améliorer le service à l'usager, faire évoluer la postur
 
 Afin d'accélérer ce mouvement, le Secrétariat général a mis en place un incubateur, la **_Fabrique numérique_**, pour développer des services numériques à destination des usagers (collectivités, entreprises, particuliers et agents).
 
-**Une équipe pluridisciplinaire autonome et responsable, composée d'un agent *intrapreneur*, d'un coach et d'un développeur, devra répondre aux besoins des utilisateurs en 6 mois.** Pour cela, elle utilise la méthode de développement pas à pas « [Agile](http://agilemanifesto.org/iso/fr/manifesto.html) » pour résoudre un problème « l'irritant » :
+**Une équipe pluridisciplinaire autonome et responsable, composée d'un agent *intrapreneur*, d'un coach et d'un développeur, devra répondre aux besoins des utilisateurs en 6 mois.** Pour cela, elle utilise l'approche [Startup d’État](https://beta.gouv.fr/apropos/#quest-ce-quune-startup-détat) » pour résoudre un problème « l'irritant » :
 
-*   **L'agent** du pôle ministériel, en **position _d'intrapreneur_**, priorise les besoins fonctionnels du service numérique à l'écoute des usagers et partenaires. Il développe une stratégie de mise à disposition progressive du service numérique auprès des premiers utilisateurs. Il porte le service numérique en y dédiant une large part de son temps de travail.
-*   **Le coach** aide l'agent *intrapreneur* dans sa prise de fonction et veille au bon déroulé des travaux de l'équipe selon l'approche proposée par la Fabrique numérique.
+*   **L'agent** du pôle ministériel, en **position _d'intrapreneur_**, interroge la finalité du service numérique et priorise les besoins fonctionnels à l'écoute des usagers et partenaires. Il développe une stratégie de mise à disposition progressive du service numérique auprès des premiers utilisateurs. Il porte le service numérique en y dédiant une large part de son temps de travail.
+*   **Le coach produit** aide l'agent *intrapreneur* dans sa prise de fonction et veille au bon déroulé des travaux de l'équipe selon l'approche proposée par la Fabrique numérique.
 *   **Le développeur** réalise le développement du service numérique depuis le prototypage fonctionnel jusqu'à l'industrialisation. Le développeur assure le développement des fonctionnalités et le déploiement en continu du service numérique. Il choisit des outils qui garantissent une haute qualité de code informatique et débouchent sur un service numérique en ligne utilisé, et non pas un prototype qu'il faudrait re-développer avec les méthodes traditionnelles.
 
-Des moments privilégiés ponctuent les six premiers mois pour maximiser les chances de réussites de l'agent _intrapreneur_ et du service numérique : des formations à l'intraprenariat dans l'administration, aux outils et méthodes employés à la _Fabrique numérique_, l'accès au réseau d'incubateurs _beta.gouv_, et des rendez-vous réguliers en présentiel à la _Fabrique numérique_.
+Des moments privilégiés ponctuent les six premiers mois pour maximiser les chances de réussites de l'agent _intrapreneur_ et du service numérique : des formations à l'intraprenariat dans l'administration, aux outils et méthodes employés à la _Fabrique numérique_, l'accès au réseau _beta.gouv_, et des rendez-vous réguliers en présentiel à la _Fabrique numérique_.
 
 A l'issue des 6 mois, selon ses premiers résultats, le développement du service numérique pourra être poursuivi.
 
-## Calendrier type d'une saison
+## Calendrier de la 3e saison
 
 <table>
   <tr>
-   <td>[XXX]
+   <td>28 Juin 2019
    </td>
    <td>Lancement de l'appel à candidatures
    </td>
   </tr>
   <tr>
-   <td>[XXX]
+   <td>2 Septembre 2019
    </td>
    <td>Remise des candidatures par les agents
    </td>
   </tr>
   <tr>
-   <td>[XXX]
+   <td>23 Septembre 2019
    </td>
    <td>Présélection des candidatures compatibles avec l'approche <em>Fabrique numérique</em>
    </td>
   </tr>
   <tr>
-   <td>[XXX]
+   <td>Mi Octobre 2019
    </td>
    <td>Sélection des lauréats par le <em>Comité décisionnel</em>
    </td>
   </tr>
   <tr>
-   <td>[XXX]
+   <td>Novembre 2019
    </td>
-   <td>Début de la deuxième saison de la <em>Fabrique numérique</em>
-   </td>
-  </tr>
-  <tr>
-   <td>[XXX]
-   </td>
-   <td>Les services numériques sont déployés pour les premiers utilisateurs
+   <td>Début de la troisième saison de la <em>Fabrique numérique</em>. Les services numériques sont déployés pour les premiers utilisateurs
    </td>
   </tr>
   <tr>
-   <td>[XXX]
+   <td>Avril 2019
    </td>
    <td>Le <em>Comité décisionnel</em> décide de la poursuite ou non de chaque service numérique
    </td>
@@ -73,7 +67,7 @@ L'agent qui souhaite endosser le rôle d'intrapreneur candidate en ligne [XXX], 
 
 ### Sélection par le Comité décisionnel de la Fabrique numérique
 
-Tous les 6 mois, jusqu'à 7 services numériques à développer seront sélectionnés parmi les propositions, pour être incubés pendant 6 mois. Les candidats défendront leur proposition de service numérique devant le _Comité décisionnel_ de la _Fabrique numérique_ : 15 minutes de présentation et échanges. Ce comité est composé de la Secrétaire générale, la Commissaire générale au développement durable et des Directeurs généraux. Le comité prendra en compte :
+A chaque saison, plusieurs services numériques seront sélectionnés parmi les propositions, pour être incubés pendant 6 mois. Les candidats défendront leur proposition de service numérique devant le _Comité décisionnel_ de la _Fabrique numérique_ : 10 minutes de présentation et échanges. Ce comité est composé de la Secrétaire générale, du Commissaire général au développement durable et des Directeurs généraux. Le comité prendra en compte :
 
 *   **la volonté** du candidat à faire aboutir son service numérique, et sa disponibilité hebdomadaire sur 6 mois ; 
 *   **le formulaire de candidature** avec des points d'attention particuliers sur :
@@ -97,10 +91,10 @@ Le Secrétariat général apportera à chacun des agents _intrapreneurs_ lauréa
 
 ## Qui peut participer ?
 
-*   Tous les agents d'administration centrale, des DREAL, des DIRM et des DIR peuvent participer à l'appel à candidatures.
+*   Tous les agents d'administration centrale, des DREAL, des DIR, des DIRM, des DDT, des DDTM peuvent participer à l'appel à candidatures.
 
 ## En savoir plus
 
 *   Contact : [fabrique.numerique@developpement-durable.gouv.fr](mailto:fabrique.numerique@developpement-durable.gouv.fr)
 *   Venez assister à nos points hebdomadaires à la _Fabrique numérique_, Arche de la Défense, les mardis à 10h (prévenez-nous de votre venue avant) 
-*   Contactez les agents _intrapreneurs_ de la première saison [https://mtes-mct.github.io/numerique/fabrique-numerique/](https://mtes-mct.github.io/numerique/fabrique-numerique/)
+*   Contactez les agents _intrapreneurs_ des [deux premières saisons](https://docs.google.com/presentation/d/1ljleCaeq5OhaXO-QX0afax-WKi9wIAhQHBJw52RvD3Y/edit?usp=sharing)
