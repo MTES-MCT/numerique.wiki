@@ -6,7 +6,7 @@ Le numérique transforme la société et réinterroge les politiques publiques q
 
 C'est un levier pour améliorer le service à l'usager, faire évoluer la posture de l'État vis-à-vis des acteurs de la société au profit de nos politiques publiques et missions de service public, et rendre plus efficaces les processus internes. Il est primordial de **pratiquer nous-mêmes le numérique** puisqu'il est devenu un des constituants essentiels dans la conception, la mise en œuvre et l'évaluation de nos politiques publiques. 
 
-Afin d'accélérer ce mouvement, le Secrétariat général a mis en place un incubateur, la **_Fabrique numérique_**, pour développer des services numériques à destination des usagers (collectivités, entreprises, particuliers et agents).
+Afin d'accélérer ce mouvement, le Secrétariat général a mis en place la **_Fabrique numérique_** pour développer des services numériques à destination des usagers (collectivités, entreprises, particuliers et agents).
 
 **Une équipe pluridisciplinaire autonome et responsable, composée d'un agent *intrapreneur*, d'un coach et d'un développeur, devra répondre aux besoins des utilisateurs en 6 mois.** Pour cela, elle utilise l'approche [Startup d’État](https://beta.gouv.fr/apropos/#quest-ce-quune-startup-détat) » pour résoudre un problème « l'irritant » :
 
