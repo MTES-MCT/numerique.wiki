@@ -40,7 +40,7 @@ https://calendar.google.com/calendar/embed?src=fabrique.numerique.calendrier%40g
   * du reporting des erreurs (Sentry)
   * du monitoring de leur produit (New Relic)
   * des sauvegardes des données
-  * un produit qui respecte les standards d'accessibilité (ARIA, et a minima passe ce test : https://validator.w3.org/) (cf. juste au dessous pour une liste de ressources exhaustives) 
+  * un produit qui respecte les standards d'accessibilité (ARIA, et a minima passe ce test : https://validator.w3.org/) (cf. (juste au dessous)[https://github.com/MTES-MCT/numerique/wiki/Int%C3%A9gration-des-d%C3%A9veloppeurs%C2%B7ses#accessibilit%C3%A9] pour une liste de ressources exhaustives) 
   * lorsque vous mettez une carte, vous pouvez utiliser celle de l'IGN (demandez au support Fabrique numérique pour l'accès)
   * des statistiques accessibles depuis l'url /stats (le Matomo beta.gouv est votre ami, et pas de _vanity metric_)
   * des Conditions générales d'utilisation (_CGU_) accessibles et claires
