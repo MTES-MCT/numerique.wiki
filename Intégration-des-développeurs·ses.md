@@ -40,13 +40,21 @@ https://calendar.google.com/calendar/embed?src=fabrique.numerique.calendrier%40g
   * du reporting des erreurs (Sentry)
   * du monitoring de leur produit (New Relic)
   * des sauvegardes des données
-  * un produit qui respecte les standards d'accessibilité (ARIA, et a minima passe ce test : https://validator.w3.org/) (cf. (juste au dessous)[https://github.com/MTES-MCT/numerique/wiki/Int%C3%A9gration-des-d%C3%A9veloppeurs%C2%B7ses#accessibilit%C3%A9] pour une liste de ressources exhaustives) 
+  * une gestion de la sécurité en regard des enjeux de votre produit : https://www.ssi.gouv.fr/administration/guide/agilite-et-securite-numeriques-methode-et-outils-a-lusage-des-equipes-projet/
+  * un produit qui respecte les standards d'accessibilité (ARIA, et a minima passe ce test : https://validator.w3.org/) (cf. [juste au dessous](https://github.com/MTES-MCT/numerique/wiki/Int%C3%A9gration-des-d%C3%A9veloppeurs%C2%B7ses#accessibilit%C3%A9) pour une liste de ressources exhaustives) 
   * lorsque vous mettez une carte, vous pouvez utiliser celle de l'IGN (demandez au support Fabrique numérique pour l'accès)
   * des statistiques accessibles depuis l'url /stats (le Matomo beta.gouv est votre ami, et pas de _vanity metric_)
   * des Conditions générales d'utilisation (_CGU_) accessibles et claires
   * qu'ils suivent au mieux [la politique de contribution aux logiciels libres de l’État ](https://www.numerique.gouv.fr/publications/politique-logiciel-libre/) - et un choix de licence _qui va bien_
   * de la documentation à jour
 ... mais pas tout ça dès le premier jour !
+
+## Des ressources et des idées, pour ne pas se brider !
+
+* Faites-donc un tour des différents produits de la Fabrique numérique et plus généralement de la communauté Beta.gouv pour trouver des bonnes idées, faire converger vos choix et trouver des développeurs·ses interlocuteurs·rices côté tech !
+* Agilité et sécurité : en partant de https://www.ssi.gouv.fr/administration/guide/agilite-et-securite-numeriques-methode-et-outils-a-lusage-des-equipes-projet/ , vous (pouvez|devrez) organiser a minima un atelier d'analyse des risques, et, souhaitons-le, passer l'étape d'homologation
+* "La question technique de la semaine" : vous voulez échanger sur un sujet technique avec d'autres développeurs·ses ? Proposez le sur le Slack, et si les échanges sont fructueux, consolidez-les et publiez-le (ici ou ailleurs !)
+* "Et pourquoi pas proposer à un·e autre développeur·se de relire son code ou le vôtre ?"
 
 ### Accessibilité
 
@@ -57,13 +65,6 @@ quelques éléments concernant la qualité et l’accessibilité des démarches 
 - La checklist Pidila regroupant les critères des différents référentiels et bonnes pratiques du web : Référentiel général d’amélioration de l’accessibilité (RGAA), critères du Cerfa numérique, Charte internet de l'État, Référentiel général d'interopérabilité (RGI), bonnes pratiques Opquast, écoconception : http://pidila.gitlab.io/checklist-pidila/
 - L’évaluation rapide accessibilité avant audit (ie. faisable par un non-spécialiste en amont) : http://pidila.gitlab.io/amoa/evaluation-rapide.html
 - Enfin, la Direction interministériel du numérique propose aux administrations une mise en contact pour faire tester leurs démarches par des personnes en situation de handicap (visuel, moteur…).
-
-## Des ressources et des idées, pour ne pas se brider !
-
-* Faites-donc un tour des différents produits de la Fabrique numérique et plus généralement de la communauté Beta.gouv pour trouver des bonnes idées, faire converger vos choix et trouver des développeurs·ses interlocuteurs·rices côté tech !
-* Agilité et sécurité : en partant de https://www.ssi.gouv.fr/administration/guide/agilite-et-securite-numeriques-methode-et-outils-a-lusage-des-equipes-projet/ , vous (pouvez|devrez) organiser a minima un atelier d'analyse des risques, et, souhaitons-le, passer l'étape d'homologation
-* "La question technique de la semaine" : vous voulez échanger sur un sujet technique avec d'autres développeurs·ses ? Proposez le sur le Slack, et si les échanges sont fructueux, consolidez-les et publiez-le (ici ou ailleurs !)
-* "Et pourquoi pas proposer à un·e autre développeur·se de relire son code ou le vôtre ?"
 
 ## Le périmètre ministériel du MTES-MCTRCT
 
