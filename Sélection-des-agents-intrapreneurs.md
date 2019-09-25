@@ -38,11 +38,11 @@ Nous vous remercions d'avoir répondu à l'appel à candidature pour la deuxièm
 
 *   Matin
     *   09h30/10h00 - Accueil café
-    *   10h00/12h30 - Un jury blanc vous fera répéter votre présentation. L'élément clef est _d'interroger la finalité de votre proposition de service numérique_ : quel problème vous souhaitez résoudre en tant qu'agent intrapreneur ?
+    *   10h00/12h30 - Un jury blanc (coach produit de la Fabrique numérique et agents intrapreneurs des précédentes saisons) vous fera répéter votre présentation. L'élément clef est _d'interroger la finalité de votre proposition de service numérique_ : quel problème vous souhaitez résoudre en tant qu'agent intrapreneur ?
 *   Midi
-    *   12h30/14h00 - Déjeuner (prévenez-nous si vous avez des préférences alimentaires)
+    *   12h30/14h00 - Déjeuner
 *   Après-midi
-    *   14h30/17h30 - Oral devant le comité décisionnel composé des directrices et directeurs d'administration centrale. 9 minutes par candidat : 4 minutes de _pitch_ et 5 minutes d'échanges avec le jury. (Si vraiment vous le souhaitez, vous pourrez projeter une diapositive, pensez à nous prévenir et nous envoyer une première version pour que l'on teste.)
+    *   14h30/17h30 - Oral devant le comité décisionnel composé des directrices et directeurs d'administration centrale. 9 minutes par candidat : 4 minutes de _pitch_ et 5 minutes d'échanges avec le jury. (Si vraiment vous le souhaitez, vous pourrez projeter une diapositive ou vous connecter à Internet)
 
 Merci de nous confirmer par retour de mail à fabrique.numerique@developpement-durable.gouv.fr votre participation sur la totalité de la journée.
 
