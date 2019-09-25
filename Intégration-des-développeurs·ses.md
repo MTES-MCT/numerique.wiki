@@ -40,13 +40,23 @@ https://calendar.google.com/calendar/embed?src=fabrique.numerique.calendrier%40g
   * du reporting des erreurs (Sentry)
   * du monitoring de leur produit (New Relic)
   * des sauvegardes des données
-  * un produit qui respecte les standards d'accessibilité (ARIA, et a minima passe ce test : https://validator.w3.org/)
+  * un produit qui respecte les standards d'accessibilité (ARIA, et a minima passe ce test : https://validator.w3.org/) (cf. juste au dessous pour une liste de ressources exhaustives) 
   * lorsque vous mettez une carte, vous pouvez utiliser celle de l'IGN (demandez au support Fabrique numérique pour l'accès)
   * des statistiques accessibles depuis l'url /stats (le Matomo beta.gouv est votre ami, et pas de _vanity metric_)
   * des Conditions générales d'utilisation (_CGU_) accessibles et claires
   * qu'ils suivent au mieux [la politique de contribution aux logiciels libres de l’État ](https://www.numerique.gouv.fr/publications/politique-logiciel-libre/) - et un choix de licence _qui va bien_
   * de la documentation à jour
 ... mais pas tout ça dès le premier jour !
+
+### Accessibilité
+
+A utiliser avec modération ... en regard des enjeux des produits !
+quelques éléments concernant la qualité et l’accessibilité des démarches en ligne :
+- Les 10 principes d’une démarche en ligne exemplaire : https://www.numerique.gouv.fr/publications/dix-principes/
+- Leurs déclinaisons en critères opérationnels (avec la possibilité de demander une certification) : http://references.modernisation.gouv.fr/cerfa-numerique
+- La checklist Pidila regroupant les critères des différents référentiels et bonnes pratiques du web : Référentiel général d’amélioration de l’accessibilité (RGAA), critères du Cerfa numérique, Charte internet de l'État, Référentiel général d'interopérabilité (RGI), bonnes pratiques Opquast, écoconception : http://pidila.gitlab.io/checklist-pidila/
+- L’évaluation rapide accessibilité avant audit (ie. faisable par un non-spécialiste en amont) : http://pidila.gitlab.io/amoa/evaluation-rapide.html
+- Enfin, la Direction interministériel du numérique propose aux administrations une mise en contact pour faire tester leurs démarches par des personnes en situation de handicap (visuel, moteur…).
 
 ## Des ressources et des idées, pour ne pas se brider !
 
