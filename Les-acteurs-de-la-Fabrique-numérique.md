@@ -25,7 +25,7 @@
   * Maxime Basset, NUMA, support coach - saison 1 et saison 2
 Quelques détails sur le travail : [Les-coach-produit](https://github.com/MTES-MCT/numerique/wiki/Les-coach-produit])
 
-* Les développeurs, qui développent le code informatiques derrière les produits **et** contribuent à la vision produit.
+* Les développeurs et data-scientist, qui développent le code informatiques derrière les produits **et** contribuent à la vision produit.
   * Stéphane Raimbault, freelance, service numérique *A Dock*
   * Thibault Jouannic, freelance, service numérique *Aides-territoires*
   * François Romain, freelance, service numérique *Camino*
@@ -41,9 +41,17 @@ Quelques détails sur le travail : [Les-coach-produit](https://github.com/MTES-M
   * Mathieu Soldano, DSI MTES-MCTRCT, service numérique *A Dock*, *Aides-territoires*
   * Tristan Robert, DSI MTES-MCTRCT, service numérique *fil'harmonic*
   * Stéphane Vergier, DSI MTES-MCTRCT, service numérique *locatio*
+  * Laurent Paoletti, freelance, service numérique *Trackdéchets*
+  * Benoit Guigal, freelance, service numérique *Trackdéchets* et *Kelrisks*
+
+* Designer UX
+  * John Labuzan, freelance, service numérique *Aides-territoires*
+  * Laure Dubuc, programme DINUM Designer d'Intérêt Général, service numérique *Résorption bidonvilles*
 
 * Business developer 
-  * Clémence Gourragne, business developpeur sur *A Dock*
+  * Clémence Gourragne, service numérique *A Dock*
+  * Léa Landrieux, service numérique *Aides-territoires*
+  * Alexia Gazel, service numérique *Aides-territoires*
 
 * Stagiaires
   * Salah-Eddine Aitakkaouali, stagiaire business developer sur *locatio*
