@@ -23,13 +23,7 @@ Trello est un outil en ligne qui permet d'organiser et partager vos taches, vos 
 - [Accéder à Trello](https://trello.com)
 - [Le Trello de la fabrique Numérique](https://trello.com/startupsdetatecolo)
 
-## Faire des visioconférences : Appear.in
-
-[Appear.in](https://appear.in) est un outil très simple pour organiser des visioconférences jusqu'à 4 personnes. Beaucoup d'autres services similaires existent si appear ne vous convient pas, comme par exemple [Framatalk](http://framatalk.org/).
-
-Pour utiliser Appear.in il suffit de créer une l'url de votre visioconférence sous ce format : appear.in/nomdelequipe et partager le lien.
-
-![](http://41.media.tumblr.com/a966f41fbc270de15705021ac127caaa/tumblr_inline_ntn47sQ9tr1spb66d_540.png)
+## Faire des visioconférences : la webconf ministériel fonctionne plutôt bien, (webconf.numerique.gouv.fr) mais l'initiateur de la visio doit être sur le réseau interministériel de l'Etat. Si ce n'est le cas d'aucun participant : aller sur zoom par exemple (ou whereby)
 
 ## Suite l'usage de son produit : Piwik / Matomo
 
