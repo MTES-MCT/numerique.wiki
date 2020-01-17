@@ -50,7 +50,10 @@ https://calendar.google.com/calendar/embed?src=fabrique.numerique.calendrier%40g
 
 ## Des ressources et des idées, pour ne pas se brider !
 
-* Faites-donc un tour des différents produits de la Fabrique numérique et plus généralement de la communauté Beta.gouv pour trouver des bonnes idées, faire converger vos choix et trouver des développeurs·ses interlocuteurs·rices côté tech !
+* Faites-donc un tour des différents produits de la Fabrique numérique et plus généralement de la communauté Beta.gouv pour trouver des bonnes idées, faire converger vos choix et trouver des développeurs·ses interlocuteurs·rices côté tech ! Par exemple 
+  * https://github.com/etalab/template.data.gouv.fr qui est un template pour une landing page !
+  * https://github.com/betagouv pour le code source d'autres produits
+  * et ici https://github.com/MTES-MCT pour le code source des produits de l'incubateur (essentiellement)
 * Agilité et sécurité : en partant de https://www.ssi.gouv.fr/administration/guide/agilite-et-securite-numeriques-methode-et-outils-a-lusage-des-equipes-projet/ , vous (pouvez|devrez) organiser a minima un atelier d'analyse des risques, et, souhaitons-le, passer l'étape d'homologation
 * "La question technique de la semaine" : vous voulez échanger sur un sujet technique avec d'autres développeurs·ses ? Proposez le sur le Slack, et si les échanges sont fructueux, consolidez-les et publiez-le (ici ou ailleurs !)
 * "Et pourquoi pas proposer à un·e autre développeur·se de relire son code ou le vôtre ?"
