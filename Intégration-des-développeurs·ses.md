@@ -45,6 +45,7 @@ https://calendar.google.com/calendar/embed?src=fabrique.numerique.calendrier%40g
   * des statistiques accessibles depuis l'url /stats (le Matomo beta.gouv est votre ami, et pas de _vanity metric_)
   * des Conditions générales d'utilisation (_CGU_) accessibles et claires
   * qu'ils suivent au mieux [la politique de contribution aux logiciels libres de l’État ](https://www.numerique.gouv.fr/publications/politique-logiciel-libre/) - et un choix de licence _qui va bien_
+  * de s’intéresser tôt au RGPD https://lincnil.github.io/Guide-RGPD-du-developpeur/
   * de la documentation à jour
 ... mais pas tout ça dès le premier jour !
 
