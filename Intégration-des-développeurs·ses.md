@@ -39,7 +39,9 @@ https://calendar.google.com/calendar/embed?src=fabrique.numerique.calendrier%40g
   * du reporting des erreurs (Sentry)
   * du monitoring de leur produit (New Relic)
   * des sauvegardes des données
-  * une gestion de la sécurité en regard des enjeux de votre produit : https://www.ssi.gouv.fr/administration/guide/agilite-et-securite-numeriques-methode-et-outils-a-lusage-des-equipes-projet/. Un recueil des conseils sur l'état de l'art sur la sécurité des applications web peut vous inspirer: https://cheatsheetseries.owasp.org/
+  * une gestion de la sécurité en regard des enjeux de votre produit 
+    * le suivi des alertes github par exemple sur les vulnérabilités trouvées dans des librairies tierces que vous utilisez
+    * https://www.ssi.gouv.fr/administration/guide/agilite-et-securite-numeriques-methode-et-outils-a-lusage-des-equipes-projet/. Un recueil des conseils sur l'état de l'art sur la sécurité des applications web peut vous inspirer: https://cheatsheetseries.owasp.org/
   * un produit qui respecte les standards d'accessibilité (ARIA, et a minima passe ce test : https://validator.w3.org/) (cf. [juste au dessous](https://github.com/MTES-MCT/numerique/wiki/Int%C3%A9gration-des-d%C3%A9veloppeurs%C2%B7ses#accessibilit%C3%A9) pour une liste de ressources exhaustives) 
   * lorsque vous mettez une carte, vous pouvez utiliser celle de l'IGN (demandez au support Fabrique numérique pour l'accès)
   * des statistiques accessibles depuis l'url /stats (le Matomo beta.gouv est votre ami, et pas de _vanity metric_)
