@@ -31,6 +31,7 @@ https://calendar.google.com/calendar/embed?src=fabrique.numerique.calendrier%40g
 * Le choix de l'hébergement sont au choix du·de le·a developpeur·se, mais hébergement en France (OVH remplit les conditions, et plusieurs stratégies existent : OVH dédié, OVH + LXC, VPS OVH + Docker)
 * Sous domaine et redirection DNS XXX.beta.gouv.fr : à demander par le·a developpeur·se (gentiment évidement) sur le Slack Beta gouv channel #incubateur-ops, il faut aussi demander la procédure sur #domaine-dev pour obtenir un certificat SSL (Let's Encrypt est votre ami) pour faire du HTTPS.
 * Pour les statistiques d'utilisation de votre service numérique (https://stats.data.gouv.fr - instance matomo respectueuse RGPD), à demander par le·a developpeur·se sur le Slack Beta gouv channel #incubateur-ops pour y enregistrer votre produit
+* Pour surveiller régulièrement les temps de réponse de son service numérique et être alerté en cas de problème, demandez au support de l'incubateur un monitoring sur [updown.io](https://updown.io)
 
 * On attend des développeurs·ses
   * des commits réguliers et un historique git propre sur GitHub
