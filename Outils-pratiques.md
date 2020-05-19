@@ -25,11 +25,15 @@ Trello est un outil en ligne qui permet d'organiser et partager vos taches, vos 
 
 ## Faire des visioconférences : la webconf ministériel fonctionne plutôt bien, (webconf.numerique.gouv.fr) mais l'initiateur de la visio doit être sur le réseau interministériel de l'Etat. Si ce n'est le cas d'aucun participant : aller sur zoom par exemple (ou whereby)
 
-## Suite l'usage de son produit : Piwik / Matomo
+## Suivre l'usage de son produit : Piwik / Matomo
 
-Piwik, récemment renommé Matomo est un outil d'analyse de traffic gratuit et en open source qui vous permet de suivre l'évolution du nombre de visiteurs, leur provenance ainsi que leurs actions.
+Piwik, récemment renommé Matomo est un outil d'analyse de traffic gratuit et en open source qui vous permet de suivre l'évolution du nombre de visiteurs, leur provenance ainsi que leurs actions. Etalab auto-héberge une [instance](https://stats.data.gouv.fr). Faites une demande de tracking surle Slack de beta.gouv au canal #incubateur-ops.
 
 ![Screenshot Piwik](https://image.noelshack.com/fichiers/2018/31/3/1533138347-capture-d-ecran-2018-08-01-a-17-44-52.png)
+
+## Etre alerté si son site tombe
+
+[updown.io](https://updown.io) est un SaaS qui permet de pinger régulièrement des urls. Faites une demande à [Tristan](https://github.com/tristanrobert)
 
 ## Envoyer des campagnes de mails : Mailjet
 
