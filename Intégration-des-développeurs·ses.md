@@ -37,8 +37,8 @@ https://calendar.google.com/calendar/embed?src=fabrique.numerique.calendrier%40g
   * des commits réguliers et un historique git propre sur GitHub
   * un déploiement automatique de leur code (local, pré-prod et production - Ansible, Docker, Fabric, _"vaste champ des possibles tant que c'est reproductible."_)
   * des tests (tests unitaires, tests d'intégration, … couverture de code)
-  * du reporting des erreurs (Sentry)
-  * du monitoring de leur produit (New Relic)
+  * du reporting des erreurs (Sentry: demandez sur le slack beta#incubateur-ops votre instance chez [Etalab](https://sentry.data.gouv.fr))
+  * du monitoring de leur produit (New Relic ou updown.io)
   * des sauvegardes des données
   * une gestion de la sécurité en regard des enjeux de votre produit 
     * le suivi des alertes github par exemple sur les vulnérabilités trouvées dans des librairies tierces que vous utilisez
