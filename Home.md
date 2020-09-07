@@ -1,5 +1,8 @@
 # Wiki de la Fabrique numérique des MTES & MCT
 
+## !!! En cours de refonte !!!
+
+[Nouvelle adresse](https://fabrique-numerique-mte-mct.gitbook.io)
 
 <p align="center"> 
 <img src="http://image.noelshack.com/fichiers/2018/49/1/1543835400-logo-fabriquenumerique.png">
