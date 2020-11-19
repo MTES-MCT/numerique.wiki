@@ -1,6 +1,6 @@
 ## Le texte de l'appel à Candidature 
 
-"Vous voulez améliorer le service public sur nos missions ? Candidatez à la 4e saison de la Fabrique numérique des MTE-MCTRCT !"
+_Vous voulez améliorer le service public sur nos missions ? Candidatez à la 4e saison de la Fabrique numérique des MTE-MCTRCT !_
 
 Le numérique transforme la société et réinterroge la façon de porter l'action publique : **nouveaux usages, nouvelles attentes, nouveaux acteurs** _(Uber, Waze, AirBnb, Facebook Safety Check …)_.
 
@@ -8,10 +8,10 @@ C'est un levier pour améliorer le service à l'usager, faire évoluer la postur
 
 Afin d'accélérer ce mouvement, le Secrétariat général a mis en place la **_Fabrique numérique_** pour développer des services numériques à destination des usagers (collectivités, entreprises, particuliers et agents).
 
-**Une équipe pluridisciplinaire autonome et responsable, composée d'un agent en position d'*intrapreneur* (entrepreneur interne à l'administration), d'un coach produit et d'un développeur, devra répondre aux besoins des utilisateurs en 6 mois.** Pour cela, elle utilise l'approche [Startup d’État](https://beta.gouv.fr/approche/) pour résoudre des problèmes qualifiés et quantifiés, « l'irritant » :
+**Une équipe pluridisciplinaire autonome et responsable, composée d'un·e agent en position d'*intrapreneur·e* (entrepreneur interne à l'administration), d'un·e coach produit et d'un·e développeur·euse, devra répondre aux besoins des utilisateurs en 6 mois.** Pour cela, elle utilise l'approche [Startup d’État](https://beta.gouv.fr/approche/) pour résoudre un problème qualifié et quantifié, « l'irritant » :
 
-*   **L'agent** du pôle ministériel, en **position _d'intrapreneur_**, interroge la finalité du service numérique et priorise les besoins fonctionnels à l'écoute des usagers et partenaires. Il développe une stratégie de mise à disposition progressive du service numérique auprès des premiers utilisateurs. Il porte le service numérique en y dédiant une large part de son temps de travail.
-*   **Le coach produit** aide l'agent *intrapreneur* dans sa prise de fonction et veille au bon déroulé des travaux de l'équipe selon l'approche Startup d’État.
+*   **L'agent** du pôle ministériel, en **position _d'intrapreneur·e_**, interroge la finalité du service numérique et priorise les besoins fonctionnels à l'écoute des usagers et partenaires. Il ou elle développe une stratégie de mise à disposition progressive du service numérique auprès des premiers utilisateurs. Il ou elle porte le service numérique en y dédiant une large part de son temps de travail.
+*   **Le·a coach produit** aide l'agent *intrapreneur·e* dans sa prise de fonction et veille au bon déroulé des travaux de l'équipe selon l'approche Startup d’État.
 *   **Le·a développeur·euse** réalise le développement du service numérique depuis le prototypage fonctionnel jusqu'à l'industrialisation. Il ou elle assure le développement des fonctionnalités et le déploiement en continu du service numérique. Il ou elle choisit des outils qui garantissent une haute qualité de code informatique et produisent un service numérique en ligne utile et utilisé, et non pas un prototype qu'il faudrait re-développer avec les méthodes traditionnelles.
 
 Des moments privilégiés ponctuent les six premiers mois pour maximiser les chances de réussites de l'agent _intrapreneur_ et du service numérique : des formations à l'intraprenariat dans l'administration, aux outils et méthodes employés à la _Fabrique numérique_, l'accès au réseau _beta.gouv_, et des rendez-vous réguliers en présentiel à la _Fabrique numérique_.
@@ -22,37 +22,37 @@ A l'issue des 6 mois, selon ses premiers résultats, le développement du servic
 
 <table>
   <tr>
-   <td>28 Juin 2019
+   <td>1 Décembre 2020
    </td>
    <td>Lancement de l'appel à candidatures
    </td>
   </tr>
   <tr>
-   <td>2 Septembre 2019
+   <td>8 Janvier 2020
    </td>
    <td>Remise des candidatures par les agents
    </td>
   </tr>
   <tr>
-   <td>23 Septembre 2019
+   <td>15 Janvier 2020
    </td>
    <td>Présélection des candidatures compatibles avec l'approche <em>Fabrique numérique</em>
    </td>
   </tr>
   <tr>
-   <td>Mi Octobre 2019
+   <td>22 Janvier 2020
    </td>
    <td>Sélection des lauréats par le <em>Comité décisionnel</em>
    </td>
   </tr>
   <tr>
-   <td>Novembre 2019
+   <td>1 Février 2020
    </td>
-   <td>Début de la troisième saison de la <em>Fabrique numérique</em>. Les services numériques sont déployés pour les premiers utilisateurs
+   <td>Début de la quatrième saison de la <em>Fabrique numérique</em>. Les services numériques sont déployés pour les premiers utilisateurs
    </td>
   </tr>
   <tr>
-   <td>Avril 2019
+   <td>Juillet 2020
    </td>
    <td>Le <em>Comité décisionnel</em> décide de la poursuite ou non de chaque service numérique
    </td>
@@ -80,9 +80,9 @@ A chaque saison, plusieurs services numériques seront sélectionnés parmi les 
 Le Secrétariat général apportera à chacun des agents _intrapreneurs_ lauréats un soutien au développement de leur service numérique avec :
 
 *   une offre standard financée par le Secrétariat général :
-    *   moyens humains : un _coach_ à temps partiel sur les 6 mois, et un développeur, à partir du deuxième mois, quasi-exclusivement dédié au service numérique ;
+    *   moyens humains : un _coach produit_ à temps partiel sur les 6 mois, et un·e développeur·euse, à partir du deuxième mois, quasi-exclusivement dédié au service numérique ;
     *   moyens matériels : outil de développement (machine, logiciels), hébergement serveur.
-*   un lieu : les locaux de la Fabrique numérique au 6e étage de l'Arche de la Défense.
+*   un lieu : les locaux de la Fabrique numérique au 21e étage de l'Arche de la Défense.
 
 ## L'apport des directions générales et des services déconcentrés
 
@@ -96,5 +96,9 @@ Le Secrétariat général apportera à chacun des agents _intrapreneurs_ lauréa
 ## En savoir plus
 
 *   Contact : [fabrique.numerique@developpement-durable.gouv.fr](mailto:fabrique.numerique@developpement-durable.gouv.fr)
-*   Venez assister à nos points hebdomadaires à la _Fabrique numérique_, Arche de la Défense, les mardis à 10h (prévenez-nous de votre venue avant !) 
-*  [Contactez les agents _intrapreneurs_ des deux premières saisons](https://docs.google.com/presentation/d/1ljleCaeq5OhaXO-QX0afax-WKi9wIAhQHBJw52RvD3Y/edit?usp=sharing)
+*   Venez assister à notre rassemblement hebdomadaires à la _Fabrique numérique_ en ligne les mardis de 10h à 10h30 (https://call.lifesizecloud.com/919638 puis code secret : 2020) 
+*  [Consultez les produits de la Fabrique numérique](https://docs.google.com/presentation/d/1ljleCaeq5OhaXO-QX0afax-WKi9wIAhQHBJw52RvD3Y/edit?usp=sharing)
+
+
+
+
