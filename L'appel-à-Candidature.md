@@ -1,24 +1,24 @@
 ## Le texte de l'appel à Candidature 
 
-"Vous voulez améliorer le service public sur nos missions ? Candidatez à la 3e saison de la Fabrique numérique des MTES-MCTRCT !"
+"Vous voulez améliorer le service public sur nos missions ? Candidatez à la 4e saison de la Fabrique numérique des MTE-MCTRCT !"
 
-Le numérique transforme la société et réinterroge les politiques publiques que nous portons : **nouveaux usages, nouvelles attentes, nouveaux acteurs** _(Uber, Waze, AirBnb, Facebook Safety Check …)_.
+Le numérique transforme la société et réinterroge la façon de porter l'action publique : **nouveaux usages, nouvelles attentes, nouveaux acteurs** _(Uber, Waze, AirBnb, Facebook Safety Check …)_.
 
 C'est un levier pour améliorer le service à l'usager, faire évoluer la posture de l'État vis-à-vis des acteurs de la société au profit de nos politiques publiques et missions de service public, et rendre plus efficaces les processus internes. Il est primordial de **pratiquer nous-mêmes le numérique** puisqu'il est devenu un des constituants essentiels dans la conception, la mise en œuvre et l'évaluation de nos politiques publiques. 
 
 Afin d'accélérer ce mouvement, le Secrétariat général a mis en place la **_Fabrique numérique_** pour développer des services numériques à destination des usagers (collectivités, entreprises, particuliers et agents).
 
-**Une équipe pluridisciplinaire autonome et responsable, composée d'un agent *intrapreneur*, d'un coach et d'un développeur, devra répondre aux besoins des utilisateurs en 6 mois.** Pour cela, elle utilise l'approche [Startup d’État](https://beta.gouv.fr/apropos/#quest-ce-quune-startup-détat) pour résoudre un problème « l'irritant » :
+**Une équipe pluridisciplinaire autonome et responsable, composée d'un agent en position d'*intrapreneur* (entrepreneur interne à l'administration), d'un coach produit et d'un développeur, devra répondre aux besoins des utilisateurs en 6 mois.** Pour cela, elle utilise l'approche [Startup d’État](https://beta.gouv.fr/approche/) pour résoudre des problèmes qualifiés et quantifiés, « l'irritant » :
 
 *   **L'agent** du pôle ministériel, en **position _d'intrapreneur_**, interroge la finalité du service numérique et priorise les besoins fonctionnels à l'écoute des usagers et partenaires. Il développe une stratégie de mise à disposition progressive du service numérique auprès des premiers utilisateurs. Il porte le service numérique en y dédiant une large part de son temps de travail.
-*   **Le coach produit** aide l'agent *intrapreneur* dans sa prise de fonction et veille au bon déroulé des travaux de l'équipe selon l'approche proposée par la Fabrique numérique.
-*   **Le développeur** réalise le développement du service numérique depuis le prototypage fonctionnel jusqu'à l'industrialisation. Le développeur assure le développement des fonctionnalités et le déploiement en continu du service numérique. Il choisit des outils qui garantissent une haute qualité de code informatique et débouchent sur un service numérique en ligne utilisé, et non pas un prototype qu'il faudrait re-développer avec les méthodes traditionnelles.
+*   **Le coach produit** aide l'agent *intrapreneur* dans sa prise de fonction et veille au bon déroulé des travaux de l'équipe selon l'approche Startup d’État.
+*   **Le·a développeur·euse** réalise le développement du service numérique depuis le prototypage fonctionnel jusqu'à l'industrialisation. Il ou elle assure le développement des fonctionnalités et le déploiement en continu du service numérique. Il ou elle choisit des outils qui garantissent une haute qualité de code informatique et produisent un service numérique en ligne utile et utilisé, et non pas un prototype qu'il faudrait re-développer avec les méthodes traditionnelles.
 
 Des moments privilégiés ponctuent les six premiers mois pour maximiser les chances de réussites de l'agent _intrapreneur_ et du service numérique : des formations à l'intraprenariat dans l'administration, aux outils et méthodes employés à la _Fabrique numérique_, l'accès au réseau _beta.gouv_, et des rendez-vous réguliers en présentiel à la _Fabrique numérique_.
 
 A l'issue des 6 mois, selon ses premiers résultats, le développement du service numérique pourra être poursuivi.
 
-## Calendrier de la 3e saison
+## Calendrier de la 4e saison
 
 <table>
   <tr>
